@@ -1,0 +1,694 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.0" creator="GPSBabel - https://www.gpsbabel.org" xmlns="http://www.topografix.com/GPX/1/0">
+  <time>2026-09-07T15:21:09.754Z</time>
+  <bounds minlat="39.452867855" minlon="-0.376934268" maxlat="39.469171488" maxlon="-0.346302982"/>
+  <wpt lat="39.459694669" lon="-0.369255718">
+    <ele>0.000</ele>
+    <name>SINDICATO APTTUV</name>
+    <cmt>SINDICATO APTTUV</cmt>
+    <desc>SINDICATO APTTUV</desc>
+  </wpt>
+  <wpt lat="39.467427368" lon="-0.376300009">
+    <ele>9.771</ele>
+    <name>ESTACIO DEL NORD</name>
+    <cmt>ESTACIO DEL NORD</cmt>
+    <desc>ESTACIO DEL NORD</desc>
+  </wpt>
+  <wpt lat="39.468792305" lon="-0.376798699">
+    <ele>0.000</ele>
+    <name>MARQUES DE SOTELO - REGULACION</name>
+    <cmt>MARQUES DE SOTELO - REGULACION</cmt>
+    <desc>MARQUES DE SOTELO - REGULACION</desc>
+  </wpt>
+  <wpt lat="39.468585836" lon="-0.373847761">
+    <ele>9.693</ele>
+    <name>PASCUAL I GENIS -ROGER LLORIA</name>
+    <cmt>PASCUAL I GENIS -ROGER LLORIA</cmt>
+    <desc>PASCUAL I GENIS -ROGER LLORIA</desc>
+  </wpt>
+  <wpt lat="39.466091283" lon="-0.372496579">
+    <ele>0.000</ele>
+    <name>FELIX PIZCUETA - CIRIL AMOROS</name>
+    <cmt>FELIX PIZCUETA - CIRIL AMOROS</cmt>
+    <desc>FELIX PIZCUETA - CIRIL AMOROS</desc>
+  </wpt>
+  <wpt lat="39.463821391" lon="-0.370899517">
+    <ele>8.487</ele>
+    <name>PINTOR SALVADOR ABRIL - MESTRE SERRANO</name>
+    <cmt>PINTOR SALVADOR ABRIL - MESTRE SERRANO</cmt>
+    <desc>PINTOR SALVADOR ABRIL - MESTRE SERRANO</desc>
+  </wpt>
+  <wpt lat="39.462111831" lon="-0.369693105">
+    <ele>8.424</ele>
+    <name>PINTOR SALVADOR ABRIL - MATIAS PERELLÓ</name>
+    <cmt>PINTOR SALVADOR ABRIL - MATIAS PERELLÓ</cmt>
+    <desc>PINTOR SALVADOR ABRIL - MATIAS PERELLÓ</desc>
+  </wpt>
+  <wpt lat="39.460257366" lon="-0.367614382">
+    <ele>0.000</ele>
+    <name>PERIS I VALERO - BISBE JAUME PEREZ</name>
+    <cmt>PERIS I VALERO - BISBE JAUME PEREZ</cmt>
+    <desc>PERIS I VALERO - BISBE JAUME PEREZ</desc>
+  </wpt>
+  <wpt lat="39.459814459" lon="-0.365625539">
+    <ele>6.943</ele>
+    <name>AMADO GRANELL MESADO - PAR - LLUIS OLIAG</name>
+    <cmt>AMADO GRANELL MESADO - PAR - LLUIS OLIAG</cmt>
+    <desc>AMADO GRANELL MESADO - PAR - LLUIS OLIAG</desc>
+  </wpt>
+  <wpt lat="39.457078985" lon="-0.363680968">
+    <ele>5.066</ele>
+    <name>AMADO GRANELL MESADO - PAR - LA PLATA</name>
+    <cmt>AMADO GRANELL MESADO - PAR - LA PLATA</cmt>
+    <desc>AMADO GRANELL MESADO - PAR - LA PLATA</desc>
+  </wpt>
+  <wpt lat="39.455559856" lon="-0.362606036">
+    <ele>5.032</ele>
+    <name>AMADO GRANELL MESADO - PAR - ARABISTA AMBROSIO HUICI</name>
+    <cmt>AMADO GRANELL MESADO - PAR - ARABISTA AMBROSIO HUICI</cmt>
+    <desc>AMADO GRANELL MESADO - PAR - ARABISTA AMBROSIO HUICI</desc>
+  </wpt>
+  <wpt lat="39.454409450" lon="-0.360581634">
+    <ele>5.128</ele>
+    <name>INSTITUT OBRER - PARELL - AMADO GRANELL MESADO</name>
+    <cmt>INSTITUT OBRER - PARELL - AMADO GRANELL MESADO</cmt>
+    <desc>INSTITUT OBRER - PARELL - AMADO GRANELL MESADO</desc>
+  </wpt>
+  <wpt lat="39.456017736" lon="-0.356873688">
+    <ele>5.941</ele>
+    <name>INSTITUT OBRER - PAR - AUTOPISTA DEL SALER</name>
+    <cmt>INSTITUT OBRER - PAR - AUTOPISTA DEL SALER</cmt>
+    <desc>INSTITUT OBRER - PAR - AUTOPISTA DEL SALER</desc>
+  </wpt>
+  <wpt lat="39.454767083" lon="-0.354535011">
+    <ele>5.162</ele>
+    <name>CIUTAT DE LA JUSTICIA</name>
+    <cmt>CIUTAT DE LA JUSTICIA</cmt>
+    <desc>CIUTAT DE LA JUSTICIA</desc>
+  </wpt>
+  <wpt lat="39.456948358" lon="-0.347489581">
+    <ele>3.047</ele>
+    <name>PINTOR MAELLA - MENORCA</name>
+    <cmt>PINTOR MAELLA - MENORCA</cmt>
+    <desc>PINTOR MAELLA - MENORCA</desc>
+  </wpt>
+  <wpt lat="39.458894374" lon="-0.348285998">
+    <ele>3.714</ele>
+    <name>PINTOR MAELLA - IMPAR - FRANÇA</name>
+    <cmt>PINTOR MAELLA - IMPAR - FRANÇA</cmt>
+    <desc>PINTOR MAELLA - IMPAR - FRANÇA</desc>
+  </wpt>
+  <wpt lat="39.460951724" lon="-0.347623766">
+    <ele>3.444</ele>
+    <name>PINTOR MAELLA - BALEARS</name>
+    <cmt>PINTOR MAELLA - BALEARS</cmt>
+    <desc>PINTOR MAELLA - BALEARS</desc>
+  </wpt>
+  <wpt lat="39.463313776" lon="-0.346460505">
+    <ele>0.000</ele>
+    <name>PINTOR MAELLA - ILLES CANARIES</name>
+    <cmt>PINTOR MAELLA - ILLES CANARIES</cmt>
+    <desc>PINTOR MAELLA - ILLES CANARIES</desc>
+  </wpt>
+  <wpt lat="39.464052619" lon="-0.347330758">
+    <ele>3.821</ele>
+    <name>ILLES CANARIES - VICENTE BELTRAN</name>
+    <cmt>ILLES CANARIES - VICENTE BELTRAN</cmt>
+    <desc>ILLES CANARIES - VICENTE BELTRAN</desc>
+  </wpt>
+  <wpt lat="39.463156429" lon="-0.349060459">
+    <ele>4.692</ele>
+    <name>ILLES CANARIES</name>
+    <cmt>ILLES CANARIES</cmt>
+    <desc>ILLES CANARIES</desc>
+  </wpt>
+  <wpt lat="39.462633660" lon="-0.347302715">
+    <ele>3.511</ele>
+    <name>PERE SEGON EL CEREMORIOS - VICENT BELTRAN GRIMALT</name>
+    <cmt>PERE SEGON EL CEREMORIOS - VICENT BELTRAN GRIMALT</cmt>
+    <desc>PERE SEGON EL CEREMORIOS - VICENT BELTRAN GRIMALT</desc>
+  </wpt>
+  <wpt lat="39.461246819" lon="-0.347642870">
+    <ele>0.000</ele>
+    <name>PINTOR MAELLA - VICENT VIDAL</name>
+    <cmt>PINTOR MAELLA - VICENT VIDAL</cmt>
+    <desc>PINTOR MAELLA - VICENT VIDAL</desc>
+  </wpt>
+  <wpt lat="39.459203826" lon="-0.348471487">
+    <ele>0.000</ele>
+    <name>PINTOR MAELLA - PAR - FRANÇA</name>
+    <cmt>PINTOR MAELLA - PAR - FRANÇA</cmt>
+    <desc>PINTOR MAELLA - PAR - FRANÇA</desc>
+  </wpt>
+  <wpt lat="39.457594785" lon="-0.348170437">
+    <ele>3.300</ele>
+    <name>PINTOR MAELLA - LUIS BOLINCHES COMPAÑ</name>
+    <cmt>PINTOR MAELLA - LUIS BOLINCHES COMPAÑ</cmt>
+    <desc>PINTOR MAELLA - LUIS BOLINCHES COMPAÑ</desc>
+  </wpt>
+  <wpt lat="39.454716128" lon="-0.353331712">
+    <ele>0.000</ele>
+    <name>MUSEU DE LES CIENCIES</name>
+    <cmt>MUSEU DE LES CIENCIES</cmt>
+    <desc>MUSEU DE LES CIENCIES</desc>
+  </wpt>
+  <wpt lat="39.455869127" lon="-0.357649590">
+    <ele>0.000</ele>
+    <name>INSTITUT OBRER - IMPAR - AUTOPISTA DEL SALER</name>
+    <cmt>INSTITUT OBRER - IMPAR - AUTOPISTA DEL SALER</cmt>
+    <desc>INSTITUT OBRER - IMPAR - AUTOPISTA DEL SALER</desc>
+  </wpt>
+  <wpt lat="39.454628318" lon="-0.360533464">
+    <ele>4.889</ele>
+    <name>INSTITUT OBRER - IMPAR - AMADO GRANELL MESADO</name>
+    <cmt>INSTITUT OBRER - IMPAR - AMADO GRANELL MESADO</cmt>
+    <desc>INSTITUT OBRER - IMPAR - AMADO GRANELL MESADO</desc>
+  </wpt>
+  <wpt lat="39.455689323" lon="-0.362442883">
+    <ele>4.841</ele>
+    <name>AMADO GRANELL MESADO - IMPAR - ARABISTA AMBROSIO HUICI</name>
+    <cmt>AMADO GRANELL MESADO - IMPAR - ARABISTA AMBROSIO HUICI</cmt>
+    <desc>AMADO GRANELL MESADO - IMPAR - ARABISTA AMBROSIO HUICI</desc>
+  </wpt>
+  <wpt lat="39.457039845" lon="-0.363441412">
+    <ele>5.035</ele>
+    <name>AMADO GRANELL MESADO - IMPAR - LA PLATA</name>
+    <cmt>AMADO GRANELL MESADO - IMPAR - LA PLATA</cmt>
+    <desc>AMADO GRANELL MESADO - IMPAR - LA PLATA</desc>
+  </wpt>
+  <wpt lat="39.459548231" lon="-0.365214776">
+    <ele>0.000</ele>
+    <name>AMADO GRANELL MESADO - IMPAR - LLUIS OLIAG</name>
+    <cmt>AMADO GRANELL MESADO - IMPAR - LLUIS OLIAG</cmt>
+    <desc>AMADO GRANELL MESADO - IMPAR - LLUIS OLIAG</desc>
+  </wpt>
+  <wpt lat="39.460296008" lon="-0.367891534">
+    <ele>7.843</ele>
+    <name>PERIS I VALERO - PINTOR SALVADOR ABRIL</name>
+    <cmt>PERIS I VALERO - PINTOR SALVADOR ABRIL</cmt>
+    <desc>PERIS I VALERO - PINTOR SALVADOR ABRIL</desc>
+  </wpt>
+  <wpt lat="39.461687595" lon="-0.370506526">
+    <ele>7.998</ele>
+    <name>MERCAT DE RUSSAFA</name>
+    <cmt>MERCAT DE RUSSAFA</cmt>
+    <desc>MERCAT DE RUSSAFA</desc>
+  </wpt>
+  <wpt lat="39.463270750" lon="-0.371846943">
+    <ele>0.000</ele>
+    <name>SAN VALERO</name>
+    <cmt>SAN VALERO</cmt>
+    <desc>SAN VALERO</desc>
+  </wpt>
+  <wpt lat="39.465646943" lon="-0.374147460">
+    <ele>9.299</ele>
+    <name>RUSSAFA - CIRIL AMOROS</name>
+    <cmt>RUSSAFA - CIRIL AMOROS</cmt>
+    <desc>RUSSAFA - CIRIL AMOROS</desc>
+  </wpt>
+  <wpt lat="39.456912279" lon="-0.347448140">
+    <ele>0.000</ele>
+    <name>R</name>
+    <cmt>R</cmt>
+    <desc>R</desc>
+  </wpt>
+  <wpt lat="39.457678882" lon="-0.348206581">
+    <ele>0.000</ele>
+    <name>R</name>
+    <cmt>R</cmt>
+    <desc>R</desc>
+  </wpt>
+  <trk>
+    <name>35 APTTUV</name>
+    <trkseg>
+      <trkpt lat="39.465246626" lon="-0.373941146">
+        <ele>9.702</ele>
+      </trkpt>
+      <trkpt lat="39.465111731" lon="-0.373868757">
+        <ele>9.702</ele>
+      </trkpt>
+      <trkpt lat="39.464648856" lon="-0.373526411">
+        <ele>9.084</ele>
+      </trkpt>
+      <trkpt lat="39.463971063" lon="-0.372866733">
+        <ele>8.573</ele>
+      </trkpt>
+      <trkpt lat="39.463718720" lon="-0.372587207">
+        <ele>8.465</ele>
+      </trkpt>
+      <trkpt lat="39.463480219" lon="-0.372148016">
+        <ele>8.466</ele>
+      </trkpt>
+      <trkpt lat="39.463297089" lon="-0.371877171">
+        <ele>8.465</ele>
+      </trkpt>
+      <trkpt lat="39.462623145" lon="-0.371300537">
+        <ele>8.465</ele>
+      </trkpt>
+      <trkpt lat="39.461701332" lon="-0.370518778">
+        <ele>8.442</ele>
+      </trkpt>
+      <trkpt lat="39.460830522" lon="-0.369801436">
+        <ele>7.848</ele>
+      </trkpt>
+      <trkpt lat="39.460547469" lon="-0.369640506">
+        <ele>8.465</ele>
+      </trkpt>
+      <trkpt lat="39.459807008" lon="-0.369344336">
+        <ele>7.847</ele>
+      </trkpt>
+      <trkpt lat="39.459748060" lon="-0.369210765">
+        <ele>7.847</ele>
+      </trkpt>
+      <trkpt lat="39.459781404" lon="-0.369075738">
+        <ele>7.847</ele>
+      </trkpt>
+      <trkpt lat="39.460489618" lon="-0.367451733">
+        <ele>7.847</ele>
+      </trkpt>
+      <trkpt lat="39.460944735" lon="-0.366363524">
+        <ele>7.847</ele>
+      </trkpt>
+      <trkpt lat="39.460935634" lon="-0.366214220">
+        <ele>7.847</ele>
+      </trkpt>
+      <trkpt lat="39.460803859" lon="-0.366096851">
+        <ele>7.751</ele>
+      </trkpt>
+      <trkpt lat="39.459240675" lon="-0.364984193">
+        <ele>6.611</ele>
+      </trkpt>
+      <trkpt lat="39.456994763" lon="-0.363403189">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.456943275" lon="-0.363337378">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.456865729" lon="-0.363074840">
+        <ele>5.435</ele>
+      </trkpt>
+      <trkpt lat="39.456692090" lon="-0.362945676">
+        <ele>5.471</ele>
+      </trkpt>
+      <trkpt lat="39.456557235" lon="-0.362983940">
+        <ele>5.136</ele>
+      </trkpt>
+      <trkpt lat="39.456454574" lon="-0.363022988">
+        <ele>4.841</ele>
+      </trkpt>
+      <trkpt lat="39.456315916" lon="-0.362910115">
+        <ele>4.795</ele>
+      </trkpt>
+      <trkpt lat="39.454883009" lon="-0.361907586">
+        <ele>5.504</ele>
+      </trkpt>
+      <trkpt lat="39.454594075" lon="-0.361688662">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.454514766" lon="-0.361586589">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.454495313" lon="-0.361479608">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.454424370" lon="-0.361308002">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.454395846" lon="-0.361141241">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.454451385" lon="-0.360958393">
+        <ele>5.431</ele>
+      </trkpt>
+      <trkpt lat="39.455832195" lon="-0.357741787">
+        <ele>6.911</ele>
+      </trkpt>
+      <trkpt lat="39.456601317" lon="-0.356089765">
+        <ele>6.611</ele>
+      </trkpt>
+      <trkpt lat="39.456614561" lon="-0.355853023">
+        <ele>6.995</ele>
+      </trkpt>
+      <trkpt lat="39.456418787" lon="-0.355612806">
+        <ele>6.611</ele>
+      </trkpt>
+      <trkpt lat="39.456168962" lon="-0.355380866">
+        <ele>6.799</ele>
+      </trkpt>
+      <trkpt lat="39.455822186" lon="-0.355002008">
+        <ele>6.038</ele>
+      </trkpt>
+      <trkpt lat="39.455245879" lon="-0.354148498">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.454584149" lon="-0.353107014">
+        <ele>4.910</ele>
+      </trkpt>
+      <trkpt lat="39.454089291" lon="-0.352398393">
+        <ele>4.756</ele>
+      </trkpt>
+      <trkpt lat="39.453931772" lon="-0.352122730">
+        <ele>3.293</ele>
+      </trkpt>
+      <trkpt lat="39.453918002" lon="-0.351843622">
+        <ele>4.183</ele>
+      </trkpt>
+      <trkpt lat="39.453867544" lon="-0.351593344">
+        <ele>4.429</ele>
+      </trkpt>
+      <trkpt lat="39.453781878" lon="-0.351422161">
+        <ele>4.723</ele>
+      </trkpt>
+      <trkpt lat="39.455909898" lon="-0.348216946">
+        <ele>2.939</ele>
+      </trkpt>
+      <trkpt lat="39.456164179" lon="-0.348154094">
+        <ele>3.737</ele>
+      </trkpt>
+      <trkpt lat="39.456408916" lon="-0.348153848">
+        <ele>3.520</ele>
+      </trkpt>
+      <trkpt lat="39.456695292" lon="-0.347917439">
+        <ele>3.520</ele>
+      </trkpt>
+      <trkpt lat="39.456870791" lon="-0.347819463">
+        <ele>3.310</ele>
+      </trkpt>
+      <trkpt lat="39.456988192" lon="-0.347853061">
+        <ele>3.520</ele>
+      </trkpt>
+      <trkpt lat="39.457357564" lon="-0.348048040">
+        <ele>3.524</ele>
+      </trkpt>
+      <trkpt lat="39.457881730" lon="-0.348292337">
+        <ele>3.330</ele>
+      </trkpt>
+      <trkpt lat="39.458567714" lon="-0.348457738">
+        <ele>3.774</ele>
+      </trkpt>
+      <trkpt lat="39.459195373" lon="-0.348473925">
+        <ele>4.138</ele>
+      </trkpt>
+      <trkpt lat="39.459732650" lon="-0.348346864">
+        <ele>3.797</ele>
+      </trkpt>
+      <trkpt lat="39.460532562" lon="-0.348041715">
+        <ele>3.928</ele>
+      </trkpt>
+      <trkpt lat="39.461202493" lon="-0.347671327">
+        <ele>3.630</ele>
+      </trkpt>
+      <trkpt lat="39.462511752" lon="-0.346999376">
+        <ele>3.864</ele>
+      </trkpt>
+      <trkpt lat="39.462556594" lon="-0.347045090">
+        <ele>3.915</ele>
+      </trkpt>
+      <trkpt lat="39.463236525" lon="-0.349326670">
+        <ele>4.866</ele>
+      </trkpt>
+      <trkpt lat="39.463318681" lon="-0.349439997">
+        <ele>4.757</ele>
+      </trkpt>
+      <trkpt lat="39.464334195" lon="-0.348914234">
+        <ele>5.350</ele>
+      </trkpt>
+      <trkpt lat="39.464441854" lon="-0.348833394">
+        <ele>5.350</ele>
+      </trkpt>
+      <trkpt lat="39.464457256" lon="-0.348698227">
+        <ele>4.511</ele>
+      </trkpt>
+      <trkpt lat="39.463823199" lon="-0.346514849">
+        <ele>4.110</ele>
+      </trkpt>
+      <trkpt lat="39.463720047" lon="-0.346302982">
+        <ele>3.525</ele>
+      </trkpt>
+      <trkpt lat="39.463614499" lon="-0.346305581">
+        <ele>3.672</ele>
+      </trkpt>
+      <trkpt lat="39.462019410" lon="-0.347106616">
+        <ele>4.138</ele>
+      </trkpt>
+      <trkpt lat="39.460788909" lon="-0.347709271">
+        <ele>3.520</ele>
+      </trkpt>
+      <trkpt lat="39.460258916" lon="-0.347941386">
+        <ele>4.139</ele>
+      </trkpt>
+      <trkpt lat="39.459790263" lon="-0.348135330">
+        <ele>4.138</ele>
+      </trkpt>
+      <trkpt lat="39.459437294" lon="-0.348227226">
+        <ele>4.138</ele>
+      </trkpt>
+      <trkpt lat="39.458977051" lon="-0.348297058">
+        <ele>4.139</ele>
+      </trkpt>
+      <trkpt lat="39.458492085" lon="-0.348266912">
+        <ele>3.755</ele>
+      </trkpt>
+      <trkpt lat="39.458021872" lon="-0.348131495">
+        <ele>3.520</ele>
+      </trkpt>
+      <trkpt lat="39.457608346" lon="-0.347973630">
+        <ele>3.520</ele>
+      </trkpt>
+      <trkpt lat="39.457080264" lon="-0.347616514">
+        <ele>3.242</ele>
+      </trkpt>
+      <trkpt lat="39.456887616" lon="-0.347427513">
+        <ele>2.978</ele>
+      </trkpt>
+      <trkpt lat="39.456791117" lon="-0.347182946">
+        <ele>3.275</ele>
+      </trkpt>
+      <trkpt lat="39.456585281" lon="-0.346905552">
+        <ele>2.976</ele>
+      </trkpt>
+      <trkpt lat="39.456341545" lon="-0.346796488">
+        <ele>2.999</ele>
+      </trkpt>
+      <trkpt lat="39.456143837" lon="-0.346806660">
+        <ele>2.902</ele>
+      </trkpt>
+      <trkpt lat="39.455826964" lon="-0.347117340">
+        <ele>3.450</ele>
+      </trkpt>
+      <trkpt lat="39.455738379" lon="-0.347402401">
+        <ele>3.521</ele>
+      </trkpt>
+      <trkpt lat="39.455738906" lon="-0.347719472">
+        <ele>4.138</ele>
+      </trkpt>
+      <trkpt lat="39.455746792" lon="-0.347986522">
+        <ele>3.883</ele>
+      </trkpt>
+      <trkpt lat="39.454930814" lon="-0.349203637">
+        <ele>0.430</ele>
+      </trkpt>
+      <trkpt lat="39.453674250" lon="-0.351036833">
+        <ele>4.600</ele>
+      </trkpt>
+      <trkpt lat="39.453506071" lon="-0.351270663">
+        <ele>4.343</ele>
+      </trkpt>
+      <trkpt lat="39.453191208" lon="-0.351315425">
+        <ele>4.139</ele>
+      </trkpt>
+      <trkpt lat="39.452900846" lon="-0.351626622">
+        <ele>4.293</ele>
+      </trkpt>
+      <trkpt lat="39.452867855" lon="-0.351954716">
+        <ele>4.139</ele>
+      </trkpt>
+      <trkpt lat="39.452975657" lon="-0.352435372">
+        <ele>4.171</ele>
+      </trkpt>
+      <trkpt lat="39.453282076" lon="-0.352646627">
+        <ele>4.314</ele>
+      </trkpt>
+      <trkpt lat="39.453518029" lon="-0.352751544">
+        <ele>4.139</ele>
+      </trkpt>
+      <trkpt lat="39.453769332" lon="-0.352960255">
+        <ele>4.757</ele>
+      </trkpt>
+      <trkpt lat="39.454168468" lon="-0.353422258">
+        <ele>4.756</ele>
+      </trkpt>
+      <trkpt lat="39.454512240" lon="-0.354010207">
+        <ele>4.757</ele>
+      </trkpt>
+      <trkpt lat="39.454810296" lon="-0.354590448">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.455199398" lon="-0.355228242">
+        <ele>6.531</ele>
+      </trkpt>
+      <trkpt lat="39.455780772" lon="-0.355861170">
+        <ele>6.611</ele>
+      </trkpt>
+      <trkpt lat="39.456237016" lon="-0.356220521">
+        <ele>6.024</ele>
+      </trkpt>
+      <trkpt lat="39.456283576" lon="-0.356336103">
+        <ele>6.028</ele>
+      </trkpt>
+      <trkpt lat="39.456089746" lon="-0.356715380">
+        <ele>6.048</ele>
+      </trkpt>
+      <trkpt lat="39.454788719" lon="-0.359699773">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.454252020" lon="-0.360978812">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.454086673" lon="-0.361084182">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.453974836" lon="-0.361192595">
+        <ele>4.904</ele>
+      </trkpt>
+      <trkpt lat="39.453950405" lon="-0.361518284">
+        <ele>5.238</ele>
+      </trkpt>
+      <trkpt lat="39.454019502" lon="-0.361683432">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.454177302" lon="-0.361745956">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.454323658" lon="-0.361730586">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.454480059" lon="-0.361816220">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.455646341" lon="-0.362658785">
+        <ele>4.757</ele>
+      </trkpt>
+      <trkpt lat="39.456348798" lon="-0.363143786">
+        <ele>4.782</ele>
+      </trkpt>
+      <trkpt lat="39.456418182" lon="-0.363279872">
+        <ele>5.012</ele>
+      </trkpt>
+      <trkpt lat="39.456450102" lon="-0.363424920">
+        <ele>4.883</ele>
+      </trkpt>
+      <trkpt lat="39.456507612" lon="-0.363497559">
+        <ele>4.953</ele>
+      </trkpt>
+      <trkpt lat="39.456674729" lon="-0.363567248">
+        <ele>5.453</ele>
+      </trkpt>
+      <trkpt lat="39.456804173" lon="-0.363511390">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.456928184" lon="-0.363574239">
+        <ele>5.375</ele>
+      </trkpt>
+      <trkpt lat="39.458122611" lon="-0.364385525">
+        <ele>5.993</ele>
+      </trkpt>
+      <trkpt lat="39.459746388" lon="-0.365569907">
+        <ele>7.229</ele>
+      </trkpt>
+      <trkpt lat="39.460633409" lon="-0.366182620">
+        <ele>7.229</ele>
+      </trkpt>
+      <trkpt lat="39.460751568" lon="-0.366288062">
+        <ele>7.599</ele>
+      </trkpt>
+      <trkpt lat="39.460756893" lon="-0.366413725">
+        <ele>7.760</ele>
+      </trkpt>
+      <trkpt lat="39.460047971" lon="-0.368111211">
+        <ele>7.848</ele>
+      </trkpt>
+      <trkpt lat="39.460042605" lon="-0.368229460">
+        <ele>7.848</ele>
+      </trkpt>
+      <trkpt lat="39.462141887" lon="-0.369713687">
+        <ele>8.465</ele>
+      </trkpt>
+      <trkpt lat="39.463869091" lon="-0.370934025">
+        <ele>8.898</ele>
+      </trkpt>
+      <trkpt lat="39.465318160" lon="-0.371956641">
+        <ele>8.755</ele>
+      </trkpt>
+      <trkpt lat="39.465408416" lon="-0.372009440">
+        <ele>8.756</ele>
+      </trkpt>
+      <trkpt lat="39.465457928" lon="-0.372194237">
+        <ele>8.783</ele>
+      </trkpt>
+      <trkpt lat="39.465498697" lon="-0.372262113">
+        <ele>8.808</ele>
+      </trkpt>
+      <trkpt lat="39.465638443" lon="-0.372348742">
+        <ele>9.084</ele>
+      </trkpt>
+      <trkpt lat="39.465726886" lon="-0.372302914">
+        <ele>9.084</ele>
+      </trkpt>
+      <trkpt lat="39.465837812" lon="-0.372319819">
+        <ele>9.084</ele>
+      </trkpt>
+      <trkpt lat="39.466453698" lon="-0.372740377">
+        <ele>9.084</ele>
+      </trkpt>
+      <trkpt lat="39.467641214" lon="-0.373543389">
+        <ele>9.286</ele>
+      </trkpt>
+      <trkpt lat="39.467804373" lon="-0.373687035">
+        <ele>9.144</ele>
+      </trkpt>
+      <trkpt lat="39.467913822" lon="-0.373770348">
+        <ele>9.423</ele>
+      </trkpt>
+      <trkpt lat="39.468024973" lon="-0.373827018">
+        <ele>9.702</ele>
+      </trkpt>
+      <trkpt lat="39.469087706" lon="-0.373860762">
+        <ele>9.702</ele>
+      </trkpt>
+      <trkpt lat="39.469146385" lon="-0.373902988">
+        <ele>9.702</ele>
+      </trkpt>
+      <trkpt lat="39.469171488" lon="-0.376563097">
+        <ele>10.320</ele>
+      </trkpt>
+      <trkpt lat="39.469138915" lon="-0.376748750">
+        <ele>10.320</ele>
+      </trkpt>
+      <trkpt lat="39.468103045" lon="-0.376900313">
+        <ele>10.669</ele>
+      </trkpt>
+      <trkpt lat="39.467770905" lon="-0.376934268">
+        <ele>10.443</ele>
+      </trkpt>
+      <trkpt lat="39.467674155" lon="-0.376893274">
+        <ele>10.348</ele>
+      </trkpt>
+      <trkpt lat="39.467568893" lon="-0.376799421">
+        <ele>10.253</ele>
+      </trkpt>
+      <trkpt lat="39.467249140" lon="-0.375566818">
+        <ele>9.702</ele>
+      </trkpt>
+      <trkpt lat="39.467059590" lon="-0.374848249">
+        <ele>9.306</ele>
+      </trkpt>
+      <trkpt lat="39.466785268" lon="-0.374788689">
+        <ele>9.084</ele>
+      </trkpt>
+      <trkpt lat="39.465246626" lon="-0.373941146">
+        <ele>9.702</ele>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
