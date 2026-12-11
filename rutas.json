@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizadoEn": "2026-12-11T12:28:17Z",
+  "actualizadoEn": "2026-12-11T23:01:28Z",
   "totalRutas": 92,
   "rutas": [
     {
@@ -13,7 +13,8 @@
       ],
       "archivoGpx": "Rutas_visibles/10_BENIMACLET___SANT_MAECEL_LI_APTTUV/10_BENIMACLET___SANT_MAECEL.LI_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/10_BENIMACLET___SANT_MAECEL_LI_APTTUV/10_BENIMACLET___SANT_MAECEL.LI_APTTUV.gpx",
-      "tamanoBytes": 42855
+      "tamanoBytes": 42855,
+      "sha256": "d279b2cbe5c58fd9a6635a1307ada9120ff029462551d24808bcfdf568a0f1ed"
     },
     {
       "identificador": "Rutas_visibles__11_PATRAIX___ORRIOLS_APTTUV__11i_MERCADO_JUEVES_PATRAIX___ORRIOLS_APTTUV",
@@ -25,7 +26,8 @@
       ],
       "archivoGpx": "Rutas_visibles/11_PATRAIX___ORRIOLS_APTTUV/11i_MERCADO_JUEVES_PATRAIX___ORRIOLS_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/11_PATRAIX___ORRIOLS_APTTUV/11i_MERCADO_JUEVES_PATRAIX___ORRIOLS_APTTUV.gpx",
-      "tamanoBytes": 32542
+      "tamanoBytes": 32542,
+      "sha256": "fb868b73618f825b0ad06e3fe24ff0d2b8a735919d39581245068ca8a9d67684"
     },
     {
       "identificador": "Rutas_visibles__11_PATRAIX___ORRIOLS_APTTUV__11i_obras_30-9-26_PATRAIX___ORRIOLS",
@@ -37,7 +39,8 @@
       ],
       "archivoGpx": "Rutas_visibles/11_PATRAIX___ORRIOLS_APTTUV/11i_obras_30-9-26_PATRAIX___ORRIOLS.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/11_PATRAIX___ORRIOLS_APTTUV/11i_obras_30-9-26_PATRAIX___ORRIOLS.gpx",
-      "tamanoBytes": 31758
+      "tamanoBytes": 31758,
+      "sha256": "f5c7f9beec565f8e1d52030cbaf906849c7a4caf2e41321f0ec8b8d29f22593a"
     },
     {
       "identificador": "Rutas_visibles__11_PATRAIX___ORRIOLS_APTTUV__11i_PATRAIX___ORRIOLS_APTTUV",
@@ -49,7 +52,8 @@
       ],
       "archivoGpx": "Rutas_visibles/11_PATRAIX___ORRIOLS_APTTUV/11i_PATRAIX___ORRIOLS_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/11_PATRAIX___ORRIOLS_APTTUV/11i_PATRAIX___ORRIOLS_APTTUV.gpx",
-      "tamanoBytes": 32170
+      "tamanoBytes": 32170,
+      "sha256": "4bacf003784a256fcd6831ec1efa87c25f012dc9283d3f848a6bdfd47afbe57b"
     },
     {
       "identificador": "Rutas_visibles__12_CIUTAT_ART_FALLER___PL_AMERICA_APTTUV__12i_CIUTAT_ART._FALLER___PL._AMERICA_APTTUV",
@@ -61,7 +65,8 @@
       ],
       "archivoGpx": "Rutas_visibles/12_CIUTAT_ART_FALLER___PL_AMERICA_APTTUV/12i_CIUTAT_ART._FALLER___PL._AMERICA_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/12_CIUTAT_ART_FALLER___PL_AMERICA_APTTUV/12i_CIUTAT_ART._FALLER___PL._AMERICA_APTTUV.gpx",
-      "tamanoBytes": 34197
+      "tamanoBytes": 34197,
+      "sha256": "2e580b4ae7dd24e844722649d223a1bcba723f2047912f92118e839fa92df598"
     },
     {
       "identificador": "Rutas_visibles__12_CIUTAT_ART_FALLER___PL_AMERICA_APTTUV__12i_MERCADO_JUEVES_CIUTAT_ART._FALLER___PL._AMERICA",
@@ -73,7 +78,8 @@
       ],
       "archivoGpx": "Rutas_visibles/12_CIUTAT_ART_FALLER___PL_AMERICA_APTTUV/12i_MERCADO_JUEVES_CIUTAT_ART._FALLER___PL._AMERICA.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/12_CIUTAT_ART_FALLER___PL_AMERICA_APTTUV/12i_MERCADO_JUEVES_CIUTAT_ART._FALLER___PL._AMERICA.gpx",
-      "tamanoBytes": 35662
+      "tamanoBytes": 35662,
+      "sha256": "56a2996ff4320dcadeb7f794c2255feabec8bf4a13393ec71978175a7ce732bc"
     },
     {
       "identificador": "Rutas_visibles__13_LA_FONTETA___C_ARTS_I_CIENCIES_PORTA_DE_LA_MAR__13_LA_FONTETA__C_ART_I_CIENCIES___PORTA_DE_LA_MAR_APTTUV",
@@ -85,7 +91,8 @@
       ],
       "archivoGpx": "Rutas_visibles/13_LA_FONTETA___C_ARTS_I_CIENCIES_PORTA_DE_LA_MAR/13_LA_FONTETA__C_ART_I_CIENCIES___PORTA_DE_LA_MAR_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/13_LA_FONTETA___C_ARTS_I_CIENCIES_PORTA_DE_LA_MAR/13_LA_FONTETA__C_ART_I_CIENCIES___PORTA_DE_LA_MAR_APTTUV.gpx",
-      "tamanoBytes": 20974
+      "tamanoBytes": 20974,
+      "sha256": "56cd33f7224590c2a82bdfd8f7714f4dacc773babd8c4a429156336469775f30"
     },
     {
       "identificador": "Rutas_visibles__14_ESTACIÓ_DEL_NORD___CASTELLAR__14_FORN_D´ALCEDO__PINEDO___ESTACIO_DEL_NORD",
@@ -97,7 +104,8 @@
       ],
       "archivoGpx": "Rutas_visibles/14_ESTACIÓ_DEL_NORD___CASTELLAR/14_FORN_D´ALCEDO__PINEDO___ESTACIO_DEL_NORD.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/14_ESTACIÓ_DEL_NORD___CASTELLAR/14_FORN_D´ALCEDO__PINEDO___ESTACIO_DEL_NORD.gpx",
-      "tamanoBytes": 46656
+      "tamanoBytes": 46656,
+      "sha256": "4397e9f9fd287862b4883cd3c7d7c7b6238f24c491dbba5a41b6528ff0f91d23"
     },
     {
       "identificador": "Rutas_visibles__16_VINALESA___POETA_QUEROL__16_VINALESA___PORTA_DE_LA_MAR_APTTUV",
@@ -109,7 +117,8 @@
       ],
       "archivoGpx": "Rutas_visibles/16_VINALESA___POETA_QUEROL/16_VINALESA___PORTA_DE_LA_MAR_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/16_VINALESA___POETA_QUEROL/16_VINALESA___PORTA_DE_LA_MAR_APTTUV.gpx",
-      "tamanoBytes": 41689
+      "tamanoBytes": 41689,
+      "sha256": "352e449d5072a3c5d3e25b4913298cec090d7955e990aa227191c1712e243fa4"
     },
     {
       "identificador": "Rutas_visibles__18_HOSPITAL_DR_PESET___UNIVERSITATS__18_Desvío_Illa_Formentera_HOSPITAL_DR._PESET___PLATGES",
@@ -121,7 +130,8 @@
       ],
       "archivoGpx": "Rutas_visibles/18_HOSPITAL_DR_PESET___UNIVERSITATS/18_Desvío_Illa_Formentera_HOSPITAL_DR._PESET___PLATGES.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/18_HOSPITAL_DR_PESET___UNIVERSITATS/18_Desvío_Illa_Formentera_HOSPITAL_DR._PESET___PLATGES.gpx",
-      "tamanoBytes": 35330
+      "tamanoBytes": 35330,
+      "sha256": "7e1d9557b36eabbeaf611045552cfed10143a3f517b76dd07edab5ce177afce0"
     },
     {
       "identificador": "Rutas_visibles__18_HOSPITAL_DR_PESET___UNIVERSITATS__18_HOSPITAL_DR._PESET___TARONGERS_APTTUV",
@@ -133,7 +143,8 @@
       ],
       "archivoGpx": "Rutas_visibles/18_HOSPITAL_DR_PESET___UNIVERSITATS/18_HOSPITAL_DR._PESET___TARONGERS_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/18_HOSPITAL_DR_PESET___UNIVERSITATS/18_HOSPITAL_DR._PESET___TARONGERS_APTTUV.gpx",
-      "tamanoBytes": 33712
+      "tamanoBytes": 33712,
+      "sha256": "849d3dcb5413e94c6a08812d11894b3b0d1fe7280edc583c65993b0a44429050"
     },
     {
       "identificador": "Rutas_visibles__18_HOSPITAL_DR_PESET___UNIVERSITATS__18_🏖️VERANO_HOSPITAL_DR._PESET___PLATGES",
@@ -145,7 +156,8 @@
       ],
       "archivoGpx": "Rutas_visibles/18_HOSPITAL_DR_PESET___UNIVERSITATS/18_🏖️VERANO_HOSPITAL_DR._PESET___PLATGES.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/18_HOSPITAL_DR_PESET___UNIVERSITATS/18_🏖️VERANO_HOSPITAL_DR._PESET___PLATGES.gpx",
-      "tamanoBytes": 41720
+      "tamanoBytes": 41720,
+      "sha256": "eba43155fe960e44c38899d7a1f190d698d8e6c7faa8abbd242f2a3fb56c24d8"
     },
     {
       "identificador": "Rutas_visibles__19_ESTACIÓ_DEL_NORD___LA_MARINA_LA_MALVA-ROSA__19_ESTACIO_DEL_NORD___LA_MARINA___LA_MALVAROSA_APTTUV",
@@ -157,7 +169,8 @@
       ],
       "archivoGpx": "Rutas_visibles/19_ESTACIÓ_DEL_NORD___LA_MARINA_LA_MALVA-ROSA/19_ESTACIO_DEL_NORD___LA_MARINA___LA_MALVAROSA_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/19_ESTACIÓ_DEL_NORD___LA_MARINA_LA_MALVA-ROSA/19_ESTACIO_DEL_NORD___LA_MARINA___LA_MALVAROSA_APTTUV.gpx",
-      "tamanoBytes": 26907
+      "tamanoBytes": 26907,
+      "sha256": "2322faf4c897ed624d66057af1c08d5debe9620495a7fdb690bd437857b8afbe"
     },
     {
       "identificador": "Rutas_visibles__23_PORTA_DE_LA_MAR___FORN_D_ALCEDO__23_PORTA_DE_LA_MAR_-_FORN_D´ALCEDO_APTTUV",
@@ -169,7 +182,8 @@
       ],
       "archivoGpx": "Rutas_visibles/23_PORTA_DE_LA_MAR___FORN_D_ALCEDO/23_PORTA_DE_LA_MAR_-_FORN_D´ALCEDO_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/23_PORTA_DE_LA_MAR___FORN_D_ALCEDO/23_PORTA_DE_LA_MAR_-_FORN_D´ALCEDO_APTTUV.gpx",
-      "tamanoBytes": 120620
+      "tamanoBytes": 120620,
+      "sha256": "9da16d57a86dc91f49fbe07c8af6fbffada04c2847583a74dd3dbd951e577f6e"
     },
     {
       "identificador": "Rutas_visibles__24_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR__24_🏖️VERANO_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR",
@@ -181,7 +195,8 @@
       ],
       "archivoGpx": "Rutas_visibles/24_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR/24_🏖️VERANO_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/24_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR/24_🏖️VERANO_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR.gpx",
-      "tamanoBytes": 96133
+      "tamanoBytes": 96133,
+      "sha256": "a654bd5a0189646c1f5fad0435325fb15d8c830d822b8c10f9804fc2d5f6c10e"
     },
     {
       "identificador": "Rutas_visibles__24_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR__24i_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR_APTTUV",
@@ -193,7 +208,8 @@
       ],
       "archivoGpx": "Rutas_visibles/24_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR/24i_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/24_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR/24i_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR_APTTUV.gpx",
-      "tamanoBytes": 87048
+      "tamanoBytes": 87048,
+      "sha256": "09dbb4bdf7e1cf08319c422966dfe428fdaa959967dc2417231093f2fc304103"
     },
     {
       "identificador": "Rutas_visibles__25_PORTA_DE_LA_MAR___EL_SALER___EL_PERELLÓ__25_PORTA_DE_LA_MAR___EL_SALER___EL_PERELLÓ_APTTUV",
@@ -205,7 +221,8 @@
       ],
       "archivoGpx": "Rutas_visibles/25_PORTA_DE_LA_MAR___EL_SALER___EL_PERELLÓ/25_PORTA_DE_LA_MAR___EL_SALER___EL_PERELLÓ_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/25_PORTA_DE_LA_MAR___EL_SALER___EL_PERELLÓ/25_PORTA_DE_LA_MAR___EL_SALER___EL_PERELLÓ_APTTUV.gpx",
-      "tamanoBytes": 76679
+      "tamanoBytes": 76679,
+      "sha256": "d56938b7dcbb8ad8a0364fb34299c0e22b7cd69b4d1110b56a2468ab2b7bc7ef"
     },
     {
       "identificador": "Rutas_visibles__26_MONCADA_ALFARA___POETA_QUEROL__26_MONTCADA___ALFARA___PORTA_DE_LA_MAR_APTTUV",
@@ -217,7 +234,8 @@
       ],
       "archivoGpx": "Rutas_visibles/26_MONCADA_ALFARA___POETA_QUEROL/26_MONTCADA___ALFARA___PORTA_DE_LA_MAR_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/26_MONCADA_ALFARA___POETA_QUEROL/26_MONTCADA___ALFARA___PORTA_DE_LA_MAR_APTTUV.gpx",
-      "tamanoBytes": 54845
+      "tamanoBytes": 54845,
+      "sha256": "e50cd58ca61f17a46e543941e3a265a018ff5687427774295c867fd39a67158f"
     },
     {
       "identificador": "Rutas_visibles__27_LA_TORRE___MERCAT_CENTRAL__27_LA_TORRE___MERCAT_CENTRAL_APTTUV",
@@ -229,7 +247,8 @@
       ],
       "archivoGpx": "Rutas_visibles/27_LA TORRE___MERCAT_CENTRAL/27_LA_TORRE___MERCAT_CENTRAL_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/27_LA TORRE___MERCAT_CENTRAL/27_LA_TORRE___MERCAT_CENTRAL_APTTUV.gpx",
-      "tamanoBytes": 24444
+      "tamanoBytes": 24444,
+      "sha256": "5dd2b83930b5d5b646a362abbd15936a407e5547ac19f0679481db1f44904bad"
     },
     {
       "identificador": "Rutas_visibles__27_LA_TORRE___MERCAT_CENTRAL__27_LA_TORRE_MERCAT_CENTRAL_APTTUV",
@@ -241,7 +260,8 @@
       ],
       "archivoGpx": "Rutas_visibles/27_LA TORRE___MERCAT_CENTRAL/27_LA_TORRE_MERCAT_CENTRAL_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/27_LA TORRE___MERCAT_CENTRAL/27_LA_TORRE_MERCAT_CENTRAL_APTTUV.gpx",
-      "tamanoBytes": 24444
+      "tamanoBytes": 24444,
+      "sha256": "5dd2b83930b5d5b646a362abbd15936a407e5547ac19f0679481db1f44904bad"
     },
     {
       "identificador": "Rutas_visibles__28_CIUTAT_ART_FALLER___ESTACIÓ_DEL_NORD__28_CIUTAT_ART._FALLER___ESTACIO_DEL_NORD_APTTUV",
@@ -253,7 +273,8 @@
       ],
       "archivoGpx": "Rutas_visibles/28_CIUTAT_ART_FALLER___ESTACIÓ_DEL_NORD/28_CIUTAT_ART._FALLER___ESTACIO_DEL_NORD_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/28_CIUTAT_ART_FALLER___ESTACIÓ_DEL_NORD/28_CIUTAT_ART._FALLER___ESTACIO_DEL_NORD_APTTUV.gpx",
-      "tamanoBytes": 25464
+      "tamanoBytes": 25464,
+      "sha256": "4f0fd57f69ccd9bbd936ed69498823e3354323ac84136889698e40cd1017a6cd"
     },
     {
       "identificador": "Rutas_visibles__30_NATZARET___HOSPITAL_CLÍNIC__30_NAZARET___HOSPITAL_CLINIC_APTTUV",
@@ -265,7 +286,8 @@
       ],
       "archivoGpx": "Rutas_visibles/30_NATZARET___HOSPITAL_CLÍNIC/30_NAZARET___HOSPITAL_CLINIC_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/30_NATZARET___HOSPITAL_CLÍNIC/30_NAZARET___HOSPITAL_CLINIC_APTTUV.gpx",
-      "tamanoBytes": 29455
+      "tamanoBytes": 29455,
+      "sha256": "201dacdc971c8af90dc1ef2e96e751fa7744432141abe3654da741075ba59988"
     },
     {
       "identificador": "Rutas_visibles__31_LA_PATACONA_LA_MALVA-ROSA___EST_J_SOROLLA__31_LA_PATACONA___LA_MALVARROSA___ESTACION_JOAQUIN_SOROLLA_APTTUV",
@@ -277,7 +299,8 @@
       ],
       "archivoGpx": "Rutas_visibles/31_LA_PATACONA_LA_MALVA-ROSA___EST_J_SOROLLA/31_LA_PATACONA___LA_MALVARROSA___ESTACION_JOAQUIN_SOROLLA_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/31_LA_PATACONA_LA_MALVA-ROSA___EST_J_SOROLLA/31_LA_PATACONA___LA_MALVARROSA___ESTACION_JOAQUIN_SOROLLA_APTTUV.gpx",
-      "tamanoBytes": 52172
+      "tamanoBytes": 52172,
+      "sha256": "f45f19fbb4e83e65a663c1ee715b0852fd1bd3ccb138e15cd7ea1af4a0f90535"
     },
     {
       "identificador": "Rutas_visibles__32_PASSEIG_MARITIM___ESTACIO_DEL_NORD_APTTUV__32_Desvio_Obras_01-09-26_PASSEIG_MARITIM_-_ESTACIO_DEL_NORD_APTTUV",
@@ -289,7 +312,8 @@
       ],
       "archivoGpx": "Rutas_visibles/32_PASSEIG_MARITIM___ESTACIO_DEL_NORD_APTTUV/32_Desvio_Obras_01-09-26_PASSEIG_MARITIM_-_ESTACIO_DEL_NORD_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/32_PASSEIG_MARITIM___ESTACIO_DEL_NORD_APTTUV/32_Desvio_Obras_01-09-26_PASSEIG_MARITIM_-_ESTACIO_DEL_NORD_APTTUV.gpx",
-      "tamanoBytes": 41688
+      "tamanoBytes": 41688,
+      "sha256": "0502086b400113a4000e8c143814d8ed7060c3fbe2be41f0292c1a7cf2f25b53"
     },
     {
       "identificador": "Rutas_visibles__32_PASSEIG_MARITIM___ESTACIO_DEL_NORD_APTTUV__32_PASSEIG_MARITIM_-_ESTACIO_DEL_NORD_APTTUV",
@@ -301,7 +325,8 @@
       ],
       "archivoGpx": "Rutas_visibles/32_PASSEIG_MARITIM___ESTACIO_DEL_NORD_APTTUV/32_PASSEIG_MARITIM_-_ESTACIO_DEL_NORD_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/32_PASSEIG_MARITIM___ESTACIO_DEL_NORD_APTTUV/32_PASSEIG_MARITIM_-_ESTACIO_DEL_NORD_APTTUV.gpx",
-      "tamanoBytes": 38880
+      "tamanoBytes": 38880,
+      "sha256": "c725bb8aba637c0c6bb991fc9c1dfecb305b4886c4af6095f79f9a24fba428f8"
     },
     {
       "identificador": "Rutas_visibles__32_PASSEIG_MARITIM___ESTACIO_DEL_NORD_APTTUV__32i_MERCADO_PASSEIG_MARITIM_-_ESTACIO_DEL_NORD_APTTUV",
@@ -313,7 +338,8 @@
       ],
       "archivoGpx": "Rutas_visibles/32_PASSEIG_MARITIM___ESTACIO_DEL_NORD_APTTUV/32i_MERCADO_PASSEIG_MARITIM_-_ESTACIO_DEL_NORD_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/32_PASSEIG_MARITIM___ESTACIO_DEL_NORD_APTTUV/32i_MERCADO_PASSEIG_MARITIM_-_ESTACIO_DEL_NORD_APTTUV.gpx",
-      "tamanoBytes": 43249
+      "tamanoBytes": 43249,
+      "sha256": "708d9a891a4be4ca89102ec0be1dab177aab536e369f9559daf5167187dde9ca"
     },
     {
       "identificador": "Rutas_visibles__32_PASSEIG_MARITIM___ESTACIO_DEL_NORD_APTTUV__32i_PASSEIG_MARITIM_-_ESTACIO_DEL_NORD_APTTUV",
@@ -325,7 +351,8 @@
       ],
       "archivoGpx": "Rutas_visibles/32_PASSEIG_MARITIM___ESTACIO_DEL_NORD_APTTUV/32i_PASSEIG_MARITIM_-_ESTACIO_DEL_NORD_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/32_PASSEIG_MARITIM___ESTACIO_DEL_NORD_APTTUV/32i_PASSEIG_MARITIM_-_ESTACIO_DEL_NORD_APTTUV.gpx",
-      "tamanoBytes": 39260
+      "tamanoBytes": 39260,
+      "sha256": "bb7111d57f028d0dde40c9d51fca342420f3b211dee519444bb899b00d5929b3"
     },
     {
       "identificador": "Rutas_visibles__35_ESTACIÓ_DEL_NORD___C_ARTS_I_CIÈNCIES_I_CANÀRIES__35_ESTACIO_DEL_NORD___C._ARTS_I_CIENCIES___I._CANARIES_APTTUV",
@@ -337,7 +364,8 @@
       ],
       "archivoGpx": "Rutas_visibles/35_ESTACIÓ_DEL_NORD___C_ARTS_I_CIÈNCIES_I_CANÀRIES/35_ESTACIO_DEL_NORD___C._ARTS_I_CIENCIES___I._CANARIES_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/35_ESTACIÓ_DEL_NORD___C_ARTS_I_CIÈNCIES_I_CANÀRIES/35_ESTACIO_DEL_NORD___C._ARTS_I_CIENCIES___I._CANARIES_APTTUV.gpx",
-      "tamanoBytes": 22631
+      "tamanoBytes": 22631,
+      "sha256": "81e873de368347da71ef6e02b6275eeedc07f3eb8ef9684aa12c415a400a2593"
     },
     {
       "identificador": "Rutas_visibles__35_ESTACIÓ_DEL_NORD___C_ARTS_I_CIÈNCIES_I_CANÀRIES__35i_🆕10-12-26_ESTACIO_DEL_NORD___C._ARTS_I_CIENCIES___I._CANARIES",
@@ -349,7 +377,8 @@
       ],
       "archivoGpx": "Rutas_visibles/35_ESTACIÓ_DEL_NORD___C_ARTS_I_CIÈNCIES_I_CANÀRIES/35i_🆕10-12-26_ESTACIO_DEL_NORD___C._ARTS_I_CIENCIES___I._CANARIES.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/35_ESTACIÓ_DEL_NORD___C_ARTS_I_CIÈNCIES_I_CANÀRIES/35i_🆕10-12-26_ESTACIO_DEL_NORD___C._ARTS_I_CIENCIES___I._CANARIES.gpx",
-      "tamanoBytes": 23531
+      "tamanoBytes": 23531,
+      "sha256": "8e7390cab8a35988612d5a7347a48a9c56bdd22b3cf70667743593026c3642d8"
     },
     {
       "identificador": "Rutas_visibles__40_UNIVERSITATS___ESTACIÓ_DEL_NORD__40_UNIVERSITATS___ESTACIO_DEL_NORD_APTTUV",
@@ -361,7 +390,8 @@
       ],
       "archivoGpx": "Rutas_visibles/40_UNIVERSITATS___ESTACIÓ_DEL_NORD/40_UNIVERSITATS___ESTACIO_DEL_NORD_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/40_UNIVERSITATS___ESTACIÓ_DEL_NORD/40_UNIVERSITATS___ESTACIO_DEL_NORD_APTTUV.gpx",
-      "tamanoBytes": 22814
+      "tamanoBytes": 22814,
+      "sha256": "15eb334d0ff6879d9e46ac00c3d39ce2c5e510a03125bfbd0d00325992b6e792"
     },
     {
       "identificador": "Rutas_visibles__4_PORT_NATZARET___PL__DE_L'AJUNTAMENT__4_PORT_NAZARET___POETA_QUEROL_APTTUV",
@@ -373,7 +403,8 @@
       ],
       "archivoGpx": "Rutas_visibles/4_PORT_NATZARET___PL_ DE_L'AJUNTAMENT/4_PORT_NAZARET___POETA_QUEROL_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/4_PORT_NATZARET___PL_ DE_L'AJUNTAMENT/4_PORT_NAZARET___POETA_QUEROL_APTTUV.gpx",
-      "tamanoBytes": 27185
+      "tamanoBytes": 27185,
+      "sha256": "123373925e1221b1f8921da9fbc1c9f547000330b765ac523cb292a36f20c7e0"
     },
     {
       "identificador": "Rutas_visibles__50_BENIMACLET___SANT_MARCELI__50i_BENIMACLET___SANT_MAECEL.LI_APTTUV",
@@ -385,7 +416,8 @@
       ],
       "archivoGpx": "Rutas_visibles/50_BENIMACLET___SANT_MARCELI/50i_BENIMACLET___SANT_MAECEL.LI_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/50_BENIMACLET___SANT_MARCELI/50i_BENIMACLET___SANT_MAECEL.LI_APTTUV.gpx",
-      "tamanoBytes": 38865
+      "tamanoBytes": 38865,
+      "sha256": "127fede486a6a0daee30d273b5a01ef91f21b5e772a43f5ebafa741d9a4fbe36"
     },
     {
       "identificador": "Rutas_visibles__51_SAN_ISIDRO___BENIMACLET__51i_mercado_SAN_ISIDRO___BENIMACLET",
@@ -397,7 +429,8 @@
       ],
       "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO___BENIMACLET/51i_mercado_SAN_ISIDRO___BENIMACLET.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO___BENIMACLET/51i_mercado_SAN_ISIDRO___BENIMACLET.gpx",
-      "tamanoBytes": 42033
+      "tamanoBytes": 42033,
+      "sha256": "71c01532df9382eb7c0858da0b58efa18fc4ed8170b21835d64355aa1a3a16d3"
     },
     {
       "identificador": "Rutas_visibles__51_SAN_ISIDRO___BENIMACLET__51i_SAN_ISIDRO___BENIMACLET",
@@ -409,7 +442,8 @@
       ],
       "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO___BENIMACLET/51i_SAN_ISIDRO___BENIMACLET.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO___BENIMACLET/51i_SAN_ISIDRO___BENIMACLET.gpx",
-      "tamanoBytes": 41196
+      "tamanoBytes": 41196,
+      "sha256": "a6861cbcf0ce1f72468f4391a6d6507cb497f0e34935955ff401b958873838c8"
     },
     {
       "identificador": "Rutas_visibles__58_ELS_ORRIOLS_TURIANOVA__58_10-12-26_ELS_ORRIOLS___TURIANOVA_APTTUV",
@@ -421,7 +455,8 @@
       ],
       "archivoGpx": "Rutas_visibles/58_ELS_ORRIOLS_TURIANOVA/58_10-12-26_ELS_ORRIOLS___TURIANOVA_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/58_ELS_ORRIOLS_TURIANOVA/58_10-12-26_ELS_ORRIOLS___TURIANOVA_APTTUV.gpx",
-      "tamanoBytes": 42659
+      "tamanoBytes": 42659,
+      "sha256": "77484389d7a863208d2f948e227045ad3491724ff83b09ae9685d21ae97edc1b"
     },
     {
       "identificador": "Rutas_visibles__59_ESTACIÓ_DEL_NORD___LA_TORRE____SOCIÓPOLIS__59_ESTACIO_DEL_NORD___LA_TORRE___SOCIOPOLIS",
@@ -433,7 +468,8 @@
       ],
       "archivoGpx": "Rutas_visibles/59_ESTACIÓ_DEL_NORD___LA_TORRE___ SOCIÓPOLIS/59_ESTACIO_DEL_NORD___LA_TORRE___SOCIOPOLIS.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/59_ESTACIÓ_DEL_NORD___LA_TORRE___ SOCIÓPOLIS/59_ESTACIO_DEL_NORD___LA_TORRE___SOCIOPOLIS.gpx",
-      "tamanoBytes": 29760
+      "tamanoBytes": 29760,
+      "sha256": "0d5a08c2d66b2d074765331ac31fd5957109f16de731b1f9eb8d05261dcbfcad"
     },
     {
       "identificador": "Rutas_visibles__59_ESTACIÓ_DEL_NORD___LA_TORRE____SOCIÓPOLIS__59i_obras_30-9-26_ESTACIO_DEL_NORD___LA_TORRE___SEDAVI___F._ALCEDO",
@@ -445,7 +481,8 @@
       ],
       "archivoGpx": "Rutas_visibles/59_ESTACIÓ_DEL_NORD___LA_TORRE___ SOCIÓPOLIS/59i_obras_30-9-26_ESTACIO_DEL_NORD___LA_TORRE___SEDAVI___F._ALCEDO.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/59_ESTACIÓ_DEL_NORD___LA_TORRE___ SOCIÓPOLIS/59i_obras_30-9-26_ESTACIO_DEL_NORD___LA_TORRE___SEDAVI___F._ALCEDO.gpx",
-      "tamanoBytes": 30236
+      "tamanoBytes": 30236,
+      "sha256": "66f97f794525855a6b0dc8671064034fb04139503e6c88af777cd4eb2b7b7d44"
     },
     {
       "identificador": "Rutas_visibles__60_ESTACIÓ_DEL_NORD___TORREFIEL__60i_EST_NORD_-_TORREFIEL_APTTUV",
@@ -457,7 +494,8 @@
       ],
       "archivoGpx": "Rutas_visibles/60_ESTACIÓ_DEL_NORD___TORREFIEL/60i_EST_NORD_-_TORREFIEL_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/60_ESTACIÓ_DEL_NORD___TORREFIEL/60i_EST_NORD_-_TORREFIEL_APTTUV.gpx",
-      "tamanoBytes": 19775
+      "tamanoBytes": 19775,
+      "sha256": "1584cba41a625beec16243c28864944b74ad77fa8b94e4a052e6ff50ca0c0ac1"
     },
     {
       "identificador": "Rutas_visibles__60_ESTACIÓ_DEL_NORD___TORREFIEL__60i_MERCADO_EST_NORD_-_TORREFIEL_APTTUV",
@@ -469,7 +507,8 @@
       ],
       "archivoGpx": "Rutas_visibles/60_ESTACIÓ_DEL_NORD___TORREFIEL/60i_MERCADO_EST_NORD_-_TORREFIEL_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/60_ESTACIÓ_DEL_NORD___TORREFIEL/60i_MERCADO_EST_NORD_-_TORREFIEL_APTTUV.gpx",
-      "tamanoBytes": 19775
+      "tamanoBytes": 19775,
+      "sha256": "9f41e73da9abe2762d81fd86d348bdee44a71630f9176e673a11a659585efd09"
     },
     {
       "identificador": "Rutas_visibles__60_ESTACIÓ_DEL_NORD___TORREFIEL__60i_obras_30-9-26_EST_NORD_-_TORREFIEL",
@@ -481,7 +520,8 @@
       ],
       "archivoGpx": "Rutas_visibles/60_ESTACIÓ_DEL_NORD___TORREFIEL/60i_obras_30-9-26_EST_NORD_-_TORREFIEL.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/60_ESTACIÓ_DEL_NORD___TORREFIEL/60i_obras_30-9-26_EST_NORD_-_TORREFIEL.gpx",
-      "tamanoBytes": 20542
+      "tamanoBytes": 20542,
+      "sha256": "36cf1ff3e4d0e348605791431a4b639a71db9403291efec2f517c447aa3abb41"
     },
     {
       "identificador": "Rutas_visibles__62_BENIMAMET___FIRA___ESTACIO_DEL_NORD_APTTUV__62_BENIMAMET___FIRA___ESTACIO_DEL_NORD_APTTUV",
@@ -493,7 +533,8 @@
       ],
       "archivoGpx": "Rutas_visibles/62_BENIMAMET___FIRA___ESTACIO_DEL_NORD_APTTUV/62_BENIMAMET___FIRA___ESTACIO_DEL_NORD_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/62_BENIMAMET___FIRA___ESTACIO_DEL_NORD_APTTUV/62_BENIMAMET___FIRA___ESTACIO_DEL_NORD_APTTUV.gpx",
-      "tamanoBytes": 46645
+      "tamanoBytes": 46645,
+      "sha256": "59af3de23abbc427a14ed778a61134eff3fc6d28c567f60226f7924686649a0e"
     },
     {
       "identificador": "Rutas_visibles__62_BENIMAMET___FIRA___ESTACIO_DEL_NORD_APTTUV__62_🏫Servicio_Instituto_BENIMAMET___FIRA___ESTACIO_DEL_NORD",
@@ -505,7 +546,8 @@
       ],
       "archivoGpx": "Rutas_visibles/62_BENIMAMET___FIRA___ESTACIO_DEL_NORD_APTTUV/62_🏫Servicio_Instituto_BENIMAMET___FIRA___ESTACIO_DEL_NORD.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/62_BENIMAMET___FIRA___ESTACIO_DEL_NORD_APTTUV/62_🏫Servicio_Instituto_BENIMAMET___FIRA___ESTACIO_DEL_NORD.gpx",
-      "tamanoBytes": 49727
+      "tamanoBytes": 49727,
+      "sha256": "bc570fa8bede45caa8de8f7d1ecb4f7807fa51451427c17e605cd335c020749f"
     },
     {
       "identificador": "Rutas_visibles__62_BENIMAMET___FIRA___ESTACIO_DEL_NORD_APTTUV__62i_obras_30-9-26_BENIMAMET___FIRA___ESTACIO_DEL_NORD",
@@ -517,7 +559,8 @@
       ],
       "archivoGpx": "Rutas_visibles/62_BENIMAMET___FIRA___ESTACIO_DEL_NORD_APTTUV/62i_obras_30-9-26_BENIMAMET___FIRA___ESTACIO_DEL_NORD.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/62_BENIMAMET___FIRA___ESTACIO_DEL_NORD_APTTUV/62i_obras_30-9-26_BENIMAMET___FIRA___ESTACIO_DEL_NORD.gpx",
-      "tamanoBytes": 47362
+      "tamanoBytes": 47362,
+      "sha256": "99498a906c2670355b663eb1e2b5023e10ad8dd5ffe8a8896a5fba9d140e5985"
     },
     {
       "identificador": "Rutas_visibles__63_CAMPUS_DE_BURJASSOT___ESTACIÓ_DEL_NORD__63_CAMPUS_DE_BURJASSOT___ESTACIO_DEL_NORD_APTTUV",
@@ -529,7 +572,8 @@
       ],
       "archivoGpx": "Rutas_visibles/63_CAMPUS_DE_BURJASSOT___ESTACIÓ_DEL_NORD/63_CAMPUS_DE_BURJASSOT___ESTACIO_DEL_NORD_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/63_CAMPUS_DE_BURJASSOT___ESTACIÓ_DEL_NORD/63_CAMPUS_DE_BURJASSOT___ESTACIO_DEL_NORD_APTTUV.gpx",
-      "tamanoBytes": 23195
+      "tamanoBytes": 23195,
+      "sha256": "74917f8b038b03ec34b29f6751b5f0eceb907e69d23c723a8dfbb6541f3318ba"
     },
     {
       "identificador": "Rutas_visibles__64_BENICALAP___EST_J_SOROLLA___HOSP_LA_FE__64_🚧OBRAS_PEREZ_GALDOS_BENICALAP___EST._J._SOROLLA___HOSP_LA_FE_APTTUV",
@@ -541,7 +585,8 @@
       ],
       "archivoGpx": "Rutas_visibles/64_BENICALAP___EST_J_SOROLLA___HOSP_LA_FE/64_🚧OBRAS_PEREZ_GALDOS_BENICALAP___EST._J._SOROLLA___HOSP_LA_FE_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/64_BENICALAP___EST_J_SOROLLA___HOSP_LA_FE/64_🚧OBRAS_PEREZ_GALDOS_BENICALAP___EST._J._SOROLLA___HOSP_LA_FE_APTTUV.gpx",
-      "tamanoBytes": 34886
+      "tamanoBytes": 34886,
+      "sha256": "9e64f843735850a3ec7affe7a772127e09476ec6333893e29318179a8dc3d5be"
     },
     {
       "identificador": "Rutas_visibles__67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV__67_ESTACIO_DEL_NORD___NOU_CAMPANAR_29-3-26",
@@ -553,7 +598,8 @@
       ],
       "archivoGpx": "Rutas_visibles/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_29-3-26.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_29-3-26.gpx",
-      "tamanoBytes": 26777
+      "tamanoBytes": 26777,
+      "sha256": "d8e9e2e79e786fc0214942158826c10e7a3b94b8e63ba462c16a7529dbddd712"
     },
     {
       "identificador": "Rutas_visibles__67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV__67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV",
@@ -565,7 +611,8 @@
       ],
       "archivoGpx": "Rutas_visibles/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV.gpx",
-      "tamanoBytes": 25196
+      "tamanoBytes": 25196,
+      "sha256": "f1bab12a282c6127dacd49e7e3a918862f196019730ee121e79615639dc94b0e"
     },
     {
       "identificador": "Rutas_visibles__67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV__67_🚧desvio_02-08-26_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV_(1)_(1)",
@@ -577,7 +624,8 @@
       ],
       "archivoGpx": "Rutas_visibles/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV/67_🚧desvio_02-08-26_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV_(1)_(1).gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV/67_🚧desvio_02-08-26_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV_(1)_(1).gpx",
-      "tamanoBytes": 26883
+      "tamanoBytes": 26883,
+      "sha256": "74732e6bab69509028deeb8553e2c80e65afb5b671e91e29042c4d324f720838"
     },
     {
       "identificador": "Rutas_visibles__67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV__67_🚧desvio_16-6-26_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV_(1)",
@@ -589,7 +637,8 @@
       ],
       "archivoGpx": "Rutas_visibles/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV/67_🚧desvio_16-6-26_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV_(1).gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV/67_🚧desvio_16-6-26_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV_(1).gpx",
-      "tamanoBytes": 26883
+      "tamanoBytes": 26883,
+      "sha256": "00eb264d003fa706c404473e32f6666adb4916f37850668978e04ed995d2518f"
     },
     {
       "identificador": "Rutas_visibles__67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV__67_🚧desvio_18-4-26_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV",
@@ -601,7 +650,8 @@
       ],
       "archivoGpx": "Rutas_visibles/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV/67_🚧desvio_18-4-26_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV/67_🚧desvio_18-4-26_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV.gpx",
-      "tamanoBytes": 25953
+      "tamanoBytes": 25953,
+      "sha256": "3e99f7da8617b4309ba87a02202eadd9d88816c0be1784d9e8f827a0ab7ff3ff"
     },
     {
       "identificador": "Rutas_visibles__67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV__67_🚧desvio_24-09-26_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV_(1)_(1)",
@@ -613,7 +663,8 @@
       ],
       "archivoGpx": "Rutas_visibles/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV/67_🚧desvio_24-09-26_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV_(1)_(1).gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV/67_🚧desvio_24-09-26_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV_(1)_(1).gpx",
-      "tamanoBytes": 26272
+      "tamanoBytes": 26272,
+      "sha256": "98e519416a51cf4dfdcb757aa96e15720dc8734d07f9453a14ac3a16adfb9222"
     },
     {
       "identificador": "Rutas_visibles__67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV__67_🚧desvio_9-4-26_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV",
@@ -625,7 +676,8 @@
       ],
       "archivoGpx": "Rutas_visibles/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV/67_🚧desvio_9-4-26_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV/67_🚧desvio_9-4-26_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV.gpx",
-      "tamanoBytes": 26697
+      "tamanoBytes": 26697,
+      "sha256": "934afa8fb7b12617ae519a7dae8d4841f6fe9535e74f0ee532dc8510a9e363f1"
     },
     {
       "identificador": "Rutas_visibles__6_TORREFIEL___HOSPITAL_LA_FE_APTTUV__6i_MERCADO_JUEVES_TORREFIEL___HOSPITAL_LA_FE",
@@ -637,7 +689,8 @@
       ],
       "archivoGpx": "Rutas_visibles/6_TORREFIEL___HOSPITAL_LA_FE_APTTUV/6i_MERCADO_JUEVES_TORREFIEL___HOSPITAL_LA_FE.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/6_TORREFIEL___HOSPITAL_LA_FE_APTTUV/6i_MERCADO_JUEVES_TORREFIEL___HOSPITAL_LA_FE.gpx",
-      "tamanoBytes": 50220
+      "tamanoBytes": 50220,
+      "sha256": "d84c00c063993e8f89255997b90765f138538fb66cc7682fbea30135323e0ce0"
     },
     {
       "identificador": "Rutas_visibles__6_TORREFIEL___HOSPITAL_LA_FE_APTTUV__6i_mercado_y_OBRAS_04-11-26_TORREFIEL___HOSPITAL_LA_FE",
@@ -649,7 +702,8 @@
       ],
       "archivoGpx": "Rutas_visibles/6_TORREFIEL___HOSPITAL_LA_FE_APTTUV/6i_mercado_y_OBRAS_04-11-26_TORREFIEL___HOSPITAL_LA_FE.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/6_TORREFIEL___HOSPITAL_LA_FE_APTTUV/6i_mercado_y_OBRAS_04-11-26_TORREFIEL___HOSPITAL_LA_FE.gpx",
-      "tamanoBytes": 50126
+      "tamanoBytes": 50126,
+      "sha256": "79e175b49ac8b3c48a51878f09526ea106ba1d9edf1ec765245b628cf6ca7c33"
     },
     {
       "identificador": "Rutas_visibles__6_TORREFIEL___HOSPITAL_LA_FE_APTTUV__6i_OBRAS_04-11-26_TORREFIEL___HOSPITAL_LA_FE",
@@ -661,7 +715,8 @@
       ],
       "archivoGpx": "Rutas_visibles/6_TORREFIEL___HOSPITAL_LA_FE_APTTUV/6i_OBRAS_04-11-26_TORREFIEL___HOSPITAL_LA_FE.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/6_TORREFIEL___HOSPITAL_LA_FE_APTTUV/6i_OBRAS_04-11-26_TORREFIEL___HOSPITAL_LA_FE.gpx",
-      "tamanoBytes": 50678
+      "tamanoBytes": 50678,
+      "sha256": "013630ef98c2fe7d70271b2eea7edd601850dd6a85a8ba0153d7183d754245e8"
     },
     {
       "identificador": "Rutas_visibles__6_TORREFIEL___HOSPITAL_LA_FE_APTTUV__6i_TORREFIEL___HOSPITAL_LA_FE_APTTUV",
@@ -673,7 +728,8 @@
       ],
       "archivoGpx": "Rutas_visibles/6_TORREFIEL___HOSPITAL_LA_FE_APTTUV/6i_TORREFIEL___HOSPITAL_LA_FE_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/6_TORREFIEL___HOSPITAL_LA_FE_APTTUV/6i_TORREFIEL___HOSPITAL_LA_FE_APTTUV.gpx",
-      "tamanoBytes": 50312
+      "tamanoBytes": 50312,
+      "sha256": "48eed0d222143f0cc4f189f353a71bc5fa8d34ecd56fcdcd02fed966397618c4"
     },
     {
       "identificador": "Rutas_visibles__70_LA_FONTSANTA___ALBORAIA__70_LA_FONTSANTA___ALBORAIA",
@@ -685,7 +741,8 @@
       ],
       "archivoGpx": "Rutas_visibles/70_LA_FONTSANTA___ALBORAIA/70_LA_FONTSANTA___ALBORAIA.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/70_LA_FONTSANTA___ALBORAIA/70_LA_FONTSANTA___ALBORAIA.gpx",
-      "tamanoBytes": 42586
+      "tamanoBytes": 42586,
+      "sha256": "92c1d18c4d3892c6ec62847ab950a641178692c2e464603b10260015bfbec737"
     },
     {
       "identificador": "Rutas_visibles__71_LA_LLUM___UNIVERSITATS__71_LA_LLUM___UNIVERSITATS_APTTUV",
@@ -697,7 +754,8 @@
       ],
       "archivoGpx": "Rutas_visibles/71_LA_LLUM___UNIVERSITATS/71_LA_LLUM___UNIVERSITATS_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/71_LA_LLUM___UNIVERSITATS/71_LA_LLUM___UNIVERSITATS_APTTUV.gpx",
-      "tamanoBytes": 46219
+      "tamanoBytes": 46219,
+      "sha256": "ef7552fec00bd803650bef2ac3f5c8929c70389fd6edc0a1415392acbbde10bb"
     },
     {
       "identificador": "Rutas_visibles__72_SANT_ISIDRE___ESTACIÓ_DEL_NORD__72_SANT_ISIDRE___ESTACIO_DEL_NORD_APTTUV",
@@ -709,7 +767,8 @@
       ],
       "archivoGpx": "Rutas_visibles/72_SANT_ISIDRE___ESTACIÓ_DEL_NORD/72_SANT_ISIDRE___ESTACIO_DEL_NORD_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/72_SANT_ISIDRE___ESTACIÓ_DEL_NORD/72_SANT_ISIDRE___ESTACIO_DEL_NORD_APTTUV.gpx",
-      "tamanoBytes": 16245
+      "tamanoBytes": 16245,
+      "sha256": "0b38b47643fc8264612a961849a7ed486d52196a36880bf321ba34f85efd4555"
     },
     {
       "identificador": "Rutas_visibles__73_SANT_ISIDRE___TRES_CREUS___ESTACIÓ_DEL_NORD__73i_Desvios_MisericordiaTRES_CREUS___ESTACIO_DEL_NORD_APTTUV",
@@ -721,7 +780,8 @@
       ],
       "archivoGpx": "Rutas_visibles/73_SANT_ISIDRE___TRES_CREUS___ESTACIÓ_DEL_NORD/73i_Desvios_MisericordiaTRES_CREUS___ESTACIO_DEL_NORD_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/73_SANT_ISIDRE___TRES_CREUS___ESTACIÓ_DEL_NORD/73i_Desvios_MisericordiaTRES_CREUS___ESTACIO_DEL_NORD_APTTUV.gpx",
-      "tamanoBytes": 34630
+      "tamanoBytes": 34630,
+      "sha256": "f629e99392668f9cd286ff9ad8798eaa969981a3074c873d94c2b35c5f70b84c"
     },
     {
       "identificador": "Rutas_visibles__73_SANT_ISIDRE___TRES_CREUS___ESTACIÓ_DEL_NORD__73i_obras_TRES_CREUS___ESTACIO_DEL_NORD_24-3-26",
@@ -733,7 +793,8 @@
       ],
       "archivoGpx": "Rutas_visibles/73_SANT_ISIDRE___TRES_CREUS___ESTACIÓ_DEL_NORD/73i_obras_TRES_CREUS___ESTACIO_DEL_NORD_24-3-26.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/73_SANT_ISIDRE___TRES_CREUS___ESTACIÓ_DEL_NORD/73i_obras_TRES_CREUS___ESTACIO_DEL_NORD_24-3-26.gpx",
-      "tamanoBytes": 31686
+      "tamanoBytes": 31686,
+      "sha256": "2dec1cf49e045491749f924d3f4ac8116f5a2a42fb3686c6b2d3cb95ee3395da"
     },
     {
       "identificador": "Rutas_visibles__73_SANT_ISIDRE___TRES_CREUS___ESTACIÓ_DEL_NORD__73i_TRES_CREUS___ESTACIO_DEL_NORD_APTTUV",
@@ -745,7 +806,8 @@
       ],
       "archivoGpx": "Rutas_visibles/73_SANT_ISIDRE___TRES_CREUS___ESTACIÓ_DEL_NORD/73i_TRES_CREUS___ESTACIO_DEL_NORD_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/73_SANT_ISIDRE___TRES_CREUS___ESTACIÓ_DEL_NORD/73i_TRES_CREUS___ESTACIO_DEL_NORD_APTTUV.gpx",
-      "tamanoBytes": 30674
+      "tamanoBytes": 30674,
+      "sha256": "1dc6c36783f4b9b5f45acebb2e2147c816ec41fa68c49548b70ccd4e96e17f1c"
     },
     {
       "identificador": "Rutas_visibles__7_MERCAT_CENTRAL___FTA_SANT_LLUÍS__7_MERCAT_CENTRAL___FTA._SANT_LLUIS",
@@ -757,7 +819,8 @@
       ],
       "archivoGpx": "Rutas_visibles/7_MERCAT_CENTRAL___FTA_SANT_LLUÍS/7_MERCAT_CENTRAL___FTA._SANT_LLUIS.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/7_MERCAT_CENTRAL___FTA_SANT_LLUÍS/7_MERCAT_CENTRAL___FTA._SANT_LLUIS.gpx",
-      "tamanoBytes": 22739
+      "tamanoBytes": 22739,
+      "sha256": "2f01708663ce19db182b6d937b6e7f8fc5b8f07c9ee4015ca66e57bdba463a99"
     },
     {
       "identificador": "Rutas_visibles__7_MERCAT_CENTRAL___FTA_SANT_LLUÍS__7_obras_30-9-26_MERCAT_CENTRAL___FTA._SANT_LLUIS",
@@ -769,7 +832,8 @@
       ],
       "archivoGpx": "Rutas_visibles/7_MERCAT_CENTRAL___FTA_SANT_LLUÍS/7_obras_30-9-26_MERCAT_CENTRAL___FTA._SANT_LLUIS.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/7_MERCAT_CENTRAL___FTA_SANT_LLUÍS/7_obras_30-9-26_MERCAT_CENTRAL___FTA._SANT_LLUIS.gpx",
-      "tamanoBytes": 22885
+      "tamanoBytes": 22885,
+      "sha256": "3855463e4354933ff033d8411eec78b3e0e8b7fdafc9f4d246a2a70fb1aa86cb"
     },
     {
       "identificador": "Rutas_visibles__81_ESTACIÓ_DEL_NORD___BLASCO_IBAÑEZ__81_ESTACIO_DEL_NORD___BLASCO_IBAÑEZ_APTTUV",
@@ -781,7 +845,8 @@
       ],
       "archivoGpx": "Rutas_visibles/81_ESTACIÓ_DEL_NORD___BLASCO_IBAÑEZ/81_ESTACIO_DEL_NORD___BLASCO_IBAÑEZ_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/81_ESTACIÓ_DEL_NORD___BLASCO_IBAÑEZ/81_ESTACIO_DEL_NORD___BLASCO_IBAÑEZ_APTTUV.gpx",
-      "tamanoBytes": 25063
+      "tamanoBytes": 25063,
+      "sha256": "2b2516bf316670054699ab6f95679520b409b0c14b4db835a710257af16c4a5c"
     },
     {
       "identificador": "Rutas_visibles__8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA__8_PORTA_DE_LA_MAR___HOSPITAL_LA_FE",
@@ -793,7 +858,8 @@
       ],
       "archivoGpx": "Rutas_visibles/8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA/8_PORTA_DE_LA_MAR___HOSPITAL_LA_FE.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA/8_PORTA_DE_LA_MAR___HOSPITAL_LA_FE.gpx",
-      "tamanoBytes": 27128
+      "tamanoBytes": 27128,
+      "sha256": "43367f2fd612f8fc3b1824b9a03b80abef7b1bb6d164edc4caee901b172996e7"
     },
     {
       "identificador": "Rutas_visibles__8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA__8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA",
@@ -805,7 +871,8 @@
       ],
       "archivoGpx": "Rutas_visibles/8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA/8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA/8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA.gpx",
-      "tamanoBytes": 26944
+      "tamanoBytes": 26944,
+      "sha256": "ee4f29503fbda9e3150ab1eba618eed099dc52424f749ee2b0dc502250785f88"
     },
     {
       "identificador": "Rutas_visibles__92_LA_MALVA-ROSA___CAMPANAR__92_LA_MALVA_ROSA___CAMPANAR_APTTUV",
@@ -817,7 +884,8 @@
       ],
       "archivoGpx": "Rutas_visibles/92_LA_MALVA-ROSA___CAMPANAR/92_LA_MALVA_ROSA___CAMPANAR_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/92_LA_MALVA-ROSA___CAMPANAR/92_LA_MALVA_ROSA___CAMPANAR_APTTUV.gpx",
-      "tamanoBytes": 44465
+      "tamanoBytes": 44465,
+      "sha256": "cabaa61c1119b85eceb872346b72120274ea331cf2081f444c2cb1d1c1ff99d0"
     },
     {
       "identificador": "Rutas_visibles__92_LA_MALVA-ROSA___CAMPANAR__92_🏖️VERANO_LA_MALVA_ROSA___CAMPANAR",
@@ -829,7 +897,8 @@
       ],
       "archivoGpx": "Rutas_visibles/92_LA_MALVA-ROSA___CAMPANAR/92_🏖️VERANO_LA_MALVA_ROSA___CAMPANAR.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/92_LA_MALVA-ROSA___CAMPANAR/92_🏖️VERANO_LA_MALVA_ROSA___CAMPANAR.gpx",
-      "tamanoBytes": 47575
+      "tamanoBytes": 47575,
+      "sha256": "92835ada25ae8006d47171bddfa9d0e0e33175005ace02ac7405b83d1143fdda"
     },
     {
       "identificador": "Rutas_visibles__93_AV_DEL_CID___PG_MARÍTIM__93_AV_CID___PASSEIG_MARITIM_APTTUV",
@@ -841,7 +910,8 @@
       ],
       "archivoGpx": "Rutas_visibles/93_AV_DEL_CID___PG_MARÍTIM/93_AV_CID___PASSEIG_MARITIM_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/93_AV_DEL_CID___PG_MARÍTIM/93_AV_CID___PASSEIG_MARITIM_APTTUV.gpx",
-      "tamanoBytes": 33684
+      "tamanoBytes": 33684,
+      "sha256": "b64f201ee729cf6fb1b8ad85cf00460879e53849318aa6eee125fa919fa5a17a"
     },
     {
       "identificador": "Rutas_visibles__94_CAMPANAR___AV_FRANÇA__94_CAMPANAR___AVD_FRANCIA_APTTUV",
@@ -853,7 +923,8 @@
       ],
       "archivoGpx": "Rutas_visibles/94_CAMPANAR___AV_FRANÇA/94_CAMPANAR___AVD_FRANCIA_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/94_CAMPANAR___AV_FRANÇA/94_CAMPANAR___AVD_FRANCIA_APTTUV.gpx",
-      "tamanoBytes": 41802
+      "tamanoBytes": 41802,
+      "sha256": "30c8d91d136d9f183be38ebabc19cf0b59f1345f73f7cda0495fbf5ce4df54fa"
     },
     {
       "identificador": "Rutas_visibles__95_JARDÍ_DEL_TÚRIA__95_JARDÍ_DEL_TURIA_APTTUV",
@@ -865,7 +936,8 @@
       ],
       "archivoGpx": "Rutas_visibles/95_JARDÍ_DEL_TÚRIA/95_JARDÍ_DEL_TURIA_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/95_JARDÍ_DEL_TÚRIA/95_JARDÍ_DEL_TURIA_APTTUV.gpx",
-      "tamanoBytes": 60756
+      "tamanoBytes": 60756,
+      "sha256": "edb2785427efcf36003232be5f6c93074522e3da048db79072c142caf2431348"
     },
     {
       "identificador": "Rutas_visibles__95_JARDÍ_DEL_TÚRIA__95_🏖️VERANO_JARDÍ_DEL_TURIA",
@@ -877,7 +949,8 @@
       ],
       "archivoGpx": "Rutas_visibles/95_JARDÍ_DEL_TÚRIA/95_🏖️VERANO_JARDÍ_DEL_TURIA.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/95_JARDÍ_DEL_TÚRIA/95_🏖️VERANO_JARDÍ_DEL_TURIA.gpx",
-      "tamanoBytes": 63972
+      "tamanoBytes": 63972,
+      "sha256": "5eb015b39852d625251fbbe57e9ad9544e86568533be564aa950d53ce1f1d24f"
     },
     {
       "identificador": "Rutas_visibles__98_AV_DEL_CID___EST_CABANYAL___PASSEIG_MARITIM__98_🏖️VERANO_AV._DEL_CID___EST._CABANYAL___PASSEIG_MARITIM",
@@ -889,7 +962,8 @@
       ],
       "archivoGpx": "Rutas_visibles/98_AV_DEL_CID___EST_CABANYAL___PASSEIG_MARITIM/98_🏖️VERANO_AV._DEL_CID___EST._CABANYAL___PASSEIG_MARITIM.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/98_AV_DEL_CID___EST_CABANYAL___PASSEIG_MARITIM/98_🏖️VERANO_AV._DEL_CID___EST._CABANYAL___PASSEIG_MARITIM.gpx",
-      "tamanoBytes": 35803
+      "tamanoBytes": 35803,
+      "sha256": "2eaf1e65ea59fd108e95a020037970250e586173fdf629e8314b991ab7d9fa5a"
     },
     {
       "identificador": "Rutas_visibles__98_AV_DEL_CID___EST_CABANYAL___PASSEIG_MARITIM__98i_AV._DEL_CID___EST._CABANYAL___PASSEIG_MARITIM",
@@ -901,7 +975,8 @@
       ],
       "archivoGpx": "Rutas_visibles/98_AV_DEL_CID___EST_CABANYAL___PASSEIG_MARITIM/98i_AV._DEL_CID___EST._CABANYAL___PASSEIG_MARITIM.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/98_AV_DEL_CID___EST_CABANYAL___PASSEIG_MARITIM/98i_AV._DEL_CID___EST._CABANYAL___PASSEIG_MARITIM.gpx",
-      "tamanoBytes": 37150
+      "tamanoBytes": 37150,
+      "sha256": "c8ebb9f8ad087d6773b15cf9346044b27f9234798c20e9ccf736fd3693cc1a55"
     },
     {
       "identificador": "Rutas_visibles__98_AV_DEL_CID___EST_CABANYAL___PASSEIG_MARITIM__98i_FINES_DE_SEMANA_PLAYA_AV._DEL_CID___EST._CABANYAL___PASSEIG_MARITIM",
@@ -913,7 +988,8 @@
       ],
       "archivoGpx": "Rutas_visibles/98_AV_DEL_CID___EST_CABANYAL___PASSEIG_MARITIM/98i_FINES_DE_SEMANA_PLAYA_AV._DEL_CID___EST._CABANYAL___PASSEIG_MARITIM.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/98_AV_DEL_CID___EST_CABANYAL___PASSEIG_MARITIM/98i_FINES_DE_SEMANA_PLAYA_AV._DEL_CID___EST._CABANYAL___PASSEIG_MARITIM.gpx",
-      "tamanoBytes": 37886
+      "tamanoBytes": 37886,
+      "sha256": "3e6bb7adc2cb5787259cd67bb68b93e873f1daaa42adc7e9866a260c84b129d0"
     },
     {
       "identificador": "Rutas_visibles__99_PALAU_DE_CONGRESSOS___LA_MALVA-ROSA__99_PALAU_DE_CONGRESOS___LA_MALVAROSA_APTTUV",
@@ -925,7 +1001,8 @@
       ],
       "archivoGpx": "Rutas_visibles/99_PALAU_DE_CONGRESSOS___LA_MALVA-ROSA/99_PALAU_DE_CONGRESOS___LA_MALVAROSA_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/99_PALAU_DE_CONGRESSOS___LA_MALVA-ROSA/99_PALAU_DE_CONGRESOS___LA_MALVAROSA_APTTUV.gpx",
-      "tamanoBytes": 52113
+      "tamanoBytes": 52113,
+      "sha256": "2793e66bcf627ae248b0d03ddacecac318c6214537440689f7872d1bc67b4ee1"
     },
     {
       "identificador": "Rutas_visibles__9_ESTACIÓ_DEL_NORD___LA_TORRE_SEDAVÍ_F_ALCEDO__9_🚧OBRAS_PEREZ_GALDOS_ESTACIO_DEL_NORD___LA_TORRE___SEDAVI___F._ALCEDO_APTTUV",
@@ -937,7 +1014,8 @@
       ],
       "archivoGpx": "Rutas_visibles/9_ESTACIÓ_DEL_NORD___LA_TORRE_SEDAVÍ_F_ALCEDO/9_🚧OBRAS_PEREZ_GALDOS_ESTACIO_DEL_NORD___LA_TORRE___SEDAVI___F._ALCEDO_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/9_ESTACIÓ_DEL_NORD___LA_TORRE_SEDAVÍ_F_ALCEDO/9_🚧OBRAS_PEREZ_GALDOS_ESTACIO_DEL_NORD___LA_TORRE___SEDAVI___F._ALCEDO_APTTUV.gpx",
-      "tamanoBytes": 33009
+      "tamanoBytes": 33009,
+      "sha256": "20ff9c6f064b1834c2e6eb1caddd52021a5fe1ea42446d3b81c30449db889043"
     },
     {
       "identificador": "Rutas_visibles__9_ESTACIÓ_DEL_NORD___LA_TORRE_SEDAVÍ_F_ALCEDO__9i_obras_30-9-26_ESTACIO_DEL_NORD___LA_TORRE___SEDAVI___F._ALCEDO",
@@ -949,7 +1027,8 @@
       ],
       "archivoGpx": "Rutas_visibles/9_ESTACIÓ_DEL_NORD___LA_TORRE_SEDAVÍ_F_ALCEDO/9i_obras_30-9-26_ESTACIO_DEL_NORD___LA_TORRE___SEDAVI___F._ALCEDO.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/9_ESTACIÓ_DEL_NORD___LA_TORRE_SEDAVÍ_F_ALCEDO/9i_obras_30-9-26_ESTACIO_DEL_NORD___LA_TORRE___SEDAVI___F._ALCEDO.gpx",
-      "tamanoBytes": 33454
+      "tamanoBytes": 33454,
+      "sha256": "74803e8caebe2c8e2092081944c005ccba0fc7a4c063995dba4cbc30013fd82d"
     },
     {
       "identificador": "Rutas_visibles__C1_CENTRE_HISTÒRIC__C1_CENTRE_HISTORIC_APTTUV",
@@ -961,7 +1040,8 @@
       ],
       "archivoGpx": "Rutas_visibles/C1_CENTRE_HISTÒRIC/C1_CENTRE_HISTORIC_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C1_CENTRE_HISTÒRIC/C1_CENTRE_HISTORIC_APTTUV.gpx",
-      "tamanoBytes": 12054
+      "tamanoBytes": 12054,
+      "sha256": "1e560d0abf8f6a99e9e190f540682581110a2d3b6d57bb676e45ac6f332a890f"
     },
     {
       "identificador": "Rutas_visibles__C2_79_CIRCULAR_GRANS_VIES__79_CIRCULAR___GRANS_VIES_APTTUV",
@@ -973,7 +1053,8 @@
       ],
       "archivoGpx": "Rutas_visibles/C2_79_CIRCULAR_GRANS_VIES/79_CIRCULAR___GRANS_VIES_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C2_79_CIRCULAR_GRANS_VIES/79_CIRCULAR___GRANS_VIES_APTTUV.gpx",
-      "tamanoBytes": 14446
+      "tamanoBytes": 14446,
+      "sha256": "57c89b7390b24ba4388fd9700561e0ea19751c337058e4d83671028d5052631e"
     },
     {
       "identificador": "Rutas_visibles__C2_80_CIRCULAR_GRANS_VIES__80_CIRCULAR___GRANS_VIES_APTTUV",
@@ -985,7 +1066,8 @@
       ],
       "archivoGpx": "Rutas_visibles/C2_80_CIRCULAR_GRANS_VIES/80_CIRCULAR___GRANS_VIES_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C2_80_CIRCULAR_GRANS_VIES/80_CIRCULAR___GRANS_VIES_APTTUV.gpx",
-      "tamanoBytes": 16404
+      "tamanoBytes": 16404,
+      "sha256": "d4adeaf771674c47f27f0a30626131d583241371965194752c19eaacee6d699e"
     },
     {
       "identificador": "Rutas_visibles__C3_89_CIRCULAR_RONDA_TRÀNSITS__89_CIRCULAR___RONDA_TRANSITS_24-3-26",
@@ -997,7 +1079,8 @@
       ],
       "archivoGpx": "Rutas_visibles/C3_89_CIRCULAR_RONDA_TRÀNSITS/89_CIRCULAR___RONDA_TRANSITS_24-3-26.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_89_CIRCULAR_RONDA_TRÀNSITS/89_CIRCULAR___RONDA_TRANSITS_24-3-26.gpx",
-      "tamanoBytes": 25120
+      "tamanoBytes": 25120,
+      "sha256": "22e2e851ee1da38be6b42443eaa09c8f47448d240a0babf1661e34ec582b836a"
     },
     {
       "identificador": "Rutas_visibles__C3_89_CIRCULAR_RONDA_TRÀNSITS__89_🚧18-4-26_Desvio_obras_CIRCULAR___RONDA_TRANSITS",
@@ -1009,7 +1092,8 @@
       ],
       "archivoGpx": "Rutas_visibles/C3_89_CIRCULAR_RONDA_TRÀNSITS/89_🚧18-4-26_Desvio_obras_CIRCULAR___RONDA_TRANSITS.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_89_CIRCULAR_RONDA_TRÀNSITS/89_🚧18-4-26_Desvio_obras_CIRCULAR___RONDA_TRANSITS.gpx",
-      "tamanoBytes": 23911
+      "tamanoBytes": 23911,
+      "sha256": "9c44b20e24a0ed5c6a35b809ba093eb2f224c572cc9f17004a4d6e22d7485423"
     },
     {
       "identificador": "Rutas_visibles__C3_89_CIRCULAR_RONDA_TRÀNSITS__89_🚧20-8-26_Desvio_obras_CIRCULAR___RONDA_TRANSITS_APTTUV",
@@ -1021,7 +1105,8 @@
       ],
       "archivoGpx": "Rutas_visibles/C3_89_CIRCULAR_RONDA_TRÀNSITS/89_🚧20-8-26_Desvio_obras_CIRCULAR___RONDA_TRANSITS_APTTUV.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_89_CIRCULAR_RONDA_TRÀNSITS/89_🚧20-8-26_Desvio_obras_CIRCULAR___RONDA_TRANSITS_APTTUV.gpx",
-      "tamanoBytes": 22729
+      "tamanoBytes": 22729,
+      "sha256": "94b2e4d18eccf76da527dc12a75a84affe5eab856b75343dd2585da437481072"
     },
     {
       "identificador": "Rutas_visibles__C3_89_CIRCULAR_RONDA_TRÀNSITS__89_🚧30-3-26_Desvio_obras_CIRCULAR___RONDA_TRANSITS",
@@ -1033,7 +1118,8 @@
       ],
       "archivoGpx": "Rutas_visibles/C3_89_CIRCULAR_RONDA_TRÀNSITS/89_🚧30-3-26_Desvio_obras_CIRCULAR___RONDA_TRANSITS.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_89_CIRCULAR_RONDA_TRÀNSITS/89_🚧30-3-26_Desvio_obras_CIRCULAR___RONDA_TRANSITS.gpx",
-      "tamanoBytes": 25226
+      "tamanoBytes": 25226,
+      "sha256": "5172ba48a1b7d95d55de868d4a3f6ad7faf8ebe2cb0d82be22f6990467236ac0"
     },
     {
       "identificador": "Rutas_visibles__C3_89_CIRCULAR_RONDA_TRÀNSITS__89i_Obras_05-03-26_CIRCULAR___RONDA_TRANSITS",
@@ -1045,7 +1131,8 @@
       ],
       "archivoGpx": "Rutas_visibles/C3_89_CIRCULAR_RONDA_TRÀNSITS/89i_Obras_05-03-26_CIRCULAR___RONDA_TRANSITS.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_89_CIRCULAR_RONDA_TRÀNSITS/89i_Obras_05-03-26_CIRCULAR___RONDA_TRANSITS.gpx",
-      "tamanoBytes": 25372
+      "tamanoBytes": 25372,
+      "sha256": "7563fcb4826b8c297432247243506c42aaa24380619f40886a03b227cdfbe52b"
     },
     {
       "identificador": "Rutas_visibles__C3_90_CIRCULAR_RONDA_TRÀNSITS__90_CIRCULAR___RONDA_TRANSITS_24-3-26",
@@ -1057,7 +1144,8 @@
       ],
       "archivoGpx": "Rutas_visibles/C3_90_CIRCULAR_RONDA_TRÀNSITS/90_CIRCULAR___RONDA_TRANSITS_24-3-26.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_90_CIRCULAR_RONDA_TRÀNSITS/90_CIRCULAR___RONDA_TRANSITS_24-3-26.gpx",
-      "tamanoBytes": 22428
+      "tamanoBytes": 22428,
+      "sha256": "064aae7b042fc5d416c0aaf63e94554107fa20caec7df92102e1d0ad26861a02"
     },
     {
       "identificador": "Rutas_visibles__C3_90_CIRCULAR_RONDA_TRÀNSITS__90_Obras_Perez_Galdos_CIRCULAR___RONDA_TRANSITS",
@@ -1069,7 +1157,8 @@
       ],
       "archivoGpx": "Rutas_visibles/C3_90_CIRCULAR_RONDA_TRÀNSITS/90_Obras_Perez_Galdos_CIRCULAR___RONDA_TRANSITS.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_90_CIRCULAR_RONDA_TRÀNSITS/90_Obras_Perez_Galdos_CIRCULAR___RONDA_TRANSITS.gpx",
-      "tamanoBytes": 21684
+      "tamanoBytes": 21684,
+      "sha256": "38f87db0037f6d7f0c301620911ed3ce74edf317377a6ccff0019b84f5755f85"
     },
     {
       "identificador": "Rutas_visibles__C3_90_CIRCULAR_RONDA_TRÀNSITS__90_🚧desvio_07-09-26_CIRCULAR___RONDA_TRANSITS_(1)",
@@ -1081,7 +1170,8 @@
       ],
       "archivoGpx": "Rutas_visibles/C3_90_CIRCULAR_RONDA_TRÀNSITS/90_🚧desvio_07-09-26_CIRCULAR___RONDA_TRANSITS_(1).gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_90_CIRCULAR_RONDA_TRÀNSITS/90_🚧desvio_07-09-26_CIRCULAR___RONDA_TRANSITS_(1).gpx",
-      "tamanoBytes": 22627
+      "tamanoBytes": 22627,
+      "sha256": "32cdb62af9afb81d4e9faf15ce0f1c8de4d5e9fdd2a88e60da521c592d07815e"
     },
     {
       "identificador": "Rutas_visibles__C3_90_CIRCULAR_RONDA_TRÀNSITS__90_🚧desvio_16-6-26_CIRCULAR___RONDA_TRANSITS",
@@ -1093,7 +1183,8 @@
       ],
       "archivoGpx": "Rutas_visibles/C3_90_CIRCULAR_RONDA_TRÀNSITS/90_🚧desvio_16-6-26_CIRCULAR___RONDA_TRANSITS.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_90_CIRCULAR_RONDA_TRÀNSITS/90_🚧desvio_16-6-26_CIRCULAR___RONDA_TRANSITS.gpx",
-      "tamanoBytes": 22959
+      "tamanoBytes": 22959,
+      "sha256": "00f6b0b303e9ae3fc78091542f8c2f1dec2d0d95fa459671c2d1ab038f42dc30"
     },
     {
       "identificador": "Rutas_visibles__C3_90_CIRCULAR_RONDA_TRÀNSITS__90_🚧desvio_9-4-26_CIRCULAR___RONDA_TRANSITS",
@@ -1105,7 +1196,8 @@
       ],
       "archivoGpx": "Rutas_visibles/C3_90_CIRCULAR_RONDA_TRÀNSITS/90_🚧desvio_9-4-26_CIRCULAR___RONDA_TRANSITS.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_90_CIRCULAR_RONDA_TRÀNSITS/90_🚧desvio_9-4-26_CIRCULAR___RONDA_TRANSITS.gpx",
-      "tamanoBytes": 22215
+      "tamanoBytes": 22215,
+      "sha256": "f3e65c89533493a41923be55354ae4f874e161d0cede50cf267d6373f88b3af9"
     }
   ]
 }

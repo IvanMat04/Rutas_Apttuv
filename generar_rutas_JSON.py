@@ -1,7 +1,17 @@
 from datetime import datetime, timezone
+import hashlib
 import json
 from pathlib import Path
 from typing import Any, Dict, List
+
+
+def calcular_sha256_archivo(ruta_archivo: Path) -> str:
+    """Calcula el hash SHA-256 en hexadecimal de un archivo."""
+    hash_sha256 = hashlib.sha256()
+    with ruta_archivo.open("rb") as flujo_entrada:
+        for bloque in iter(lambda: flujo_entrada.read(65536), b""):
+            hash_sha256.update(bloque)
+    return hash_sha256.hexdigest()
 
 
 def generar_indice_rutas(
@@ -40,6 +50,7 @@ def generar_indice_rutas(
         )
         nombre_ruta = elemento.stem.replace("_", " ").replace("-", " ").strip()
         url_gpx = f"{base_url}/{ruta_relativa}" if base_url else ruta_relativa
+        sha256_archivo = calcular_sha256_archivo(elemento)
 
         rutas_detectadas.append({
             "identificador": identificador,
@@ -50,6 +61,7 @@ def generar_indice_rutas(
             "archivoGpx": ruta_relativa,
             "urlGpx": url_gpx,
             "tamanoBytes": elemento.stat().st_size,
+            "sha256": sha256_archivo,
         })
 
     indice_rutas: Dict[str, Any] = {
