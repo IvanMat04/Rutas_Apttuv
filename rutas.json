@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "actualizadoEn": "2026-12-11T23:01:28Z",
   "totalRutas": 92,
   "rutas": [
@@ -1198,17 +1198,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_90_CIRCULAR_RONDA_TRÀNSITS/90_🚧desvio_9-4-26_CIRCULAR___RONDA_TRANSITS.gpx",
       "tamanoBytes": 22215,
       "sha256": "f3e65c89533493a41923be55354ae4f874e161d0cede50cf267d6373f88b3af9"
-    },
-    {
-      "identificador": "51_SAN ISIDRO___BENIMACLET",
-      "nombre": "51 SAN ISIDRO   BENIMACLET",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [],
-      "archivoGpx": "Rutas_visibles/51_SAN ISIDRO___BENIMACLET.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN ISIDRO___BENIMACLET.gpx",
-      "tamanoBytes": 41688,
-      "sha256": "79a3b1859394cfef70f22c51cfebd82d04f7da6d66c792f77583d2c9f5f4c8fd"
     }
   ]
 }
