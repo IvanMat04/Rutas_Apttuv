@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "actualizadoEn": "2026-12-11T23:01:28Z",
   "totalRutas": 92,
   "rutas": [
@@ -379,19 +379,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/35_ESTACIÓ_DEL_NORD___C_ARTS_I_CIÈNCIES_I_CANÀRIES/35i_🆕10-12-26_ESTACIO_DEL_NORD___C._ARTS_I_CIENCIES___I._CANARIES.gpx",
       "tamanoBytes": 23531,
       "sha256": "8e7390cab8a35988612d5a7347a48a9c56bdd22b3cf70667743593026c3642d8"
-    },
-    {
-      "identificador": "Rutas_visibles__40_UNIVERSITATS___ESTACIÓ_DEL_NORD__40_UNIVERSITATS___ESTACIO_DEL_NORD_APTTUV",
-      "nombre": "40 UNIVERSITATS   ESTACIO DEL NORD APTTUV",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "40_UNIVERSITATS___ESTACIÓ_DEL_NORD"
-      ],
-      "archivoGpx": "Rutas_visibles/40_UNIVERSITATS___ESTACIÓ_DEL_NORD/40_UNIVERSITATS___ESTACIO_DEL_NORD_APTTUV.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/40_UNIVERSITATS___ESTACIÓ_DEL_NORD/40_UNIVERSITATS___ESTACIO_DEL_NORD_APTTUV.gpx",
-      "tamanoBytes": 22814,
-      "sha256": "15eb334d0ff6879d9e46ac00c3d39ce2c5e510a03125bfbd0d00325992b6e792"
     },
     {
       "identificador": "Rutas_visibles__4_PORT_NATZARET___PL__DE_L'AJUNTAMENT__4_PORT_NAZARET___POETA_QUEROL_APTTUV",
