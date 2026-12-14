@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "actualizadoEn": "2026-12-11T23:01:28Z",
   "totalRutas": 92,
   "rutas": [
@@ -1185,6 +1185,19 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO___BENIMACLET/51i_SAN_ISIDRO___BENIMACLET.gpx",
       "tamanoBytes": 41196,
       "sha256": "a6861cbcf0ce1f72468f4391a6d6507cb497f0e34935955ff401b958873838c8"
+    },
+    {
+      "identificador": "4_PORT_NATZARET___PL_ DE_L'AJUNTAMENT__4_PORT_NAZARET___POETA_QUEROL_APTTUV",
+      "nombre": "4 PORT NATZARET   PL  DE L'AJUNTAMENT",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "4_PORT_NATZARET___PL_ DE_L'AJUNTAMENT"
+      ],
+      "archivoGpx": "Rutas_visibles/4_PORT_NATZARET___PL_ DE_L'AJUNTAMENT/4_PORT_NAZARET___POETA_QUEROL_APTTUV.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/4_PORT_NATZARET___PL_ DE_L'AJUNTAMENT/4_PORT_NAZARET___POETA_QUEROL_APTTUV.gpx",
+      "tamanoBytes": 27185,
+      "sha256": "123373925e1221b1f8921da9fbc1c9f547000330b765ac523cb292a36f20c7e0"
     }
   ]
 }
