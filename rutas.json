@@ -1,7 +1,7 @@
 {
-  "version": 1,
+  "version": 2,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 92,
+  "totalRutas": 91,
   "rutas": [
     {
       "identificador": "Rutas_visibles__10_BENIMACLET___SANT_MAECEL_LI_APTTUV__10_BENIMACLET___SANT_MAECEL.LI_APTTUV",
@@ -392,19 +392,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/40_UNIVERSITATS___ESTACIÓ_DEL_NORD/40_UNIVERSITATS___ESTACIO_DEL_NORD_APTTUV.gpx",
       "tamanoBytes": 22814,
       "sha256": "15eb334d0ff6879d9e46ac00c3d39ce2c5e510a03125bfbd0d00325992b6e792"
-    },
-    {
-      "identificador": "Rutas_visibles__4_PORT_NATZARET___PL__DE_L'AJUNTAMENT__4_PORT_NAZARET___POETA_QUEROL_APTTUV",
-      "nombre": "4 PORT NAZARET   POETA QUEROL APTTUV",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "4_PORT_NATZARET___PL_ DE_L'AJUNTAMENT"
-      ],
-      "archivoGpx": "Rutas_visibles/4_PORT_NATZARET___PL_ DE_L'AJUNTAMENT/4_PORT_NAZARET___POETA_QUEROL_APTTUV.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/4_PORT_NATZARET___PL_ DE_L'AJUNTAMENT/4_PORT_NAZARET___POETA_QUEROL_APTTUV.gpx",
-      "tamanoBytes": 27185,
-      "sha256": "123373925e1221b1f8921da9fbc1c9f547000330b765ac523cb292a36f20c7e0"
     },
     {
       "identificador": "Rutas_visibles__50_BENIMACLET___SANT_MARCELI__50i_BENIMACLET___SANT_MAECEL.LI_APTTUV",
