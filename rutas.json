@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "actualizadoEn": "2026-12-11T23:01:28Z",
   "totalRutas": 92,
   "rutas": [
@@ -407,45 +407,6 @@
       "sha256": "123373925e1221b1f8921da9fbc1c9f547000330b765ac523cb292a36f20c7e0"
     },
     {
-      "identificador": "Rutas_visibles__50_BENIMACLET___SANT_MARCELI__50i_BENIMACLET___SANT_MAECEL.LI_APTTUV",
-      "nombre": "50i BENIMACLET   SANT MAECEL.LI APTTUV",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "50_BENIMACLET___SANT_MARCELI"
-      ],
-      "archivoGpx": "Rutas_visibles/50_BENIMACLET___SANT_MARCELI/50i_BENIMACLET___SANT_MAECEL.LI_APTTUV.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/50_BENIMACLET___SANT_MARCELI/50i_BENIMACLET___SANT_MAECEL.LI_APTTUV.gpx",
-      "tamanoBytes": 38865,
-      "sha256": "127fede486a6a0daee30d273b5a01ef91f21b5e772a43f5ebafa741d9a4fbe36"
-    },
-    {
-      "identificador": "Rutas_visibles__51_SAN_ISIDRO___BENIMACLET__51i_mercado_SAN_ISIDRO___BENIMACLET",
-      "nombre": "51i mercado SAN ISIDRO   BENIMACLET",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "51_SAN_ISIDRO___BENIMACLET"
-      ],
-      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO___BENIMACLET/51i_mercado_SAN_ISIDRO___BENIMACLET.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO___BENIMACLET/51i_mercado_SAN_ISIDRO___BENIMACLET.gpx",
-      "tamanoBytes": 42033,
-      "sha256": "71c01532df9382eb7c0858da0b58efa18fc4ed8170b21835d64355aa1a3a16d3"
-    },
-    {
-      "identificador": "Rutas_visibles__51_SAN_ISIDRO___BENIMACLET__51i_SAN_ISIDRO___BENIMACLET",
-      "nombre": "51i SAN ISIDRO   BENIMACLET",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "51_SAN_ISIDRO___BENIMACLET"
-      ],
-      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO___BENIMACLET/51i_SAN_ISIDRO___BENIMACLET.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO___BENIMACLET/51i_SAN_ISIDRO___BENIMACLET.gpx",
-      "tamanoBytes": 41196,
-      "sha256": "a6861cbcf0ce1f72468f4391a6d6507cb497f0e34935955ff401b958873838c8"
-    },
-    {
       "identificador": "Rutas_visibles__58_ELS_ORRIOLS_TURIANOVA__58_10-12-26_ELS_ORRIOLS___TURIANOVA_APTTUV",
       "nombre": "58 10 12 26 ELS ORRIOLS   TURIANOVA APTTUV",
       "visible": true,
@@ -678,58 +639,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/67_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV/67_🚧desvio_9-4-26_ESTACIO_DEL_NORD___NOU_CAMPANAR_APTTUV.gpx",
       "tamanoBytes": 26697,
       "sha256": "934afa8fb7b12617ae519a7dae8d4841f6fe9535e74f0ee532dc8510a9e363f1"
-    },
-    {
-      "identificador": "Rutas_visibles__6_TORREFIEL___HOSPITAL_LA_FE_APTTUV__6i_MERCADO_JUEVES_TORREFIEL___HOSPITAL_LA_FE",
-      "nombre": "6i MERCADO JUEVES TORREFIEL   HOSPITAL LA FE",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "6_TORREFIEL___HOSPITAL_LA_FE_APTTUV"
-      ],
-      "archivoGpx": "Rutas_visibles/6_TORREFIEL___HOSPITAL_LA_FE_APTTUV/6i_MERCADO_JUEVES_TORREFIEL___HOSPITAL_LA_FE.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/6_TORREFIEL___HOSPITAL_LA_FE_APTTUV/6i_MERCADO_JUEVES_TORREFIEL___HOSPITAL_LA_FE.gpx",
-      "tamanoBytes": 50220,
-      "sha256": "d84c00c063993e8f89255997b90765f138538fb66cc7682fbea30135323e0ce0"
-    },
-    {
-      "identificador": "Rutas_visibles__6_TORREFIEL___HOSPITAL_LA_FE_APTTUV__6i_mercado_y_OBRAS_04-11-26_TORREFIEL___HOSPITAL_LA_FE",
-      "nombre": "6i mercado y OBRAS 04 11 26 TORREFIEL   HOSPITAL LA FE",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "6_TORREFIEL___HOSPITAL_LA_FE_APTTUV"
-      ],
-      "archivoGpx": "Rutas_visibles/6_TORREFIEL___HOSPITAL_LA_FE_APTTUV/6i_mercado_y_OBRAS_04-11-26_TORREFIEL___HOSPITAL_LA_FE.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/6_TORREFIEL___HOSPITAL_LA_FE_APTTUV/6i_mercado_y_OBRAS_04-11-26_TORREFIEL___HOSPITAL_LA_FE.gpx",
-      "tamanoBytes": 50126,
-      "sha256": "79e175b49ac8b3c48a51878f09526ea106ba1d9edf1ec765245b628cf6ca7c33"
-    },
-    {
-      "identificador": "Rutas_visibles__6_TORREFIEL___HOSPITAL_LA_FE_APTTUV__6i_OBRAS_04-11-26_TORREFIEL___HOSPITAL_LA_FE",
-      "nombre": "6i OBRAS 04 11 26 TORREFIEL   HOSPITAL LA FE",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "6_TORREFIEL___HOSPITAL_LA_FE_APTTUV"
-      ],
-      "archivoGpx": "Rutas_visibles/6_TORREFIEL___HOSPITAL_LA_FE_APTTUV/6i_OBRAS_04-11-26_TORREFIEL___HOSPITAL_LA_FE.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/6_TORREFIEL___HOSPITAL_LA_FE_APTTUV/6i_OBRAS_04-11-26_TORREFIEL___HOSPITAL_LA_FE.gpx",
-      "tamanoBytes": 50678,
-      "sha256": "013630ef98c2fe7d70271b2eea7edd601850dd6a85a8ba0153d7183d754245e8"
-    },
-    {
-      "identificador": "Rutas_visibles__6_TORREFIEL___HOSPITAL_LA_FE_APTTUV__6i_TORREFIEL___HOSPITAL_LA_FE_APTTUV",
-      "nombre": "6i TORREFIEL   HOSPITAL LA FE APTTUV",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "6_TORREFIEL___HOSPITAL_LA_FE_APTTUV"
-      ],
-      "archivoGpx": "Rutas_visibles/6_TORREFIEL___HOSPITAL_LA_FE_APTTUV/6i_TORREFIEL___HOSPITAL_LA_FE_APTTUV.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/6_TORREFIEL___HOSPITAL_LA_FE_APTTUV/6i_TORREFIEL___HOSPITAL_LA_FE_APTTUV.gpx",
-      "tamanoBytes": 50312,
-      "sha256": "48eed0d222143f0cc4f189f353a71bc5fa8d34ecd56fcdcd02fed966397618c4"
     },
     {
       "identificador": "Rutas_visibles__70_LA_FONTSANTA___ALBORAIA__70_LA_FONTSANTA___ALBORAIA",
