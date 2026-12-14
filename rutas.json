@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "actualizadoEn": "2026-12-14T08:47:40Z",
   "totalRutas": 2,
   "rutas": [
@@ -17,13 +17,15 @@
       "sha256": "2793e66bcf627ae248b0d03ddacecac318c6214537440689f7872d1bc67b4ee1"
     },
     {
-      "identificador": "Rutas_visibles__C1_CENTRE_HISTORIC",
-      "nombre": "C1 CENTRE HISTORIC",
+      "identificador": "Rutas_visibles__C1_5__C1_CENTRE_HISTORIC",
+      "nombre": "C1 5",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [],
-      "archivoGpx": "Rutas_visibles/C1_CENTRE_HISTORIC.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C1_CENTRE_HISTORIC.gpx",
+      "subcarpetas": [
+        "C1_5"
+      ],
+      "archivoGpx": "Rutas_visibles/C1_5/C1_CENTRE_HISTORIC.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C1_5/C1_CENTRE_HISTORIC.gpx",
       "tamanoBytes": 11926,
       "sha256": "3f269074a8aad27c9b8deca491f10e4b18486fd73bb1e3220306865530890386"
     }
