@@ -1,60 +1,8 @@
 {
-  "version": 5,
+  "version": 6,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 92,
+  "totalRutas": 86,
   "rutas": [
-    {
-      "identificador": "Rutas_visibles__10_BENIMACLET___SANT_MAECEL_LI_APTTUV__10_BENIMACLET___SANT_MAECEL.LI_APTTUV",
-      "nombre": "10 BENIMACLET   SANT MAECEL.LI APTTUV",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "10_BENIMACLET___SANT_MAECEL_LI_APTTUV"
-      ],
-      "archivoGpx": "Rutas_visibles/10_BENIMACLET___SANT_MAECEL_LI_APTTUV/10_BENIMACLET___SANT_MAECEL.LI_APTTUV.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/10_BENIMACLET___SANT_MAECEL_LI_APTTUV/10_BENIMACLET___SANT_MAECEL.LI_APTTUV.gpx",
-      "tamanoBytes": 42855,
-      "sha256": "d279b2cbe5c58fd9a6635a1307ada9120ff029462551d24808bcfdf568a0f1ed"
-    },
-    {
-      "identificador": "Rutas_visibles__11_PATRAIX___ORRIOLS_APTTUV__11i_MERCADO_JUEVES_PATRAIX___ORRIOLS_APTTUV",
-      "nombre": "11i MERCADO JUEVES PATRAIX   ORRIOLS APTTUV",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "11_PATRAIX___ORRIOLS_APTTUV"
-      ],
-      "archivoGpx": "Rutas_visibles/11_PATRAIX___ORRIOLS_APTTUV/11i_MERCADO_JUEVES_PATRAIX___ORRIOLS_APTTUV.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/11_PATRAIX___ORRIOLS_APTTUV/11i_MERCADO_JUEVES_PATRAIX___ORRIOLS_APTTUV.gpx",
-      "tamanoBytes": 32542,
-      "sha256": "fb868b73618f825b0ad06e3fe24ff0d2b8a735919d39581245068ca8a9d67684"
-    },
-    {
-      "identificador": "Rutas_visibles__11_PATRAIX___ORRIOLS_APTTUV__11i_obras_30-9-26_PATRAIX___ORRIOLS",
-      "nombre": "11i obras 30 9 26 PATRAIX   ORRIOLS",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "11_PATRAIX___ORRIOLS_APTTUV"
-      ],
-      "archivoGpx": "Rutas_visibles/11_PATRAIX___ORRIOLS_APTTUV/11i_obras_30-9-26_PATRAIX___ORRIOLS.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/11_PATRAIX___ORRIOLS_APTTUV/11i_obras_30-9-26_PATRAIX___ORRIOLS.gpx",
-      "tamanoBytes": 31758,
-      "sha256": "f5c7f9beec565f8e1d52030cbaf906849c7a4caf2e41321f0ec8b8d29f22593a"
-    },
-    {
-      "identificador": "Rutas_visibles__11_PATRAIX___ORRIOLS_APTTUV__11i_PATRAIX___ORRIOLS_APTTUV",
-      "nombre": "11i PATRAIX   ORRIOLS APTTUV",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "11_PATRAIX___ORRIOLS_APTTUV"
-      ],
-      "archivoGpx": "Rutas_visibles/11_PATRAIX___ORRIOLS_APTTUV/11i_PATRAIX___ORRIOLS_APTTUV.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/11_PATRAIX___ORRIOLS_APTTUV/11i_PATRAIX___ORRIOLS_APTTUV.gpx",
-      "tamanoBytes": 32170,
-      "sha256": "4bacf003784a256fcd6831ec1efa87c25f012dc9283d3f848a6bdfd47afbe57b"
-    },
     {
       "identificador": "Rutas_visibles__12_CIUTAT_ART_FALLER___PL_AMERICA_APTTUV__12i_CIUTAT_ART._FALLER___PL._AMERICA_APTTUV",
       "nombre": "12i CIUTAT ART. FALLER   PL. AMERICA APTTUV",
@@ -834,32 +782,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/81_ESTACIÓ_DEL_NORD___BLASCO_IBAÑEZ/81_ESTACIO_DEL_NORD___BLASCO_IBAÑEZ_APTTUV.gpx",
       "tamanoBytes": 25063,
       "sha256": "2b2516bf316670054699ab6f95679520b409b0c14b4db835a710257af16c4a5c"
-    },
-    {
-      "identificador": "Rutas_visibles__8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA__8_PORTA_DE_LA_MAR___HOSPITAL_LA_FE",
-      "nombre": "8 PORTA DE LA MAR   HOSPITAL LA FE",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA"
-      ],
-      "archivoGpx": "Rutas_visibles/8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA/8_PORTA_DE_LA_MAR___HOSPITAL_LA_FE.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA/8_PORTA_DE_LA_MAR___HOSPITAL_LA_FE.gpx",
-      "tamanoBytes": 27128,
-      "sha256": "43367f2fd612f8fc3b1824b9a03b80abef7b1bb6d164edc4caee901b172996e7"
-    },
-    {
-      "identificador": "Rutas_visibles__8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA__8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA",
-      "nombre": "8 PORTA DE LA MAR   MALILLA TURIANOVA",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA"
-      ],
-      "archivoGpx": "Rutas_visibles/8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA/8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA/8_PORTA_DE_LA_MAR___MALILLA_TURIANOVA.gpx",
-      "tamanoBytes": 26944,
-      "sha256": "ee4f29503fbda9e3150ab1eba618eed099dc52424f749ee2b0dc502250785f88"
     },
     {
       "identificador": "Rutas_visibles__92_LA_MALVA-ROSA___CAMPANAR__92_LA_MALVA_ROSA___CAMPANAR_APTTUV",
