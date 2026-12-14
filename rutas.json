@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "actualizadoEn": "2026-12-14T08:47:40Z",
   "totalRutas": 92,
   "rutas": [
@@ -1187,15 +1187,15 @@
       "sha256": "f3e65c89533493a41923be55354ae4f874e161d0cede50cf267d6373f88b3af9"
     },
     {
-      "identificador": "Rutas_No_visibles__4_PORT_NATZARET___PL__DE_L'AJUNTAMENT__4_PORT_NAZARET___POETA_QUEROL_APTTUV",
+      "identificador": "Rutas_visibles__4_PORT_NATZARET___PL__DE_L'AJUNTAMENT__4_PORT_NAZARET___POETA_QUEROL_APTTUV",
       "nombre": "4 PORT NATZARET   PL  DE L'AJUNTAMENT",
-      "visible": false,
-      "carpetaPrincipal": "Rutas_No_visibles",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
         "4_PORT_NATZARET___PL_ DE_L'AJUNTAMENT"
       ],
-      "archivoGpx": "Rutas_No_visibles/4_PORT_NATZARET___PL_ DE_L'AJUNTAMENT/4_PORT_NAZARET___POETA_QUEROL_APTTUV.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_No_visibles/4_PORT_NATZARET___PL_ DE_L'AJUNTAMENT/4_PORT_NAZARET___POETA_QUEROL_APTTUV.gpx",
+      "archivoGpx": "Rutas_visibles/4_PORT_NATZARET___PL_ DE_L'AJUNTAMENT/4_PORT_NAZARET___POETA_QUEROL_APTTUV.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/4_PORT_NATZARET___PL_ DE_L'AJUNTAMENT/4_PORT_NAZARET___POETA_QUEROL_APTTUV.gpx",
       "tamanoBytes": 27185,
       "sha256": "123373925e1221b1f8921da9fbc1c9f547000330b765ac523cb292a36f20c7e0"
     }
