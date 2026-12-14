@@ -1,31 +1,31 @@
 {
-  "version": 9,
+  "version": 10,
   "actualizadoEn": "2026-12-14T08:47:40Z",
   "totalRutas": 2,
   "rutas": [
     {
-      "identificador": "Rutas_visibles__99_PALAU_DE_CONGRESSOS___LA_MALVA-ROSA__99_PALAU_DE_CONGRESOS___LA_MALVAROSA_APTTUV",
-      "nombre": "99 PALAU DE CONGRESOS   LA MALVAROSA APTTUV",
+      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_SAN_ISIDRO-BENIMACLET",
+      "nombre": "51 SAN ISIDRO-BENIMACLET",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
-        "99_PALAU_DE_CONGRESSOS___LA_MALVA-ROSA"
+        "51_SAN_ISIDRO-BENIMACLET"
       ],
-      "archivoGpx": "Rutas_visibles/99_PALAU_DE_CONGRESSOS___LA_MALVA-ROSA/99_PALAU_DE_CONGRESOS___LA_MALVAROSA_APTTUV.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/99_PALAU_DE_CONGRESSOS___LA_MALVA-ROSA/99_PALAU_DE_CONGRESOS___LA_MALVAROSA_APTTUV.gpx",
-      "tamanoBytes": 52113,
-      "sha256": "2793e66bcf627ae248b0d03ddacecac318c6214537440689f7872d1bc67b4ee1"
+      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_SAN_ISIDRO-BENIMACLET.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_SAN_ISIDRO-BENIMACLET.gpx",
+      "tamanoBytes": 42179,
+      "sha256": "c135b9777d704b3b4d0598fe8394d5d73570f246087be8e073cf6949cba135e0"
     },
     {
-      "identificador": "Rutas_visibles__C1_5__C1_CENTRE_HISTORIC",
-      "nombre": "C1 5",
+      "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
+      "nombre": "C1 5  CENTRE HISTORIC",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
-        "C1_5"
+        "C1_5__CENTRE_HISTORIC"
       ],
-      "archivoGpx": "Rutas_visibles/C1_5/C1_CENTRE_HISTORIC.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C1_5/C1_CENTRE_HISTORIC.gpx",
+      "archivoGpx": "Rutas_visibles/C1_5__CENTRE_HISTORIC/C1_CENTRE_HISTORIC.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C1_5__CENTRE_HISTORIC/C1_CENTRE_HISTORIC.gpx",
       "tamanoBytes": 11926,
       "sha256": "3f269074a8aad27c9b8deca491f10e4b18486fd73bb1e3220306865530890386"
     }
