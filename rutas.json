@@ -1,5 +1,5 @@
 {
-  "version": 23,
+  "version": 24,
   "actualizadoEn": "2026-12-14T08:47:40Z",
   "totalRutas": 9,
   "rutas": [
@@ -31,7 +31,7 @@
     },
     {
       "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_MERCADO-SAN_ISIDRO-BENIMACLET",
-      "nombre": "51 SAN ISIDRO-BENIMACLET-MERCADO",
+      "nombre": "51 MERCADO-SAN ISIDRO-BENIMACLET",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
@@ -44,7 +44,7 @@
     },
     {
       "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_SAN_ISIDRO-BENIMACLET",
-      "nombre": "51 SAN ISIDRO-BENIMACLET_",
+      "nombre": "51 BENIMACLET_SAN ISIDRO",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
@@ -70,7 +70,7 @@
     },
     {
       "identificador": "Rutas_visibles__C2_CIRCULAR_GRANS_VIES__C2_79_CIRCULAR_GRANS_VIES",
-      "nombre": "C2 CIRCULAR GRANS VIES (C2 79 CIRCULAR GRANS VIES)",
+      "nombre": "C2 79 CIRCULAR GRANS VIES",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
@@ -83,7 +83,7 @@
     },
     {
       "identificador": "Rutas_visibles__C2_CIRCULAR_GRANS_VIES__C2_80_CIRCULAR_GRANS_VIES",
-      "nombre": "C2 CIRCULAR GRANS VIES (C2 80 CIRCULAR GRANS VIES)",
+      "nombre": "C2 80 CIRCULAR GRANS VIES",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
@@ -96,7 +96,7 @@
     },
     {
       "identificador": "Rutas_visibles__C3_CIRCULAR_RONDA_TRANSITS__C3_89_CIRCULAR_RONDA_TRANSITS",
-      "nombre": "C3 CIRCULAR RONDA TRANSITS (C3 89 CIRCULAR RONDA TRANSITS)",
+      "nombre": "C3 89 CIRCULAR RONDA TRANSITS",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
@@ -109,7 +109,7 @@
     },
     {
       "identificador": "Rutas_visibles__C3_CIRCULAR_RONDA_TRANSITS__C3_90_CIRCULAR_RONDA_TRANSITS",
-      "nombre": "C3 CIRCULAR RONDA TRANSITS (C3 90 CIRCULAR RONDA TRANSITS)",
+      "nombre": "C3 90 CIRCULAR RONDA TRANSITS",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
