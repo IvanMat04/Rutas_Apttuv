@@ -1,7 +1,7 @@
 {
-  "version": 15,
+  "version": 16,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 5,
+  "totalRutas": 6,
   "rutas": [
     {
       "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
@@ -67,6 +67,19 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_90_CIRCULAR_RONDA_TRANSITS/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
       "tamanoBytes": 20352,
       "sha256": "74478703f890e93665b6a9ca6fffc033401b6889362e193bf64702f44005f58d"
+    },
+    {
+      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_2_RUTAS_SAN_ISIDRO-BENIMACLET",
+      "nombre": "51 SAN ISIDRO-BENIMACLET",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "51_SAN_ISIDRO-BENIMACLET"
+      ],
+      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_2_RUTAS_SAN_ISIDRO-BENIMACLET.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_2_RUTAS_SAN_ISIDRO-BENIMACLET.gpx",
+      "tamanoBytes": 42763,
+      "sha256": "cd3b4770422d84bcbbbc3d5ff08f074f5968b1c0e5db80d6503e5d4ea116f299"
     }
   ]
 }
