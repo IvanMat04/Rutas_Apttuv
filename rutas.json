@@ -1,7 +1,7 @@
 {
-  "version": 21,
+  "version": 22,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 8,
+  "totalRutas": 4,
   "rutas": [
     {
       "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
@@ -15,58 +15,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C1_5__CENTRE_HISTORIC/C1_CENTRE_HISTORIC.gpx",
       "tamanoBytes": 11926,
       "sha256": "3f269074a8aad27c9b8deca491f10e4b18486fd73bb1e3220306865530890386"
-    },
-    {
-      "identificador": "Rutas_visibles__C2_79_CIRCULAR_GRANS_VIES__C2_79_CIRCULAR_GRANS_VIES",
-      "nombre": "C2 79 CIRCULAR GRANS VIES",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "C2_79_CIRCULAR_GRANS_VIES"
-      ],
-      "archivoGpx": "Rutas_visibles/C2_79_CIRCULAR_GRANS_VIES/C2_79_CIRCULAR_GRANS_VIES.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C2_79_CIRCULAR_GRANS_VIES/C2_79_CIRCULAR_GRANS_VIES.gpx",
-      "tamanoBytes": 14279,
-      "sha256": "0346fa07ca5fb85afece4ef2242188362e68801b6b4c69691fde8b4acd62b026"
-    },
-    {
-      "identificador": "Rutas_visibles__C2_80_CIRCULAR_GRANS_VIES__C2_80_CIRCULAR_GRANS_VIES",
-      "nombre": "C2 80 CIRCULAR GRANS VIES",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "C2_80_CIRCULAR_GRANS_VIES"
-      ],
-      "archivoGpx": "Rutas_visibles/C2_80_CIRCULAR_GRANS_VIES/C2_80_CIRCULAR_GRANS_VIES.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C2_80_CIRCULAR_GRANS_VIES/C2_80_CIRCULAR_GRANS_VIES.gpx",
-      "tamanoBytes": 16309,
-      "sha256": "b8cd37dcf6a671fc4098bbd14f21ec187f4954736cceddf3047e614b3110d44f"
-    },
-    {
-      "identificador": "Rutas_visibles__C3_89_CIRCULAR_RONDA_TRANSITS__C3_89_CIRCULAR_RONDA_TRANSITS",
-      "nombre": "C3 89 CIRCULAR RONDA TRANSITS",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "C3_89_CIRCULAR_RONDA_TRANSITS"
-      ],
-      "archivoGpx": "Rutas_visibles/C3_89_CIRCULAR_RONDA_TRANSITS/C3_89_CIRCULAR_RONDA TRANSITS.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_89_CIRCULAR_RONDA_TRANSITS/C3_89_CIRCULAR_RONDA TRANSITS.gpx",
-      "tamanoBytes": 22267,
-      "sha256": "19a4d18ad0e78b50b4a7642032da874f5631a996e330dcd51107156735ec0264"
-    },
-    {
-      "identificador": "Rutas_visibles__C3_90_CIRCULAR_RONDA_TRANSITS__C3_90_CIRCULAR_RONDA_TRANSITS",
-      "nombre": "C3 90 CIRCULAR RONDA TRANSITS",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "C3_90_CIRCULAR_RONDA_TRANSITS"
-      ],
-      "archivoGpx": "Rutas_visibles/C3_90_CIRCULAR_RONDA_TRANSITS/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_90_CIRCULAR_RONDA_TRANSITS/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
-      "tamanoBytes": 20352,
-      "sha256": "74478703f890e93665b6a9ca6fffc033401b6889362e193bf64702f44005f58d"
     },
     {
       "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_2_RUTAS_SAN_ISIDRO-BENIMACLET",
