@@ -1,7 +1,7 @@
 {
-  "version": 16,
+  "version": 17,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 6,
+  "totalRutas": 8,
   "rutas": [
     {
       "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
@@ -70,7 +70,7 @@
     },
     {
       "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_2_RUTAS_SAN_ISIDRO-BENIMACLET",
-      "nombre": "51 SAN ISIDRO-BENIMACLET",
+      "nombre": "51 SAN ISIDRO-BENIMACLET (51 2 RUTAS SAN ISIDRO-BENIMACLET)",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
@@ -80,6 +80,32 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_2_RUTAS_SAN_ISIDRO-BENIMACLET.gpx",
       "tamanoBytes": 42763,
       "sha256": "cd3b4770422d84bcbbbc3d5ff08f074f5968b1c0e5db80d6503e5d4ea116f299"
+    },
+    {
+      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_MERCADO-SAN_ISIDRO-BENIMACLET",
+      "nombre": "51 SAN ISIDRO-BENIMACLET (51 MERCADO-SAN ISIDRO-BENIMACLET)",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "51_SAN_ISIDRO-BENIMACLET"
+      ],
+      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_MERCADO-SAN_ISIDRO-BENIMACLET.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_MERCADO-SAN_ISIDRO-BENIMACLET.gpx",
+      "tamanoBytes": 42612,
+      "sha256": "521d133c9b90db4edf194a870e7908d207f7058954f548b522d10fce07569702"
+    },
+    {
+      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_SAN_ISIDRO-BENIMACLET",
+      "nombre": "51 SAN ISIDRO-BENIMACLET (51 SAN ISIDRO-BENIMACLET)",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "51_SAN_ISIDRO-BENIMACLET"
+      ],
+      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_SAN_ISIDRO-BENIMACLET.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_SAN_ISIDRO-BENIMACLET.gpx",
+      "tamanoBytes": 41775,
+      "sha256": "bd8b5e50b927041819ecbe29c703a7c352a70148669a3dde39efb51fcc6d4504"
     }
   ]
 }
