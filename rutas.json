@@ -1,7 +1,7 @@
 {
-  "version": 11,
+  "version": 12,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 4,
+  "totalRutas": 6,
   "rutas": [
     {
       "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_SAN_ISIDRO-BENIMACLET",
@@ -54,6 +54,32 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C2_80_CIRCULAR_GRANS_VIES/C2_80_CIRCULAR_GRANS_VIES.gpx",
       "tamanoBytes": 16309,
       "sha256": "b8cd37dcf6a671fc4098bbd14f21ec187f4954736cceddf3047e614b3110d44f"
+    },
+    {
+      "identificador": "Rutas_visibles__C3_89_CIRCULAR_RONDA_TRANSITS__C3_89_CIRCULAR_RONDA_TRANSITS",
+      "nombre": "C3 89 CIRCULAR RONDA TRANSITS",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "C3_89_CIRCULAR_RONDA_TRANSITS"
+      ],
+      "archivoGpx": "Rutas_visibles/C3_89_CIRCULAR_RONDA_TRANSITS/C3_89_CIRCULAR_RONDA TRANSITS.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_89_CIRCULAR_RONDA_TRANSITS/C3_89_CIRCULAR_RONDA TRANSITS.gpx",
+      "tamanoBytes": 22267,
+      "sha256": "19a4d18ad0e78b50b4a7642032da874f5631a996e330dcd51107156735ec0264"
+    },
+    {
+      "identificador": "Rutas_visibles__C3_90_CIRCULAR_RONDA_TRANSITS__C3_90_CIRCULAR_RONDA_TRANSITS",
+      "nombre": "C3 90 CIRCULAR RONDA TRANSITS",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "C3_90_CIRCULAR_RONDA_TRANSITS"
+      ],
+      "archivoGpx": "Rutas_visibles/C3_90_CIRCULAR_RONDA_TRANSITS/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_90_CIRCULAR_RONDA_TRANSITS/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
+      "tamanoBytes": 20352,
+      "sha256": "74478703f890e93665b6a9ca6fffc033401b6889362e193bf64702f44005f58d"
     }
   ]
 }
