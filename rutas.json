@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "actualizadoEn": "2026-12-14T08:47:40Z",
   "totalRutas": 8,
   "rutas": [
@@ -96,7 +96,7 @@
     },
     {
       "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_SAN_ISIDRO-BENIMACLET",
-      "nombre": "51 SAN ISIDRO-BENIMACLET",
+      "nombre": "51 SAN ISIDRO-BENIMACLET_",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
