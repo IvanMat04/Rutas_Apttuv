@@ -1,59 +1,33 @@
 {
-  "version": 26,
+  "version": 27,
   "actualizadoEn": "2026-12-14T08:47:40Z",
   "totalRutas": 11,
   "rutas": [
     {
-      "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
-      "nombre": "C1 5  CENTRE HISTORIC",
+      "identificador": "Rutas_visibles__4_PORT_NAZARET-POETA_QUEROL__4_PORT_NAZARET-POETA_QUEROL",
+      "nombre": "4 PORT NAZARET-POETA QUEROL",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
-        "C1_5__CENTRE_HISTORIC"
+        "4_PORT_NAZARET-POETA QUEROL"
       ],
-      "archivoGpx": "Rutas_visibles/C1_5__CENTRE_HISTORIC/C1_CENTRE_HISTORIC.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C1_5__CENTRE_HISTORIC/C1_CENTRE_HISTORIC.gpx",
-      "tamanoBytes": 11926,
-      "sha256": "3f269074a8aad27c9b8deca491f10e4b18486fd73bb1e3220306865530890386"
+      "archivoGpx": "Rutas_visibles/4_PORT_NAZARET-POETA QUEROL/4_PORT_NAZARET-POETA QUEROL.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/4_PORT_NAZARET-POETA QUEROL/4_PORT_NAZARET-POETA QUEROL.gpx",
+      "tamanoBytes": 27105,
+      "sha256": "0f060772985cf97bc9b69c80b361c14215adea39b09487c1065dba13e4f40fdd"
     },
     {
-      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_2_RUTAS_SAN_ISIDRO-BENIMACLET",
-      "nombre": "51 2 RUTAS_SAN ISIDRO-BENIMACLET",
+      "identificador": "Rutas_visibles__7_MERCAT_CENTRAL-FTA._SANT_LLUIS__7_MERCAT_CENTRAL-FTA._SANT_LLUIS",
+      "nombre": "7 MERCAT CENTRAL-FTA. SANT LLUIS",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
-        "51_SAN_ISIDRO-BENIMACLET"
+        "7_MERCAT_CENTRAL-FTA._SANT_LLUIS"
       ],
-      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_2_RUTAS_SAN_ISIDRO-BENIMACLET.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_2_RUTAS_SAN_ISIDRO-BENIMACLET.gpx",
-      "tamanoBytes": 42763,
-      "sha256": "cd3b4770422d84bcbbbc3d5ff08f074f5968b1c0e5db80d6503e5d4ea116f299"
-    },
-    {
-      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_MERCADO-SAN_ISIDRO-BENIMACLET",
-      "nombre": "51 MERCADO-SAN ISIDRO-BENIMACLET",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "51_SAN_ISIDRO-BENIMACLET"
-      ],
-      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_MERCADO-SAN_ISIDRO-BENIMACLET.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_MERCADO-SAN_ISIDRO-BENIMACLET.gpx",
-      "tamanoBytes": 42612,
-      "sha256": "521d133c9b90db4edf194a870e7908d207f7058954f548b522d10fce07569702"
-    },
-    {
-      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_SAN_ISIDRO-BENIMACLET",
-      "nombre": "51 BENIMACLET_SAN ISIDRO",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "51_SAN_ISIDRO-BENIMACLET"
-      ],
-      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_SAN_ISIDRO-BENIMACLET.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_SAN_ISIDRO-BENIMACLET.gpx",
-      "tamanoBytes": 41775,
-      "sha256": "bd8b5e50b927041819ecbe29c703a7c352a70148669a3dde39efb51fcc6d4504"
+      "archivoGpx": "Rutas_visibles/7_MERCAT_CENTRAL-FTA._SANT_LLUIS/7_MERCAT_CENTRAL-FTA._SANT_LLUIS.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/7_MERCAT_CENTRAL-FTA._SANT_LLUIS/7_MERCAT_CENTRAL-FTA._SANT_LLUIS.gpx",
+      "tamanoBytes": 22519,
+      "sha256": "553a74dc201f73f661a9013c205dcad6a5474453d6588e257d809a0f0db1a2b3"
     },
     {
       "identificador": "Rutas_visibles__27_LA_TORRE-MERCAT_CENTRAL__27_LA_TORRE-MERCAT_CENTRAL",
@@ -67,6 +41,58 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/27_LA TORRE-MERCAT CENTRAL/27_LA TORRE-MERCAT CENTRAL.gpx",
       "tamanoBytes": 24325,
       "sha256": "09a1440b74eb0a30df4007f71bde27a72fceb0529da427610db9440f2950f3ed"
+    },
+    {
+      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_2_RUTAS_SAN_ISIDRO-BENIMACLET",
+      "nombre": "51 SAN ISIDRO-BENIMACLET (51 2 RUTAS SAN ISIDRO-BENIMACLET)",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "51_SAN_ISIDRO-BENIMACLET"
+      ],
+      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_2_RUTAS_SAN_ISIDRO-BENIMACLET.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_2_RUTAS_SAN_ISIDRO-BENIMACLET.gpx",
+      "tamanoBytes": 42763,
+      "sha256": "cd3b4770422d84bcbbbc3d5ff08f074f5968b1c0e5db80d6503e5d4ea116f299"
+    },
+    {
+      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_MERCADO-SAN_ISIDRO-BENIMACLET",
+      "nombre": "51 MERCADO BENIMACLET-SAN ISIDRO",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "51_SAN_ISIDRO-BENIMACLET"
+      ],
+      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_MERCADO-SAN_ISIDRO-BENIMACLET.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_MERCADO-SAN_ISIDRO-BENIMACLET.gpx",
+      "tamanoBytes": 42612,
+      "sha256": "521d133c9b90db4edf194a870e7908d207f7058954f548b522d10fce07569702"
+    },
+    {
+      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_SAN_ISIDRO-BENIMACLET",
+      "nombre": "51 BENIMACLET-SAN ISIDRO",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "51_SAN_ISIDRO-BENIMACLET"
+      ],
+      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_SAN_ISIDRO-BENIMACLET.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_SAN_ISIDRO-BENIMACLET.gpx",
+      "tamanoBytes": 41775,
+      "sha256": "bd8b5e50b927041819ecbe29c703a7c352a70148669a3dde39efb51fcc6d4504"
+    },
+    {
+      "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
+      "nombre": "C1 5  CENTRE HISTORIC",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "C1_5__CENTRE_HISTORIC"
+      ],
+      "archivoGpx": "Rutas_visibles/C1_5__CENTRE_HISTORIC/C1_CENTRE_HISTORIC.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C1_5__CENTRE_HISTORIC/C1_CENTRE_HISTORIC.gpx",
+      "tamanoBytes": 11926,
+      "sha256": "3f269074a8aad27c9b8deca491f10e4b18486fd73bb1e3220306865530890386"
     },
     {
       "identificador": "Rutas_visibles__C2_CIRCULAR_GRANS_VIES__C2_79_CIRCULAR_GRANS_VIES",
@@ -119,32 +145,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
       "tamanoBytes": 20352,
       "sha256": "74478703f890e93665b6a9ca6fffc033401b6889362e193bf64702f44005f58d"
-    },
-    {
-      "identificador": "Rutas_visibles__4_PORT_NAZARET-POETA_QUEROL__4_PORT_NAZARET-POETA_QUEROL",
-      "nombre": "4 PORT NAZARET-POETA QUEROL",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "4_PORT_NAZARET-POETA QUEROL"
-      ],
-      "archivoGpx": "Rutas_visibles/4_PORT_NAZARET-POETA QUEROL/4_PORT_NAZARET-POETA QUEROL.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/4_PORT_NAZARET-POETA QUEROL/4_PORT_NAZARET-POETA QUEROL.gpx",
-      "tamanoBytes": 27105,
-      "sha256": "0f060772985cf97bc9b69c80b361c14215adea39b09487c1065dba13e4f40fdd"
-    },
-    {
-      "identificador": "Rutas_visibles__7_MERCAT_CENTRAL-FTA._SANT_LLUIS__7_MERCAT_CENTRAL-FTA._SANT_LLUIS",
-      "nombre": "7 MERCAT CENTRAL-FTA. SANT LLUIS",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "7_MERCAT_CENTRAL-FTA._SANT_LLUIS"
-      ],
-      "archivoGpx": "Rutas_visibles/7_MERCAT_CENTRAL-FTA._SANT_LLUIS/7_MERCAT_CENTRAL-FTA._SANT_LLUIS.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/7_MERCAT_CENTRAL-FTA._SANT_LLUIS/7_MERCAT_CENTRAL-FTA._SANT_LLUIS.gpx",
-      "tamanoBytes": 22519,
-      "sha256": "553a74dc201f73f661a9013c205dcad6a5474453d6588e257d809a0f0db1a2b3"
     }
   ]
 }
