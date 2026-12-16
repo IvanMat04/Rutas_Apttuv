@@ -1,7 +1,7 @@
 {
-  "version": 25,
+  "version": 26,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 10,
+  "totalRutas": 11,
   "rutas": [
     {
       "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
@@ -132,6 +132,19 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/4_PORT_NAZARET-POETA QUEROL/4_PORT_NAZARET-POETA QUEROL.gpx",
       "tamanoBytes": 27105,
       "sha256": "0f060772985cf97bc9b69c80b361c14215adea39b09487c1065dba13e4f40fdd"
+    },
+    {
+      "identificador": "Rutas_visibles__7_MERCAT_CENTRAL-FTA._SANT_LLUIS__7_MERCAT_CENTRAL-FTA._SANT_LLUIS",
+      "nombre": "7 MERCAT CENTRAL-FTA. SANT LLUIS",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "7_MERCAT_CENTRAL-FTA._SANT_LLUIS"
+      ],
+      "archivoGpx": "Rutas_visibles/7_MERCAT_CENTRAL-FTA._SANT_LLUIS/7_MERCAT_CENTRAL-FTA._SANT_LLUIS.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/7_MERCAT_CENTRAL-FTA._SANT_LLUIS/7_MERCAT_CENTRAL-FTA._SANT_LLUIS.gpx",
+      "tamanoBytes": 22519,
+      "sha256": "553a74dc201f73f661a9013c205dcad6a5474453d6588e257d809a0f0db1a2b3"
     }
   ]
 }
