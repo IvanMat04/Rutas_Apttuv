@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.0" creator="GPSBabel - https://www.gpsbabel.org" xmlns="http://www.topografix.com/GPX/1/0">
-  <time>2026-12-15T19:32:21.722Z</time>
+  <time>2026-12-17T19:31:14.879Z</time>
   <bounds minlat="39.427122075" minlon="-0.393786328" maxlat="39.474143515" maxlon="-0.379529316"/>
   <wpt lat="39.471521626" lon="-0.379760504">
     <ele>14.944</ele>
@@ -64,9 +64,9 @@
   </wpt>
   <wpt lat="39.448341791" lon="-0.385715126">
     <ele>11.923</ele>
-    <name>CREU COBERTA</name>
-    <cmt>CREU COBERTA</cmt>
-    <desc>CREU COBERTA</desc>
+    <name>CREU COBERTA-RELEVO</name>
+    <cmt>CREU COBERTA-RELEVO</cmt>
+    <desc>CREU COBERTA-RELEVO</desc>
   </wpt>
   <wpt lat="39.445396791" lon="-0.386804974">
     <ele>11.624</ele>
@@ -142,9 +142,9 @@
   </wpt>
   <wpt lat="39.447294064" lon="-0.385955783">
     <ele>11.727</ele>
-    <name>CREU COBERTA</name>
-    <cmt>CREU COBERTA</cmt>
-    <desc>CREU COBERTA</desc>
+    <name>CREU COBERTA-RELEVO</name>
+    <cmt>CREU COBERTA-RELEVO</cmt>
+    <desc>CREU COBERTA-RELEVO</desc>
   </wpt>
   <wpt lat="39.449046075" lon="-0.385348889">
     <ele>12.299</ele>
@@ -199,18 +199,6 @@
     <name>AV. DE L´OEST - IMPAR - SANT AGUSTI</name>
     <cmt>AV. DE L´OEST - IMPAR - SANT AGUSTI</cmt>
     <desc>AV. DE L´OEST - IMPAR - SANT AGUSTI</desc>
-  </wpt>
-  <wpt lat="39.447170436" lon="-0.385975168">
-    <ele>0.000</ele>
-    <name>RELEVO</name>
-    <cmt>RELEVO</cmt>
-    <desc>RELEVO</desc>
-  </wpt>
-  <wpt lat="39.448424944" lon="-0.385682281">
-    <ele>0.000</ele>
-    <name>RELEVO</name>
-    <cmt>RELEVO</cmt>
-    <desc>RELEVO</desc>
   </wpt>
   <trk>
     <name>27 APTTUV</name>

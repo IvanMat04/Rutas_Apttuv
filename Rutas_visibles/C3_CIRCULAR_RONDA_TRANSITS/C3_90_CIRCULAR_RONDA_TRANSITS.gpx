@@ -1,13 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.0" creator="GPSBabel - https://www.gpsbabel.org" xmlns="http://www.topografix.com/GPX/1/0">
-  <time>2026-12-15T15:45:27.469Z</time>
+  <time>2026-12-17T19:32:16.810Z</time>
   <bounds minlat="39.455348346" minlon="-0.397595939" maxlat="39.491929661" maxlon="-0.352711033"/>
-  <wpt lat="39.455383838" lon="-0.381065664">
-    <ele>0.000</ele>
-    <name>SINDICATO APTTUV</name>
-    <cmt>SINDICATO APTTUV</cmt>
-    <desc>SINDICATO APTTUV</desc>
-  </wpt>
   <wpt lat="39.484110110" lon="-0.391577899">
     <ele>20.101</ele>
     <name>ANTIC HOSPITAL LA FE-REGULACION</name>
@@ -184,9 +178,9 @@
   </wpt>
   <wpt lat="39.467597808" lon="-0.390344314">
     <ele>19.461</ele>
-    <name>PEREZ GALDOS - HEROI ROMEU</name>
-    <cmt>PEREZ GALDOS - HEROI ROMEU</cmt>
-    <desc>PEREZ GALDOS - HEROI ROMEU</desc>
+    <name>PEREZ GALDOS - HEROI ROMEU-RELEVO</name>
+    <cmt>PEREZ GALDOS - HEROI ROMEU-RELEVO</cmt>
+    <desc>PEREZ GALDOS - HEROI ROMEU-RELEVO</desc>
   </wpt>
   <wpt lat="39.469545877" lon="-0.391741742">
     <ele>17.596</ele>
@@ -225,12 +219,6 @@
     <desc>CAMPANAR - PIUX XII</desc>
   </wpt>
   <wpt lat="39.467737143" lon="-0.356214840">
-    <ele>0.000</ele>
-    <name>RELEVO</name>
-    <cmt>RELEVO</cmt>
-    <desc>RELEVO</desc>
-  </wpt>
-  <wpt lat="39.467626736" lon="-0.390262560">
     <ele>0.000</ele>
     <name>RELEVO</name>
     <cmt>RELEVO</cmt>

@@ -1,21 +1,8 @@
 {
-  "version": 29,
+  "version": 30,
   "actualizadoEn": "2026-12-14T08:47:40Z",
   "totalRutas": 12,
   "rutas": [
-    {
-      "identificador": "Rutas_visibles__4_PORT_NAZARET-POETA_QUEROL__4_PORT_NAZARET-POETA_QUEROL",
-      "nombre": "4 PORT NAZARET-POETA QUEROL",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "4_PORT_NAZARET-POETA QUEROL"
-      ],
-      "archivoGpx": "Rutas_visibles/4_PORT_NAZARET-POETA QUEROL/4_PORT_NAZARET-POETA QUEROL.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/4_PORT_NAZARET-POETA QUEROL/4_PORT_NAZARET-POETA QUEROL.gpx",
-      "tamanoBytes": 27105,
-      "sha256": "0f060772985cf97bc9b69c80b361c14215adea39b09487c1065dba13e4f40fdd"
-    },
     {
       "identificador": "Rutas_visibles__7_MERCAT_CENTRAL-FTA._SANT_LLUIS__7_MERCAT_CENTRAL-FTA._SANT_LLUIS",
       "nombre": "7 MERCAT CENTRAL-FTA. SANT LLUIS",
@@ -28,58 +15,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/7_MERCAT_CENTRAL-FTA._SANT_LLUIS/7_MERCAT_CENTRAL-FTA._SANT_LLUIS.gpx",
       "tamanoBytes": 22519,
       "sha256": "553a74dc201f73f661a9013c205dcad6a5474453d6588e257d809a0f0db1a2b3"
-    },
-    {
-      "identificador": "Rutas_visibles__27_LA_TORRE-MERCAT_CENTRAL__27_LA_TORRE-MERCAT_CENTRAL",
-      "nombre": "27 LA TORRE-MERCAT CENTRAL",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "27_LA TORRE-MERCAT CENTRAL"
-      ],
-      "archivoGpx": "Rutas_visibles/27_LA TORRE-MERCAT CENTRAL/27_LA TORRE-MERCAT CENTRAL.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/27_LA TORRE-MERCAT CENTRAL/27_LA TORRE-MERCAT CENTRAL.gpx",
-      "tamanoBytes": 24325,
-      "sha256": "09a1440b74eb0a30df4007f71bde27a72fceb0529da427610db9440f2950f3ed"
-    },
-    {
-      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_2_RUTAS_SAN_ISIDRO-BENIMACLET",
-      "nombre": "51 SAN ISIDRO-BENIMACLET (51 2 RUTAS SAN ISIDRO-BENIMACLET)",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "51_SAN_ISIDRO-BENIMACLET"
-      ],
-      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_2_RUTAS_SAN_ISIDRO-BENIMACLET.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_2_RUTAS_SAN_ISIDRO-BENIMACLET.gpx",
-      "tamanoBytes": 42763,
-      "sha256": "cd3b4770422d84bcbbbc3d5ff08f074f5968b1c0e5db80d6503e5d4ea116f299"
-    },
-    {
-      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_MERCADO-SAN_ISIDRO-BENIMACLET",
-      "nombre": "51 MERCADO BENIMACLET-SAN ISIDRO",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "51_SAN_ISIDRO-BENIMACLET"
-      ],
-      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_MERCADO-SAN_ISIDRO-BENIMACLET.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_MERCADO-SAN_ISIDRO-BENIMACLET.gpx",
-      "tamanoBytes": 42612,
-      "sha256": "521d133c9b90db4edf194a870e7908d207f7058954f548b522d10fce07569702"
-    },
-    {
-      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_SAN_ISIDRO-BENIMACLET",
-      "nombre": "51 BENIMACLET-SAN ISIDRO",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "51_SAN_ISIDRO-BENIMACLET"
-      ],
-      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_SAN_ISIDRO-BENIMACLET.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_SAN_ISIDRO-BENIMACLET.gpx",
-      "tamanoBytes": 41775,
-      "sha256": "bd8b5e50b927041819ecbe29c703a7c352a70148669a3dde39efb51fcc6d4504"
     },
     {
       "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
@@ -121,32 +56,6 @@
       "sha256": "b8cd37dcf6a671fc4098bbd14f21ec187f4954736cceddf3047e614b3110d44f"
     },
     {
-      "identificador": "Rutas_visibles__C3_CIRCULAR_RONDA_TRANSITS__C3_89_CIRCULAR_RONDA_TRANSITS",
-      "nombre": "C3 89 CIRCULAR RONDA TRANSITS",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "C3_CIRCULAR_RONDA_TRANSITS"
-      ],
-      "archivoGpx": "Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS/C3_89_CIRCULAR_RONDA TRANSITS.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS/C3_89_CIRCULAR_RONDA TRANSITS.gpx",
-      "tamanoBytes": 22267,
-      "sha256": "19a4d18ad0e78b50b4a7642032da874f5631a996e330dcd51107156735ec0264"
-    },
-    {
-      "identificador": "Rutas_visibles__C3_CIRCULAR_RONDA_TRANSITS__C3_90_CIRCULAR_RONDA_TRANSITS",
-      "nombre": "C3 90 CIRCULAR RONDA TRANSITS",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "C3_CIRCULAR_RONDA_TRANSITS"
-      ],
-      "archivoGpx": "Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
-      "tamanoBytes": 20352,
-      "sha256": "74478703f890e93665b6a9ca6fffc033401b6889362e193bf64702f44005f58d"
-    },
-    {
       "identificador": "Rutas_visibles__67_ESTACIO_DEL_NORD-NOU_CAMPANAR__67_ESTACIO_DEL_NORD-NOU_CAMPANAR",
       "nombre": "67 ESTACIO DEL NORD-NOU CAMPANAR",
       "visible": true,
@@ -158,6 +67,97 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/67_ESTACIO_DEL_NORD-NOU_CAMPANAR/67_ESTACIO_DEL_NORD-NOU_CAMPANAR.gpx",
       "tamanoBytes": 24800,
       "sha256": "7d7fe39f3f1bcaae6790926688a7ee394fe462279040fb49cf9799ff694435ad"
+    },
+    {
+      "identificador": "Rutas_visibles__4_PORT_NAZARET-POETA_QUEROL__4_PORT_NAZARET-POETA_QUEROL",
+      "nombre": "4 PORT NAZARET-POETA QUEROL",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "4_PORT_NAZARET-POETA QUEROL"
+      ],
+      "archivoGpx": "Rutas_visibles/4_PORT_NAZARET-POETA QUEROL/4_PORT_NAZARET-POETA QUEROL.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/4_PORT_NAZARET-POETA QUEROL/4_PORT_NAZARET-POETA QUEROL.gpx",
+      "tamanoBytes": 26855,
+      "sha256": "23f00c87a04606c5fe21c998c1d31ddbb0045289d0a8c276c6a95a63ec8f1950"
+    },
+    {
+      "identificador": "Rutas_visibles__27_LA_TORRE-MERCAT_CENTRAL__27_LA_TORRE-MERCAT_CENTRAL",
+      "nombre": "27 LA TORRE-MERCAT CENTRAL",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "27_LA TORRE-MERCAT CENTRAL"
+      ],
+      "archivoGpx": "Rutas_visibles/27_LA TORRE-MERCAT CENTRAL/27_LA TORRE-MERCAT CENTRAL.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/27_LA TORRE-MERCAT CENTRAL/27_LA TORRE-MERCAT CENTRAL.gpx",
+      "tamanoBytes": 24075,
+      "sha256": "fb530608bd835f98ffeab5087fc9c9b646c21368011ffdefdbf51aac1ec1820c"
+    },
+    {
+      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_BENIMACLET-SAN_ISIDRO",
+      "nombre": "51 SAN ISIDRO-BENIMACLET (51 BENIMACLET-SAN ISIDRO)",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "51_SAN_ISIDRO-BENIMACLET"
+      ],
+      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_BENIMACLET-SAN_ISIDRO.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_BENIMACLET-SAN_ISIDRO.gpx",
+      "tamanoBytes": 41025,
+      "sha256": "b8240a0b38cabdfaf38be2d0046efb0448bb9ccaaa83231d4acf82a64c7a0c26"
+    },
+    {
+      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_MERCADO-SAN_ISIDRO-BENIMACLET",
+      "nombre": "51 SAN ISIDRO-BENIMACLET (51 MERCADO-SAN ISIDRO-BENIMACLET)",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "51_SAN_ISIDRO-BENIMACLET"
+      ],
+      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_MERCADO-SAN_ISIDRO-BENIMACLET.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_MERCADO-SAN_ISIDRO-BENIMACLET.gpx",
+      "tamanoBytes": 41862,
+      "sha256": "661826fc978b51e00672975311076d9256bc75e704b688089f7db08f9b70fe0e"
+    },
+    {
+      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_VARIAS_RUTAS_SAN_ISIDRO-BENIMACLET",
+      "nombre": "51 SAN ISIDRO-BENIMACLET (51 VARIAS RUTAS SAN ISIDRO-BENIMACLET)",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "51_SAN_ISIDRO-BENIMACLET"
+      ],
+      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_VARIAS_RUTAS_SAN_ISIDRO-BENIMACLET.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_VARIAS_RUTAS_SAN_ISIDRO-BENIMACLET.gpx",
+      "tamanoBytes": 42013,
+      "sha256": "48741c1afca2fe6dd05b3b8f41a92a88831159e9bb99b76151915fec0d9ec5ee"
+    },
+    {
+      "identificador": "Rutas_visibles__C3_CIRCULAR_RONDA_TRANSITS__C3_89_CIRCULAR_RONDA_TRANSITS",
+      "nombre": "C3 89 CIRCULAR RONDA TRANSITS",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "C3_CIRCULAR_RONDA_TRANSITS"
+      ],
+      "archivoGpx": "Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS/C3_89_CIRCULAR_RONDA_TRANSITS.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS/C3_89_CIRCULAR_RONDA_TRANSITS.gpx",
+      "tamanoBytes": 21966,
+      "sha256": "0e1d221197929b605502fa2bb2bcf59b42f5a51440b9ea5f8c2fa66df903b7fd"
+    },
+    {
+      "identificador": "Rutas_visibles__C3_CIRCULAR_RONDA_TRANSITS__C3_90_CIRCULAR_RONDA_TRANSITS",
+      "nombre": "C3 90 CIRCULAR RONDA TRANSITS",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "C3_CIRCULAR_RONDA_TRANSITS"
+      ],
+      "archivoGpx": "Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
+      "tamanoBytes": 20051,
+      "sha256": "71464736f803d7a7e50b0ce5a1018a2a4c7059c875cb7ed6d281d3f6a0e33e36"
     }
   ]
 }

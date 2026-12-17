@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.0" creator="GPSBabel - https://www.gpsbabel.org" xmlns="http://www.topografix.com/GPX/1/0">
-  <time>2026-12-15T19:46:51.580Z</time>
+  <time>2026-12-17T19:30:37.058Z</time>
   <bounds minlat="39.444458919" minlon="-0.376776481" maxlat="39.473806090" maxlon="-0.329995404"/>
   <wpt lat="39.471334894" lon="-0.371434907">
     <ele>0.000</ele>
@@ -64,9 +64,9 @@
   </wpt>
   <wpt lat="39.461913631" lon="-0.339289561">
     <ele>0.000</ele>
-    <name>PORT - EIVISSA</name>
-    <cmt>PORT - EIVISSA</cmt>
-    <desc>PORT - EIVISSA</desc>
+    <name>PORT - EIVISSA-RELEVO</name>
+    <cmt>PORT - EIVISSA-RELEVO</cmt>
+    <desc>PORT - EIVISSA-RELEVO</desc>
   </wpt>
   <wpt lat="39.460893802" lon="-0.335855939">
     <ele>3.196</ele>
@@ -190,9 +190,9 @@
   </wpt>
   <wpt lat="39.461005291" lon="-0.339593999">
     <ele>4.323</ele>
-    <name>EIVISSA - PROFESOR VICENTE LLORENS</name>
-    <cmt>EIVISSA - PROFESOR VICENTE LLORENS</cmt>
-    <desc>EIVISSA - PROFESOR VICENTE LLORENS</desc>
+    <name>EIVISSA - PROFESOR VICENTE LLORENS-RELEVO</name>
+    <cmt>EIVISSA - PROFESOR VICENTE LLORENS-RELEVO</cmt>
+    <desc>EIVISSA - PROFESOR VICENTE LLORENS-RELEVO</desc>
   </wpt>
   <wpt lat="39.461745509" lon="-0.341633826">
     <ele>5.388</ele>
@@ -277,18 +277,6 @@
     <name>PLAÇA AJUNTAMENT-REGULACION</name>
     <cmt>PLAÇA AJUNTAMENT-REGULACION</cmt>
     <desc>PLAÇA AJUNTAMENT-REGULACION</desc>
-  </wpt>
-  <wpt lat="39.461824639" lon="-0.339354167">
-    <ele>0.000</ele>
-    <name>RELEVO</name>
-    <cmt>RELEVO</cmt>
-    <desc>RELEVO</desc>
-  </wpt>
-  <wpt lat="39.460904631" lon="-0.339636573">
-    <ele>0.000</ele>
-    <name>RELEVO</name>
-    <cmt>RELEVO</cmt>
-    <desc>RELEVO</desc>
   </wpt>
   <trk>
     <name>4 APTTUV</name>

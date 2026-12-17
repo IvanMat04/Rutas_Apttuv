@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.0" creator="GPSBabel - https://www.gpsbabel.org" xmlns="http://www.topografix.com/GPX/1/0">
-  <time>2026-12-15T19:14:11.415Z</time>
+  <time>2026-12-17T19:31:44.880Z</time>
   <bounds minlat="39.451003802" minlon="-0.404005302" maxlat="39.485784113" maxlon="-0.353865061"/>
   <wpt lat="39.461672087" lon="-0.392638366">
     <ele>16.038</ele>
@@ -52,9 +52,9 @@
   </wpt>
   <wpt lat="39.470881962" lon="-0.383631429">
     <ele>0.000</ele>
-    <name>TEATRE MICALET</name>
-    <cmt>TEATRE MICALET</cmt>
-    <desc>TEATRE MICALET</desc>
+    <name>TEATRE MICALET-RELEVO</name>
+    <cmt>TEATRE MICALET-RELEVO</cmt>
+    <desc>TEATRE MICALET-RELEVO</desc>
   </wpt>
   <wpt lat="39.472744631" lon="-0.380510252">
     <ele>11.550</ele>
@@ -106,9 +106,9 @@
   </wpt>
   <wpt lat="39.468248782" lon="-0.381677030">
     <ele>11.621</ele>
-    <name>JESUS - PARE JOFRE</name>
-    <cmt>JESUS - PARE JOFRE</cmt>
-    <desc>JESUS - PARE JOFRE</desc>
+    <name>JESUS - PARE JOFRE-RELEVO</name>
+    <cmt>JESUS - PARE JOFRE-RELEVO</cmt>
+    <desc>JESUS - PARE JOFRE-RELEVO</desc>
   </wpt>
   <wpt lat="39.466268280" lon="-0.383403267">
     <ele>0.000</ele>
@@ -142,9 +142,9 @@
   </wpt>
   <wpt lat="39.468490825" lon="-0.377776798">
     <ele>0.000</ele>
-    <name>ESTACIO DEL NORD - SANT  PAU</name>
-    <cmt>ESTACIO DEL NORD - SANT  PAU</cmt>
-    <desc>ESTACIO DEL NORD - SANT  PAU</desc>
+    <name>ESTACIO DEL NORD - SANT  PAU-RELEVO</name>
+    <cmt>ESTACIO DEL NORD - SANT  PAU-RELEVO</cmt>
+    <desc>ESTACIO DEL NORD - SANT  PAU-RELEVO</desc>
   </wpt>
   <wpt lat="39.456045128" lon="-0.398851759">
     <ele>0.000</ele>
@@ -176,29 +176,17 @@
     <cmt>PIO XI - XERA</cmt>
     <desc>PIO XI - XERA</desc>
   </wpt>
-  <wpt lat="39.468505294" lon="-0.377823160">
-    <ele>0.000</ele>
-    <name>RELEVO</name>
-    <cmt>RELEVO</cmt>
-    <desc>RELEVO</desc>
-  </wpt>
-  <wpt lat="39.468308738" lon="-0.381638088">
-    <ele>0.000</ele>
-    <name>RELEVO</name>
-    <cmt>RELEVO</cmt>
-    <desc>RELEVO</desc>
-  </wpt>
   <wpt lat="39.469472114" lon="-0.377891219">
     <ele>0.000</ele>
-    <name>WPT032</name>
-    <cmt>WPT032</cmt>
-    <desc>WPT032</desc>
+    <name>WPT030</name>
+    <cmt>WPT030</cmt>
+    <desc>WPT030</desc>
   </wpt>
   <wpt lat="39.451253018" lon="-0.402564915">
     <ele>0.000</ele>
-    <name>SAN ISIDRE</name>
-    <cmt>SAN ISIDRE</cmt>
-    <desc>SAN ISIDRE</desc>
+    <name>SAN ISIDRE-RELEVO</name>
+    <cmt>SAN ISIDRE-RELEVO</cmt>
+    <desc>SAN ISIDRE-RELEVO</desc>
   </wpt>
   <wpt lat="39.452600764" lon="-0.403847340">
     <ele>0.000</ele>
@@ -262,15 +250,15 @@
   </wpt>
   <wpt lat="39.472830168" lon="-0.357602576">
     <ele>0.000</ele>
-    <name>ARAGÓ - AMADEU DE SAVOIA</name>
-    <cmt>ARAGÓ - AMADEU DE SAVOIA</cmt>
-    <desc>ARAGÓ - AMADEU DE SAVOIA</desc>
+    <name>ARAGÓ - AMADEU DE SAVOIA-RELEVO</name>
+    <cmt>ARAGÓ - AMADEU DE SAVOIA-RELEVO</cmt>
+    <desc>ARAGÓ - AMADEU DE SAVOIA-RELEVO</desc>
   </wpt>
   <wpt lat="39.472823074" lon="-0.356953863">
     <ele>0.000</ele>
-    <name>ARAGÓ - ERNEST FERRER</name>
-    <cmt>ARAGÓ - ERNEST FERRER</cmt>
-    <desc>ARAGÓ - ERNEST FERRER</desc>
+    <name>ARAGÓ - ERNEST FERRER-RELEVO</name>
+    <cmt>ARAGÓ - ERNEST FERRER-RELEVO</cmt>
+    <desc>ARAGÓ - ERNEST FERRER-RELEVO</desc>
   </wpt>
   <wpt lat="39.475378558" lon="-0.356436533">
     <ele>0.000</ele>
@@ -325,30 +313,6 @@
     <name>DIOGENES LOPEZ MECHO - VICENT ZARAGOZA</name>
     <cmt>DIOGENES LOPEZ MECHO - VICENT ZARAGOZA</cmt>
     <desc>DIOGENES LOPEZ MECHO - VICENT ZARAGOZA</desc>
-  </wpt>
-  <wpt lat="39.451237402" lon="-0.402512840">
-    <ele>0.000</ele>
-    <name>RELEVO</name>
-    <cmt>RELEVO</cmt>
-    <desc>RELEVO</desc>
-  </wpt>
-  <wpt lat="39.472945401" lon="-0.356923969">
-    <ele>0.000</ele>
-    <name>RELEVO</name>
-    <cmt>RELEVO</cmt>
-    <desc>RELEVO</desc>
-  </wpt>
-  <wpt lat="39.470980717" lon="-0.383703175">
-    <ele>0.000</ele>
-    <name>RELEVO</name>
-    <cmt>RELEVO</cmt>
-    <desc>RELEVO</desc>
-  </wpt>
-  <wpt lat="39.472733050" lon="-0.357683274">
-    <ele>0.000</ele>
-    <name>RELEVO</name>
-    <cmt>RELEVO</cmt>
-    <desc>RELEVO</desc>
   </wpt>
   <wpt lat="39.484471200" lon="-0.354614573">
     <ele>0.000</ele>

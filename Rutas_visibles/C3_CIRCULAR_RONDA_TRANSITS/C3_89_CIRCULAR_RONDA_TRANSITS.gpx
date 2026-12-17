@@ -1,18 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.0" creator="GPSBabel - https://www.gpsbabel.org" xmlns="http://www.topografix.com/GPX/1/0">
-  <time>2026-12-15T15:45:10.808Z</time>
+  <time>2026-12-17T19:32:13.965Z</time>
   <bounds minlat="39.455250407" minlon="-0.396862267" maxlat="39.492167693" maxlon="-0.352133864"/>
   <wpt lat="39.483775906" lon="-0.391926572">
     <ele>20.091</ele>
     <name>CONSELLERIA D´EDUCACIO-REGULACION</name>
     <cmt>CONSELLERIA D´EDUCACIO-REGULACION</cmt>
     <desc>CONSELLERIA D´EDUCACIO-REGULACION</desc>
-  </wpt>
-  <wpt lat="39.455318809" lon="-0.381564425">
-    <ele>0.000</ele>
-    <name>SINDICATO APTTUV</name>
-    <cmt>SINDICATO APTTUV</cmt>
-    <desc>SINDICATO APTTUV</desc>
   </wpt>
   <wpt lat="39.480089078" lon="-0.393648135">
     <ele>19.298</ele>
@@ -46,9 +40,9 @@
   </wpt>
   <wpt lat="39.467203759" lon="-0.391774666">
     <ele>19.307</ele>
-    <name>CID - AIORA</name>
-    <cmt>CID - AIORA</cmt>
-    <desc>CID - AIORA</desc>
+    <name>CID - AIORA-RELEVO</name>
+    <cmt>CID - AIORA-RELEVO</cmt>
+    <desc>CID - AIORA-RELEVO</desc>
   </wpt>
   <wpt lat="39.464735025" lon="-0.388579681">
     <ele>17.907</ele>
@@ -230,13 +224,7 @@
     <cmt>CAMPANAR - CONCHITA PIQUER</cmt>
     <desc>CAMPANAR - CONCHITA PIQUER</desc>
   </wpt>
-  <wpt lat="39.467210175" lon="-0.391843632">
-    <ele>0.000</ele>
-    <name>RELEVO</name>
-    <cmt>RELEVO</cmt>
-    <desc>RELEVO</desc>
-  </wpt>
-  <wpt lat="39.464506764" lon="-0.357664200">
+  <wpt lat="39.464583401" lon="-0.357632329">
     <ele>0.000</ele>
     <name>RELEVO</name>
     <cmt>RELEVO</cmt>
