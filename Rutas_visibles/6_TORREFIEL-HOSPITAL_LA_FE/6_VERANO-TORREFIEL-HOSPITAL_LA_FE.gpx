@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.0" creator="GPSBabel - https://www.gpsbabel.org" xmlns="http://www.topografix.com/GPX/1/0">
-  <time>2026-12-17T19:54:57.450Z</time>
+  <time>2026-12-18T06:45:23.689Z</time>
   <bounds minlat="39.444617190" minlon="-0.380358754" maxlat="39.498770430" maxlon="-0.363536245"/>
   <wpt lat="39.445970714" lon="-0.369886006">
     <ele>7.353</ele>
@@ -1593,6 +1593,23 @@
         <ele>0.000</ele>
       </trkpt>
       <trkpt lat="39.444981036" lon="-0.376365515">
+        <ele>0.000</ele>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>VERANO</name>
+    <trkseg>
+      <trkpt lat="39.496578337" lon="-0.376977722">
+        <ele>0.000</ele>
+      </trkpt>
+      <trkpt lat="39.496630198" lon="-0.376975365">
+        <ele>0.000</ele>
+      </trkpt>
+      <trkpt lat="39.496882510" lon="-0.375826817">
+        <ele>0.000</ele>
+      </trkpt>
+      <trkpt lat="39.496872851" lon="-0.375756505">
         <ele>0.000</ele>
       </trkpt>
     </trkseg>

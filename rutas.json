@@ -1,7 +1,7 @@
 {
-  "version": 31,
+  "version": 32,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 15,
+  "totalRutas": 18,
   "rutas": [
     {
       "identificador": "Rutas_visibles__7_MERCAT_CENTRAL-FTA._SANT_LLUIS__7_MERCAT_CENTRAL-FTA._SANT_LLUIS",
@@ -160,8 +160,47 @@
       "sha256": "71464736f803d7a7e50b0ce5a1018a2a4c7059c875cb7ed6d281d3f6a0e33e36"
     },
     {
+      "identificador": "Rutas_visibles__6_TORREFIEL-HOSPITAL_LA_FE__6_HOSPITAL_LA_FE-TORREFIEL",
+      "nombre": "6 HOSPITAL LA FE-TORREFIEL",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "6_TORREFIEL-HOSPITAL_LA_FE"
+      ],
+      "archivoGpx": "Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_HOSPITAL_LA_FE-TORREFIEL.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_HOSPITAL_LA_FE-TORREFIEL.gpx",
+      "tamanoBytes": 50220,
+      "sha256": "680de78b685d8fb0290b678168abd89f6c36f651295891dec0f0f6449eb1f6cb"
+    },
+    {
+      "identificador": "Rutas_visibles__6_TORREFIEL-HOSPITAL_LA_FE__6_MAS-TORREFIEL-HOSPITAL_LA_FE",
+      "nombre": "6 MAS",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "6_TORREFIEL-HOSPITAL_LA_FE"
+      ],
+      "archivoGpx": "Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_MAS-TORREFIEL-HOSPITAL_LA_FE.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_MAS-TORREFIEL-HOSPITAL_LA_FE.gpx",
+      "tamanoBytes": 52174,
+      "sha256": "98ec31a3ff189dafc49803f3aa16ac05d061fe2c34b921309958c989b3d569f6"
+    },
+    {
+      "identificador": "Rutas_visibles__6_TORREFIEL-HOSPITAL_LA_FE__6_MASCLETA-TORREFIEL-HOSPITAL_LA_FE",
+      "nombre": "6 MASCLETA",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "6_TORREFIEL-HOSPITAL_LA_FE"
+      ],
+      "archivoGpx": "Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_MASCLETA-TORREFIEL-HOSPITAL_LA_FE.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_MASCLETA-TORREFIEL-HOSPITAL_LA_FE.gpx",
+      "tamanoBytes": 50658,
+      "sha256": "58202e7db7896f6cc292334e64ddb3ab20ce20ecbe559db56c995ba0322968de"
+    },
+    {
       "identificador": "Rutas_visibles__6_TORREFIEL-HOSPITAL_LA_FE__6_MERCADO-TORREFIEL-HOSPITAL_LA_FE",
-      "nombre": "6 MERCADO TORREFIEL-HOSPITAL LA FE",
+      "nombre": "6 MERCADO-TORREFIEL-HOSPITAL LA FE",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
@@ -170,24 +209,11 @@
       "archivoGpx": "Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_MERCADO-TORREFIEL-HOSPITAL_LA_FE.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_MERCADO-TORREFIEL-HOSPITAL_LA_FE.gpx",
       "tamanoBytes": 50036,
-      "sha256": "2af5c930af75810a68dd47ef9ceb3fe626cbe3031b924201469357bace2598cc"
-    },
-    {
-      "identificador": "Rutas_visibles__6_TORREFIEL-HOSPITAL_LA_FE__6_TORREFIEL-HOSPITAL_LA_FE",
-      "nombre": "6 HOSPITAL LA FE - TORREFIEL",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "6_TORREFIEL-HOSPITAL_LA_FE"
-      ],
-      "archivoGpx": "Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_TORREFIEL-HOSPITAL_LA_FE.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_TORREFIEL-HOSPITAL_LA_FE.gpx",
-      "tamanoBytes": 50220,
-      "sha256": "8902121918fcc56ef2626f07d55eca5cdf72183a9637ab035b3022aefbecbe2b"
+      "sha256": "6a395092b03d8e484f79143667953917af45421c3d5350d01d0950862af3fe18"
     },
     {
       "identificador": "Rutas_visibles__6_TORREFIEL-HOSPITAL_LA_FE__6_VARIAS_RUTAS-TORREFIEL-HOSPITAL_LA_FE",
-      "nombre": "6 TORREFIEL-HOSPITAL LA FE (6 VARIAS RUTAS-TORREFIEL-HOSPITAL LA FE)",
+      "nombre": "6 VARIAS RUTAS-TORREFIEL-HOSPITAL LA FE",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
@@ -195,8 +221,21 @@
       ],
       "archivoGpx": "Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_VARIAS RUTAS-TORREFIEL-HOSPITAL_LA_FE.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_VARIAS RUTAS-TORREFIEL-HOSPITAL_LA_FE.gpx",
-      "tamanoBytes": 50657,
-      "sha256": "f47ef1332ac031f809b0942edfd6e7baf801072e5c58a8f7137ede43532342b9"
+      "tamanoBytes": 50656,
+      "sha256": "ba28d8c618718c468fe15d53d7343fc732f0aa0cbc75c0c8081fc1c2065cdd10"
+    },
+    {
+      "identificador": "Rutas_visibles__6_TORREFIEL-HOSPITAL_LA_FE__6_VERANO-TORREFIEL-HOSPITAL_LA_FE",
+      "nombre": "6 VERANO",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "6_TORREFIEL-HOSPITAL_LA_FE"
+      ],
+      "archivoGpx": "Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_VERANO-TORREFIEL-HOSPITAL_LA_FE.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_VERANO-TORREFIEL-HOSPITAL_LA_FE.gpx",
+      "tamanoBytes": 50656,
+      "sha256": "329ce63978ceb5d2b1fa755b383634880e1f24f9f5f1853fc23947edb0f509af"
     }
   ]
 }
