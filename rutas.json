@@ -1,7 +1,7 @@
 {
-  "version": 35,
+  "version": 36,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 15,
+  "totalRutas": 17,
   "rutas": [
     {
       "identificador": "Rutas_visibles__7_MERCAT_CENTRAL-FTA._SANT_LLUIS__7_MERCAT_CENTRAL-FTA._SANT_LLUIS",
@@ -197,6 +197,32 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_VARIAS RUTAS-TORREFIEL-HOSPITAL_LA_FE.gpx",
       "tamanoBytes": 50656,
       "sha256": "ba28d8c618718c468fe15d53d7343fc732f0aa0cbc75c0c8081fc1c2065cdd10"
+    },
+    {
+      "identificador": "Rutas_visibles__13_LA_FONTETA-C.ART_I_CIENCIES-PORTA_DE_LA_MAR__13_LA_FONTETA-C.ART_I_CIENCIES-PORTA_DE_LA_MAR",
+      "nombre": "13 LA FONTETA-C.ART I CIENCIES-PORTA DE LA MAR",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "13_LA_FONTETA-C.ART_I_CIENCIES-PORTA_DE_LA_MAR"
+      ],
+      "archivoGpx": "Rutas_visibles/13_LA_FONTETA-C.ART_I_CIENCIES-PORTA_DE_LA_MAR/13_LA_FONTETA-C.ART_I_CIENCIES-PORTA_DE_LA_MAR.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/13_LA_FONTETA-C.ART_I_CIENCIES-PORTA_DE_LA_MAR/13_LA_FONTETA-C.ART_I_CIENCIES-PORTA_DE_LA_MAR.gpx",
+      "tamanoBytes": 20703,
+      "sha256": "74b2a1eb3e155a166df6796d40d9ae820a30e66b2c82f3d5190b234ca830cb5a"
+    },
+    {
+      "identificador": "Rutas_visibles__14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD__14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD",
+      "nombre": "14 FORN D´ALCEDO PINEDO-ESTACIO DEL NORD",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD"
+      ],
+      "archivoGpx": "Rutas_visibles/14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD/14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD/14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD.gpx",
+      "tamanoBytes": 46528,
+      "sha256": "c3785e8131959c6baa89ad5cdb08981b0fe0363c14de9d2d175a06bc4ba891e9"
     }
   ]
 }
