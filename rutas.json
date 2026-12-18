@@ -1,7 +1,7 @@
 {
-  "version": 34,
+  "version": 35,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 16,
+  "totalRutas": 15,
   "rutas": [
     {
       "identificador": "Rutas_visibles__7_MERCAT_CENTRAL-FTA._SANT_LLUIS__7_MERCAT_CENTRAL-FTA._SANT_LLUIS",
@@ -197,19 +197,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_VARIAS RUTAS-TORREFIEL-HOSPITAL_LA_FE.gpx",
       "tamanoBytes": 50656,
       "sha256": "ba28d8c618718c468fe15d53d7343fc732f0aa0cbc75c0c8081fc1c2065cdd10"
-    },
-    {
-      "identificador": "Rutas_No_visibles__6_TORREFIEL-HOSPITAL_LA_FE__6_VERANO-TORREFIEL-HOSPITAL_LA_FE",
-      "nombre": "6 VERANO",
-      "visible": false,
-      "carpetaPrincipal": "Rutas_No_visibles",
-      "subcarpetas": [
-        "6_TORREFIEL-HOSPITAL_LA_FE"
-      ],
-      "archivoGpx": "Rutas_No_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_VERANO-TORREFIEL-HOSPITAL_LA_FE.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_No_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_VERANO-TORREFIEL-HOSPITAL_LA_FE.gpx",
-      "tamanoBytes": 50656,
-      "sha256": "329ce63978ceb5d2b1fa755b383634880e1f24f9f5f1853fc23947edb0f509af"
     }
   ]
 }
