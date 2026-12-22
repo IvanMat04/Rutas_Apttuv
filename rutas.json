@@ -1,7 +1,7 @@
 {
-  "version": 42,
+  "version": 43,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 21,
+  "totalRutas": 23,
   "rutas": [
     {
       "identificador": "Rutas_visibles__7_MERCAT_CENTRAL-FTA._SANT_LLUIS__7_MERCAT_CENTRAL-FTA._SANT_LLUIS",
@@ -275,6 +275,32 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/24 PORTA DE LA MAR _ EL SALER _ EL PALMAR-NOCTURNO/24 PORTA DE LA MAR _ EL SALER _ EL PALMAR.gpx",
       "tamanoBytes": 88322,
       "sha256": "234d576cc51c64b0b46c50965a89e724e4613a0c56a1f0dbec08ea8d5903f62b"
+    },
+    {
+      "identificador": "Rutas_visibles__9_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO-NOCTURNO__9_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO",
+      "nombre": "9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO (9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO)",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO.gpx",
+      "tamanoBytes": 32613,
+      "sha256": "2ae3e03e1d7d349638bb1ba7a9a630bba72657b7e044fde13b16d803dd3b2721"
+    },
+    {
+      "identificador": "Rutas_visibles__9_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO-NOCTURNO__9_OBRAS_SAN_AGUSTIN_-_ESTACIO_DEL_NORD___LA_TORRE___SEDAVI___F._ALCEDO",
+      "nombre": "9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO (9 OBRAS SAN AGUSTIN - ESTACIO DEL NORD   LA TORRE   SEDAVI   F. ALCEDO)",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO/9 OBRAS SAN AGUSTIN - ESTACIO DEL NORD _ LA TORRE _ SEDAVI _ F. ALCEDO.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO/9 OBRAS SAN AGUSTIN - ESTACIO DEL NORD _ LA TORRE _ SEDAVI _ F. ALCEDO.gpx",
+      "tamanoBytes": 34082,
+      "sha256": "4ac42f11e4d88ecb4b2c9fcc054811eaa29b53eeebd7a63f71ba0567e640bd47"
     }
   ]
 }
