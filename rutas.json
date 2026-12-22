@@ -1,7 +1,7 @@
 {
-  "version": 38,
+  "version": 39,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 19,
+  "totalRutas": 20,
   "rutas": [
     {
       "identificador": "Rutas_visibles__7_MERCAT_CENTRAL-FTA._SANT_LLUIS__7_MERCAT_CENTRAL-FTA._SANT_LLUIS",
@@ -249,6 +249,19 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/99_PALAU DE CONGRESOS-LA MALVAROSA/99_PALAU DE CONGRESOS-LA MALVAROSA.gpx",
       "tamanoBytes": 51563,
       "sha256": "48b34cc8054496e68510b35bd2db693884f8796c28668f74b6aeda1748358e6a"
+    },
+    {
+      "identificador": "Rutas_visibles__25_PORTA_DE_LA_MAR-EL_SALER_EL_PERELLÓ-NOCTURNO__25_PORTA_DE_LA_MAR-EL_SALER_EL_PERELLÓ",
+      "nombre": "25 PORTA DE LA MAR-EL SALER EL PERELLÓ-NOCTURNO",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "25_PORTA_DE_LA_MAR-EL_SALER_EL PERELLÓ-NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/25_PORTA_DE_LA_MAR-EL_SALER_EL PERELLÓ-NOCTURNO/25_PORTA_DE_LA_MAR-EL_SALER_EL PERELLÓ.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/25_PORTA_DE_LA_MAR-EL_SALER_EL PERELLÓ-NOCTURNO/25_PORTA_DE_LA_MAR-EL_SALER_EL PERELLÓ.gpx",
+      "tamanoBytes": 76122,
+      "sha256": "c3dbfcf138a94dda94d22d98aa7f1e47035a52f9c4d12d2af8d4937159998cf2"
     }
   ]
 }
