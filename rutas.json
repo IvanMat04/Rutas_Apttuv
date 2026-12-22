@@ -1,7 +1,7 @@
 {
-  "version": 37,
+  "version": 38,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 18,
+  "totalRutas": 19,
   "rutas": [
     {
       "identificador": "Rutas_visibles__7_MERCAT_CENTRAL-FTA._SANT_LLUIS__7_MERCAT_CENTRAL-FTA._SANT_LLUIS",
@@ -236,6 +236,19 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/35_ESTACIO_DEL_NORD-CAC-AIORA/35_ESTACIO_DEL_NORD-CAC-AIORA.gpx",
       "tamanoBytes": 23252,
       "sha256": "bac8d77d9776733cce62d7de2e70cf6612ae3bd605fc76808022a334216988b6"
+    },
+    {
+      "identificador": "Rutas_visibles__99_PALAU_DE_CONGRESOS-LA_MALVAROSA__99_PALAU_DE_CONGRESOS-LA_MALVAROSA",
+      "nombre": "99 PALAU DE CONGRESOS-LA MALVAROSA",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "99_PALAU DE CONGRESOS-LA MALVAROSA"
+      ],
+      "archivoGpx": "Rutas_visibles/99_PALAU DE CONGRESOS-LA MALVAROSA/99_PALAU DE CONGRESOS-LA MALVAROSA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/99_PALAU DE CONGRESOS-LA MALVAROSA/99_PALAU DE CONGRESOS-LA MALVAROSA.gpx",
+      "tamanoBytes": 51563,
+      "sha256": "48b34cc8054496e68510b35bd2db693884f8796c28668f74b6aeda1748358e6a"
     }
   ]
 }
