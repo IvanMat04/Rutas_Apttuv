@@ -1,5 +1,5 @@
 {
-  "version": 41,
+  "version": 42,
   "actualizadoEn": "2026-12-14T08:47:40Z",
   "totalRutas": 21,
   "rutas": [
@@ -264,15 +264,15 @@
       "sha256": "c3dbfcf138a94dda94d22d98aa7f1e47035a52f9c4d12d2af8d4937159998cf2"
     },
     {
-      "identificador": "Rutas_visibles__24_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR__24_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR",
+      "identificador": "Rutas_visibles__24_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR-NOCTURNO__24_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR",
       "nombre": "24 PORTA DE LA MAR   EL SALER   EL PALMAR-NOCTURNO",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
-        "24 PORTA DE LA MAR _ EL SALER _ EL PALMAR"
+        "24 PORTA DE LA MAR _ EL SALER _ EL PALMAR-NOCTURNO"
       ],
-      "archivoGpx": "Rutas_visibles/24 PORTA DE LA MAR _ EL SALER _ EL PALMAR/24 PORTA DE LA MAR _ EL SALER _ EL PALMAR.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/24 PORTA DE LA MAR _ EL SALER _ EL PALMAR/24 PORTA DE LA MAR _ EL SALER _ EL PALMAR.gpx",
+      "archivoGpx": "Rutas_visibles/24 PORTA DE LA MAR _ EL SALER _ EL PALMAR-NOCTURNO/24 PORTA DE LA MAR _ EL SALER _ EL PALMAR.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/24 PORTA DE LA MAR _ EL SALER _ EL PALMAR-NOCTURNO/24 PORTA DE LA MAR _ EL SALER _ EL PALMAR.gpx",
       "tamanoBytes": 88322,
       "sha256": "234d576cc51c64b0b46c50965a89e724e4613a0c56a1f0dbec08ea8d5903f62b"
     }
