@@ -1,7 +1,7 @@
 {
-  "version": 36,
+  "version": 37,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 17,
+  "totalRutas": 18,
   "rutas": [
     {
       "identificador": "Rutas_visibles__7_MERCAT_CENTRAL-FTA._SANT_LLUIS__7_MERCAT_CENTRAL-FTA._SANT_LLUIS",
@@ -223,6 +223,19 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD/14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD.gpx",
       "tamanoBytes": 46528,
       "sha256": "c3785e8131959c6baa89ad5cdb08981b0fe0363c14de9d2d175a06bc4ba891e9"
+    },
+    {
+      "identificador": "Rutas_visibles__35_ESTACIO_DEL_NORD-CAC-AIORA__35_ESTACIO_DEL_NORD-CAC-AIORA",
+      "nombre": "35 ESTACIO DEL NORD-CAC-AIORA",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "35_ESTACIO_DEL_NORD-CAC-AIORA"
+      ],
+      "archivoGpx": "Rutas_visibles/35_ESTACIO_DEL_NORD-CAC-AIORA/35_ESTACIO_DEL_NORD-CAC-AIORA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/35_ESTACIO_DEL_NORD-CAC-AIORA/35_ESTACIO_DEL_NORD-CAC-AIORA.gpx",
+      "tamanoBytes": 23252,
+      "sha256": "bac8d77d9776733cce62d7de2e70cf6612ae3bd605fc76808022a334216988b6"
     }
   ]
 }
