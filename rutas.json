@@ -1,5 +1,5 @@
 {
-  "version": 40,
+  "version": 41,
   "actualizadoEn": "2026-12-14T08:47:40Z",
   "totalRutas": 21,
   "rutas": [
@@ -265,7 +265,7 @@
     },
     {
       "identificador": "Rutas_visibles__24_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR__24_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR",
-      "nombre": "24 PORTA DE LA MAR   EL SALER   EL PALMAR",
+      "nombre": "24 PORTA DE LA MAR   EL SALER   EL PALMAR-NOCTURNO",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
