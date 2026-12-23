@@ -1,11 +1,11 @@
 {
-  "version": 46,
+  "version": 47,
   "actualizadoEn": "2026-12-14T08:47:40Z",
   "totalRutas": 26,
   "rutas": [
     {
       "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
-      "nombre": "C1 5  CENTRE HISTORIC",
+      "nombre": "C1 CENTRE HISTORIC",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
@@ -41,19 +41,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C2_CIRCULAR_GRANS_VIES/C2_80_CIRCULAR_GRANS_VIES.gpx",
       "tamanoBytes": 16309,
       "sha256": "b8cd37dcf6a671fc4098bbd14f21ec187f4954736cceddf3047e614b3110d44f"
-    },
-    {
-      "identificador": "Rutas_visibles__67_ESTACIO_DEL_NORD-NOU_CAMPANAR__67_ESTACIO_DEL_NORD-NOU_CAMPANAR",
-      "nombre": "67 ESTACIO DEL NORD-NOU CAMPANAR",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "67_ESTACIO_DEL_NORD-NOU_CAMPANAR"
-      ],
-      "archivoGpx": "Rutas_visibles/67_ESTACIO_DEL_NORD-NOU_CAMPANAR/67_ESTACIO_DEL_NORD-NOU_CAMPANAR.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/67_ESTACIO_DEL_NORD-NOU_CAMPANAR/67_ESTACIO_DEL_NORD-NOU_CAMPANAR.gpx",
-      "tamanoBytes": 24800,
-      "sha256": "7d7fe39f3f1bcaae6790926688a7ee394fe462279040fb49cf9799ff694435ad"
     },
     {
       "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_BENIMACLET-SAN_ISIDRO",
@@ -93,32 +80,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_VARIAS_RUTAS_SAN_ISIDRO-BENIMACLET.gpx",
       "tamanoBytes": 42013,
       "sha256": "48741c1afca2fe6dd05b3b8f41a92a88831159e9bb99b76151915fec0d9ec5ee"
-    },
-    {
-      "identificador": "Rutas_visibles__C3_CIRCULAR_RONDA_TRANSITS__C3_89_CIRCULAR_RONDA_TRANSITS",
-      "nombre": "C3 89 CIRCULAR RONDA TRANSITS",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "C3_CIRCULAR_RONDA_TRANSITS"
-      ],
-      "archivoGpx": "Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS/C3_89_CIRCULAR_RONDA_TRANSITS.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS/C3_89_CIRCULAR_RONDA_TRANSITS.gpx",
-      "tamanoBytes": 21966,
-      "sha256": "0e1d221197929b605502fa2bb2bcf59b42f5a51440b9ea5f8c2fa66df903b7fd"
-    },
-    {
-      "identificador": "Rutas_visibles__C3_CIRCULAR_RONDA_TRANSITS__C3_90_CIRCULAR_RONDA_TRANSITS",
-      "nombre": "C3 90 CIRCULAR RONDA TRANSITS",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "C3_CIRCULAR_RONDA_TRANSITS"
-      ],
-      "archivoGpx": "Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
-      "tamanoBytes": 20051,
-      "sha256": "71464736f803d7a7e50b0ce5a1018a2a4c7059c875cb7ed6d281d3f6a0e33e36"
     },
     {
       "identificador": "Rutas_visibles__6_TORREFIEL-HOSPITAL_LA_FE__6_HOSPITAL_LA_FE-TORREFIEL",
@@ -184,19 +145,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/35_ESTACIO_DEL_NORD-CAC-AIORA/35_ESTACIO_DEL_NORD-CAC-AIORA.gpx",
       "tamanoBytes": 23252,
       "sha256": "bac8d77d9776733cce62d7de2e70cf6612ae3bd605fc76808022a334216988b6"
-    },
-    {
-      "identificador": "Rutas_visibles__99_PALAU_DE_CONGRESOS-LA_MALVAROSA__99_PALAU_DE_CONGRESOS-LA_MALVAROSA",
-      "nombre": "99 PALAU DE CONGRESOS-LA MALVAROSA",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "99_PALAU DE CONGRESOS-LA MALVAROSA"
-      ],
-      "archivoGpx": "Rutas_visibles/99_PALAU DE CONGRESOS-LA MALVAROSA/99_PALAU DE CONGRESOS-LA MALVAROSA.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/99_PALAU DE CONGRESOS-LA MALVAROSA/99_PALAU DE CONGRESOS-LA MALVAROSA.gpx",
-      "tamanoBytes": 51563,
-      "sha256": "48b34cc8054496e68510b35bd2db693884f8796c28668f74b6aeda1748358e6a"
     },
     {
       "identificador": "Rutas_visibles__25_PORTA_DE_LA_MAR-EL_SALER_EL_PERELLÓ-NOCTURNO__25_PORTA_DE_LA_MAR-EL_SALER_EL_PERELLÓ",
@@ -340,6 +288,58 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/27_LA TORRE-MERCAT CENTRAL-NOCTURNO/27_LA TORRE-MERCAT CENTRAL.gpx",
       "tamanoBytes": 24075,
       "sha256": "fb530608bd835f98ffeab5087fc9c9b646c21368011ffdefdbf51aac1ec1820c"
+    },
+    {
+      "identificador": "Rutas_visibles__67_ESTACIO_DEL_NORD-NOU_CAMPANAR-NOCTURNO__67_ESTACIO_DEL_NORD-NOU_CAMPANAR",
+      "nombre": "67 ESTACIO DEL NORD-NOU CAMPANAR",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "67_ESTACIO_DEL_NORD-NOU_CAMPANAR-NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/67_ESTACIO_DEL_NORD-NOU_CAMPANAR-NOCTURNO/67_ESTACIO_DEL_NORD-NOU_CAMPANAR.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/67_ESTACIO_DEL_NORD-NOU_CAMPANAR-NOCTURNO/67_ESTACIO_DEL_NORD-NOU_CAMPANAR.gpx",
+      "tamanoBytes": 24800,
+      "sha256": "7d7fe39f3f1bcaae6790926688a7ee394fe462279040fb49cf9799ff694435ad"
+    },
+    {
+      "identificador": "Rutas_visibles__99_PALAU_DE_CONGRESOS-LA_MALVAROSA-NOCTURNO__99_PALAU_DE_CONGRESOS-LA_MALVAROSA",
+      "nombre": "99 PALAU DE CONGRESOS-LA MALVAROSA",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "99_PALAU DE CONGRESOS-LA MALVAROSA-NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/99_PALAU DE CONGRESOS-LA MALVAROSA-NOCTURNO/99_PALAU DE CONGRESOS-LA MALVAROSA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/99_PALAU DE CONGRESOS-LA MALVAROSA-NOCTURNO/99_PALAU DE CONGRESOS-LA MALVAROSA.gpx",
+      "tamanoBytes": 51563,
+      "sha256": "48b34cc8054496e68510b35bd2db693884f8796c28668f74b6aeda1748358e6a"
+    },
+    {
+      "identificador": "Rutas_visibles__C3_CIRCULAR_RONDA_TRANSITS-NOCTURNO__C3_89_CIRCULAR_RONDA_TRANSITS",
+      "nombre": "C3 89 CIRCULAR RONDA TRANSITS",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "C3_CIRCULAR_RONDA_TRANSITS-NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS-NOCTURNO/C3_89_CIRCULAR_RONDA_TRANSITS.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS-NOCTURNO/C3_89_CIRCULAR_RONDA_TRANSITS.gpx",
+      "tamanoBytes": 21966,
+      "sha256": "0e1d221197929b605502fa2bb2bcf59b42f5a51440b9ea5f8c2fa66df903b7fd"
+    },
+    {
+      "identificador": "Rutas_visibles__C3_CIRCULAR_RONDA_TRANSITS-NOCTURNO__C3_90_CIRCULAR_RONDA_TRANSITS",
+      "nombre": "C3 90 CIRCULAR RONDA TRANSITS",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "C3_CIRCULAR_RONDA_TRANSITS-NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS-NOCTURNO/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS-NOCTURNO/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
+      "tamanoBytes": 20051,
+      "sha256": "71464736f803d7a7e50b0ce5a1018a2a4c7059c875cb7ed6d281d3f6a0e33e36"
     }
   ]
 }
