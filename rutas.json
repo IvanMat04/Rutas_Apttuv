@@ -1,7 +1,7 @@
 {
-  "version": 43,
+  "version": 44,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 23,
+  "totalRutas": 26,
   "rutas": [
     {
       "identificador": "Rutas_visibles__7_MERCAT_CENTRAL-FTA._SANT_LLUIS__7_MERCAT_CENTRAL-FTA._SANT_LLUIS",
@@ -278,7 +278,7 @@
     },
     {
       "identificador": "Rutas_visibles__9_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO-NOCTURNO__9_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO",
-      "nombre": "9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO (9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO)",
+      "nombre": "9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
@@ -291,7 +291,7 @@
     },
     {
       "identificador": "Rutas_visibles__9_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO-NOCTURNO__9_OBRAS_SAN_AGUSTIN_-_ESTACIO_DEL_NORD___LA_TORRE___SEDAVI___F._ALCEDO",
-      "nombre": "9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO (9 OBRAS SAN AGUSTIN - ESTACIO DEL NORD   LA TORRE   SEDAVI   F. ALCEDO)",
+      "nombre": "9 OBRAS SAN AGUSTIN-ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
@@ -301,6 +301,45 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO/9 OBRAS SAN AGUSTIN - ESTACIO DEL NORD _ LA TORRE _ SEDAVI _ F. ALCEDO.gpx",
       "tamanoBytes": 34082,
       "sha256": "4ac42f11e4d88ecb4b2c9fcc054811eaa29b53eeebd7a63f71ba0567e640bd47"
+    },
+    {
+      "identificador": "Rutas_visibles__12_CIUTAT_ART._FALLER_-PL._AMERICA__12_CIUTAT_ART._FALLER_-PL._AMERICA",
+      "nombre": "12 CIUTAT ART. FALLER -PL. AMERICA",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "12 CIUTAT ART. FALLER -PL. AMERICA"
+      ],
+      "archivoGpx": "Rutas_visibles/12 CIUTAT ART. FALLER -PL. AMERICA/12 CIUTAT ART. FALLER -PL. AMERICA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/12 CIUTAT ART. FALLER -PL. AMERICA/12 CIUTAT ART. FALLER -PL. AMERICA.gpx",
+      "tamanoBytes": 33401,
+      "sha256": "ec991d75c42fa31732a54d3da96fdb6f0b54ca66f2ad4c099fcdd7e266057e11"
+    },
+    {
+      "identificador": "Rutas_visibles__12_CIUTAT_ART._FALLER_-PL._AMERICA__12_DOS_RUTAS-CIUTAT_ART._FALLER___PL._AMERICA",
+      "nombre": "12 VARIAS RUTAS-CIUTAT ART. FALLER   PL. AMERICA-NOCTURNO",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "12 CIUTAT ART. FALLER -PL. AMERICA"
+      ],
+      "archivoGpx": "Rutas_visibles/12 CIUTAT ART. FALLER -PL. AMERICA/12 DOS RUTAS-CIUTAT ART. FALLER _ PL. AMERICA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/12 CIUTAT ART. FALLER -PL. AMERICA/12 DOS RUTAS-CIUTAT ART. FALLER _ PL. AMERICA.gpx",
+      "tamanoBytes": 35533,
+      "sha256": "8e11addc801776dd3f5cbaca894536a8dff663abc8271a9659d098caa68cc379"
+    },
+    {
+      "identificador": "Rutas_visibles__12_CIUTAT_ART._FALLER_-PL._AMERICA__12_MERCADO-CIUTAT_ART._FALLER-PL._AMERICA",
+      "nombre": "12 MERCADO-CIUTAT ART. FALLER-PL. AMERICA",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "12 CIUTAT ART. FALLER -PL. AMERICA"
+      ],
+      "archivoGpx": "Rutas_visibles/12 CIUTAT ART. FALLER -PL. AMERICA/12 MERCADO-CIUTAT ART. FALLER-PL. AMERICA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/12 CIUTAT ART. FALLER -PL. AMERICA/12 MERCADO-CIUTAT ART. FALLER-PL. AMERICA.gpx",
+      "tamanoBytes": 34426,
+      "sha256": "5ec955340e2a13a984467be6af28662266bbe315cc442cd6a3c13f2f0182222a"
     }
   ]
 }
