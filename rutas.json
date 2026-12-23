@@ -1,5 +1,5 @@
 {
-  "version": 47,
+  "version": 48,
   "actualizadoEn": "2026-12-14T08:47:40Z",
   "totalRutas": 26,
   "rutas": [
@@ -41,45 +41,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C2_CIRCULAR_GRANS_VIES/C2_80_CIRCULAR_GRANS_VIES.gpx",
       "tamanoBytes": 16309,
       "sha256": "b8cd37dcf6a671fc4098bbd14f21ec187f4954736cceddf3047e614b3110d44f"
-    },
-    {
-      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_BENIMACLET-SAN_ISIDRO",
-      "nombre": "51 SAN ISIDRO-BENIMACLET (51 BENIMACLET-SAN ISIDRO)",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "51_SAN_ISIDRO-BENIMACLET"
-      ],
-      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_BENIMACLET-SAN_ISIDRO.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_BENIMACLET-SAN_ISIDRO.gpx",
-      "tamanoBytes": 41025,
-      "sha256": "b8240a0b38cabdfaf38be2d0046efb0448bb9ccaaa83231d4acf82a64c7a0c26"
-    },
-    {
-      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_MERCADO-SAN_ISIDRO-BENIMACLET",
-      "nombre": "51 SAN ISIDRO-BENIMACLET (51 MERCADO-SAN ISIDRO-BENIMACLET)",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "51_SAN_ISIDRO-BENIMACLET"
-      ],
-      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_MERCADO-SAN_ISIDRO-BENIMACLET.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_MERCADO-SAN_ISIDRO-BENIMACLET.gpx",
-      "tamanoBytes": 41862,
-      "sha256": "661826fc978b51e00672975311076d9256bc75e704b688089f7db08f9b70fe0e"
-    },
-    {
-      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_VARIAS_RUTAS_SAN_ISIDRO-BENIMACLET",
-      "nombre": "51 SAN ISIDRO-BENIMACLET (51 VARIAS RUTAS SAN ISIDRO-BENIMACLET)",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "51_SAN_ISIDRO-BENIMACLET"
-      ],
-      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_VARIAS_RUTAS_SAN_ISIDRO-BENIMACLET.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_VARIAS_RUTAS_SAN_ISIDRO-BENIMACLET.gpx",
-      "tamanoBytes": 42013,
-      "sha256": "48741c1afca2fe6dd05b3b8f41a92a88831159e9bb99b76151915fec0d9ec5ee"
     },
     {
       "identificador": "Rutas_visibles__6_TORREFIEL-HOSPITAL_LA_FE__6_HOSPITAL_LA_FE-TORREFIEL",
@@ -340,6 +301,45 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS-NOCTURNO/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
       "tamanoBytes": 20051,
       "sha256": "71464736f803d7a7e50b0ce5a1018a2a4c7059c875cb7ed6d281d3f6a0e33e36"
+    },
+    {
+      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_MERCADO-_SAN_ISIDRO_-_BENIMACLET",
+      "nombre": "51 MERCADO- SAN ISIDRO - BENIMACLET",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "51_SAN_ISIDRO-BENIMACLET"
+      ],
+      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_MERCADO- SAN ISIDRO - BENIMACLET.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_MERCADO- SAN ISIDRO - BENIMACLET.gpx",
+      "tamanoBytes": 41393,
+      "sha256": "d6becd94a47f3edeff9ed702c00d0dd3205b95d7e514acf02fe961f91e831a07"
+    },
+    {
+      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51__SAN_ISIDRO_-_BENIMACLET",
+      "nombre": "51 BENIMACLET - SAN ISIDRO",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "51_SAN_ISIDRO-BENIMACLET"
+      ],
+      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_ SAN ISIDRO - BENIMACLET.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51_ SAN ISIDRO - BENIMACLET.gpx",
+      "tamanoBytes": 41300,
+      "sha256": "68de418c69c49d788abbb5b9e98ad7a33570302b7b443cafebd328f5dd4963f1"
+    },
+    {
+      "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_VARIAS_RUTAS-SAN_ISIDRO_-_BENIMACLET",
+      "nombre": "51 VARIAS RUTAS-SAN ISIDRO - BENIMACLET",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "51_SAN_ISIDRO-BENIMACLET"
+      ],
+      "archivoGpx": "Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51 VARIAS RUTAS-SAN ISIDRO - BENIMACLET.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51 VARIAS RUTAS-SAN ISIDRO - BENIMACLET.gpx",
+      "tamanoBytes": 43184,
+      "sha256": "26db910a209a1c67633f5ba7625f99243eef65f179192eb46cf488cab5087ee4"
     }
   ]
 }

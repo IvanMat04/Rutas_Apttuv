@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.0" creator="GPSBabel - https://www.gpsbabel.org" xmlns="http://www.topografix.com/GPX/1/0">
-  <time>2026-12-17T19:31:42.135Z</time>
+  <time>2026-12-23T16:42:49.698Z</time>
   <bounds minlat="39.451003802" minlon="-0.404005302" maxlat="39.485784113" maxlon="-0.353865061"/>
   <wpt lat="39.461672087" lon="-0.392638366">
     <ele>16.038</ele>
@@ -10,9 +10,9 @@
   </wpt>
   <wpt lat="39.453798263" lon="-0.401269990">
     <ele>15.405</ele>
-    <name>MARIA_DE_CAVIA-NICOLAU_PRIMITIU-REGULACION</name>
-    <cmt>MARIA_DE_CAVIA-NICOLAU_PRIMITIU-REGULACION</cmt>
-    <desc>MARIA_DE_CAVIA-NICOLAU_PRIMITIU-REGULACION</desc>
+    <name>MARIA DE CÀVIA-NICOLAU PRIMITIU-REGULACION</name>
+    <cmt>MARIA DE CÀVIA-NICOLAU PRIMITIU-REGULACION</cmt>
+    <desc>MARIA DE CÀVIA-NICOLAU PRIMITIU-REGULACION</desc>
   </wpt>
   <wpt lat="39.459776515" lon="-0.392303549">
     <ele>15.732</ele>
@@ -80,11 +80,11 @@
     <cmt>BARQUES - PLAÇA AYUNTAMENT</cmt>
     <desc>BARQUES - PLAÇA AYUNTAMENT</desc>
   </wpt>
-  <wpt lat="39.471381008" lon="-0.371319673">
+  <wpt lat="39.471340908" lon="-0.371382344">
     <ele>7.455</ele>
-    <name>PINTOR SOROLLA -  IZ .  Final</name>
-    <cmt>PINTOR SOROLLA -  IZ .  Final</cmt>
-    <desc>PINTOR SOROLLA -  IZ .  Final</desc>
+    <name>PINTOR SOROLLA -  DERECHA-MEDIO</name>
+    <cmt>PINTOR SOROLLA -  DERECHA-MEDIO</cmt>
+    <desc>PINTOR SOROLLA -  DERECHA-MEDIO</desc>
   </wpt>
   <wpt lat="39.471637940" lon="-0.367690680">
     <ele>7.528</ele>
@@ -94,9 +94,9 @@
   </wpt>
   <wpt lat="39.485384797" lon="-0.353904299">
     <ele>10.862</ele>
-    <name>DIOGENES_LOPEZ-MECHO-MURTA-REGULACION</name>
-    <cmt>DIOGENES_LOPEZ-MECHO-MURTA-REGULACION</cmt>
-    <desc>DIOGENES_LOPEZ-MECHO-MURTA-REGULACION</desc>
+    <name>DIOGENES LOPEZ - MECHO - MURTA - REGULACION</name>
+    <cmt>DIOGENES LOPEZ - MECHO - MURTA - REGULACION</cmt>
+    <desc>DIOGENES LOPEZ - MECHO - MURTA - REGULACION</desc>
   </wpt>
   <wpt lat="39.467931674" lon="-0.378213722">
     <ele>10.057</ele>
@@ -104,11 +104,11 @@
     <cmt>XATIVA</cmt>
     <desc>XATIVA</desc>
   </wpt>
-  <wpt lat="39.468248782" lon="-0.381677030">
+  <wpt lat="39.468052913" lon="-0.381847652">
     <ele>11.621</ele>
-    <name>JESUS - PARE JOFRE-RELEVO</name>
-    <cmt>JESUS - PARE JOFRE-RELEVO</cmt>
-    <desc>JESUS - PARE JOFRE-RELEVO</desc>
+    <name>JESUS - PARE JOFRE</name>
+    <cmt>JESUS - PARE JOFRE</cmt>
+    <desc>JESUS - PARE JOFRE</desc>
   </wpt>
   <wpt lat="39.466268280" lon="-0.383403267">
     <ele>0.000</ele>
@@ -142,9 +142,9 @@
   </wpt>
   <wpt lat="39.468490825" lon="-0.377776798">
     <ele>0.000</ele>
-    <name>ESTACIO DEL NORD - SANT  PAU-RELEVO</name>
-    <cmt>ESTACIO DEL NORD - SANT  PAU-RELEVO</cmt>
-    <desc>ESTACIO DEL NORD - SANT  PAU-RELEVO</desc>
+    <name>ESTACIO DEL NORD - SANT  PAU- RELEVO</name>
+    <cmt>ESTACIO DEL NORD - SANT  PAU- RELEVO</cmt>
+    <desc>ESTACIO DEL NORD - SANT  PAU- RELEVO</desc>
   </wpt>
   <wpt lat="39.456045128" lon="-0.398851759">
     <ele>0.000</ele>
@@ -176,17 +176,23 @@
     <cmt>PIO XI - XERA</cmt>
     <desc>PIO XI - XERA</desc>
   </wpt>
+  <wpt lat="39.468308738" lon="-0.381638088">
+    <ele>0.000</ele>
+    <name>RELEVO</name>
+    <cmt>RELEVO</cmt>
+    <desc>RELEVO</desc>
+  </wpt>
   <wpt lat="39.469472114" lon="-0.377891219">
     <ele>0.000</ele>
-    <name>WPT030</name>
-    <cmt>WPT030</cmt>
-    <desc>WPT030</desc>
+    <name>WPT031</name>
+    <cmt>WPT031</cmt>
+    <desc>WPT031</desc>
   </wpt>
   <wpt lat="39.451253018" lon="-0.402564915">
     <ele>0.000</ele>
-    <name>SAN ISIDRE-RELEVO</name>
-    <cmt>SAN ISIDRE-RELEVO</cmt>
-    <desc>SAN ISIDRE-RELEVO</desc>
+    <name>SAN ISIDRE</name>
+    <cmt>SAN ISIDRE</cmt>
+    <desc>SAN ISIDRE</desc>
   </wpt>
   <wpt lat="39.452600764" lon="-0.403847340">
     <ele>0.000</ele>
@@ -250,15 +256,15 @@
   </wpt>
   <wpt lat="39.472830168" lon="-0.357602576">
     <ele>0.000</ele>
-    <name>ARAGÓ - AMADEU DE SAVOIA-RELEVO</name>
-    <cmt>ARAGÓ - AMADEU DE SAVOIA-RELEVO</cmt>
-    <desc>ARAGÓ - AMADEU DE SAVOIA-RELEVO</desc>
+    <name>ARAGÓ - AMADEU DE SAVOIA</name>
+    <cmt>ARAGÓ - AMADEU DE SAVOIA</cmt>
+    <desc>ARAGÓ - AMADEU DE SAVOIA</desc>
   </wpt>
   <wpt lat="39.472823074" lon="-0.356953863">
     <ele>0.000</ele>
-    <name>ARAGÓ - ERNEST FERRER-RELEVO</name>
-    <cmt>ARAGÓ - ERNEST FERRER-RELEVO</cmt>
-    <desc>ARAGÓ - ERNEST FERRER-RELEVO</desc>
+    <name>ARAGÓ - ERNEST FERRER</name>
+    <cmt>ARAGÓ - ERNEST FERRER</cmt>
+    <desc>ARAGÓ - ERNEST FERRER</desc>
   </wpt>
   <wpt lat="39.475378558" lon="-0.356436533">
     <ele>0.000</ele>
@@ -836,7 +842,16 @@
       <trkpt lat="39.471333694" lon="-0.370605027">
         <ele>7.266</ele>
       </trkpt>
-      <trkpt lat="39.471335820" lon="-0.371051794">
+      <trkpt lat="39.471376457" lon="-0.371049804">
+        <ele>7.229</ele>
+      </trkpt>
+      <trkpt lat="39.471328777" lon="-0.371097691">
+        <ele>7.229</ele>
+      </trkpt>
+      <trkpt lat="39.471374717" lon="-0.371653423">
+        <ele>7.229</ele>
+      </trkpt>
+      <trkpt lat="39.471429244" lon="-0.371684684">
         <ele>7.229</ele>
       </trkpt>
       <trkpt lat="39.471450038" lon="-0.371964749">
@@ -935,22 +950,19 @@
       <trkpt lat="39.464667619" lon="-0.387901433">
         <ele>13.701</ele>
       </trkpt>
-      <trkpt lat="39.464498457" lon="-0.387926300">
+      <trkpt lat="39.464465188" lon="-0.388003490">
         <ele>13.453</ele>
       </trkpt>
-      <trkpt lat="39.464194072" lon="-0.387688627">
+      <trkpt lat="39.464314704" lon="-0.388122589">
         <ele>13.314</ele>
       </trkpt>
-      <trkpt lat="39.463993288" lon="-0.387655505">
+      <trkpt lat="39.464153897" lon="-0.388254415">
         <ele>13.392</ele>
       </trkpt>
-      <trkpt lat="39.463889033" lon="-0.387767067">
-        <ele>13.935</ele>
-      </trkpt>
-      <trkpt lat="39.463854131" lon="-0.388004392">
+      <trkpt lat="39.464039186" lon="-0.388323507">
         <ele>13.729</ele>
       </trkpt>
-      <trkpt lat="39.463952575" lon="-0.388304995">
+      <trkpt lat="39.463993180" lon="-0.388371769">
         <ele>14.305</ele>
       </trkpt>
       <trkpt lat="39.463925013" lon="-0.388458793">
