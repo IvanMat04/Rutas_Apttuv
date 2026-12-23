@@ -1,5 +1,5 @@
 {
-  "version": 45,
+  "version": 46,
   "actualizadoEn": "2026-12-14T08:47:40Z",
   "totalRutas": 26,
   "rutas": [
@@ -54,19 +54,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/67_ESTACIO_DEL_NORD-NOU_CAMPANAR/67_ESTACIO_DEL_NORD-NOU_CAMPANAR.gpx",
       "tamanoBytes": 24800,
       "sha256": "7d7fe39f3f1bcaae6790926688a7ee394fe462279040fb49cf9799ff694435ad"
-    },
-    {
-      "identificador": "Rutas_visibles__27_LA_TORRE-MERCAT_CENTRAL__27_LA_TORRE-MERCAT_CENTRAL",
-      "nombre": "27 LA TORRE-MERCAT CENTRAL",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "27_LA TORRE-MERCAT CENTRAL"
-      ],
-      "archivoGpx": "Rutas_visibles/27_LA TORRE-MERCAT CENTRAL/27_LA TORRE-MERCAT CENTRAL.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/27_LA TORRE-MERCAT CENTRAL/27_LA TORRE-MERCAT CENTRAL.gpx",
-      "tamanoBytes": 24075,
-      "sha256": "fb530608bd835f98ffeab5087fc9c9b646c21368011ffdefdbf51aac1ec1820c"
     },
     {
       "identificador": "Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_BENIMACLET-SAN_ISIDRO",
@@ -340,6 +327,19 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/14_FORN_D´ALCEDO-PINEDO-ESTACIO_DEL_NORD-NOCTURNO/14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD.gpx",
       "tamanoBytes": 46528,
       "sha256": "c3785e8131959c6baa89ad5cdb08981b0fe0363c14de9d2d175a06bc4ba891e9"
+    },
+    {
+      "identificador": "Rutas_visibles__27_LA_TORRE-MERCAT_CENTRAL-NOCTURNO__27_LA_TORRE-MERCAT_CENTRAL",
+      "nombre": "27 LA TORRE-MERCAT CENTRAL",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "27_LA TORRE-MERCAT CENTRAL-NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/27_LA TORRE-MERCAT CENTRAL-NOCTURNO/27_LA TORRE-MERCAT CENTRAL.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/27_LA TORRE-MERCAT CENTRAL-NOCTURNO/27_LA TORRE-MERCAT CENTRAL.gpx",
+      "tamanoBytes": 24075,
+      "sha256": "fb530608bd835f98ffeab5087fc9c9b646c21368011ffdefdbf51aac1ec1820c"
     }
   ]
 }
