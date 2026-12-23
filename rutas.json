@@ -1,21 +1,8 @@
 {
-  "version": 44,
+  "version": 45,
   "actualizadoEn": "2026-12-14T08:47:40Z",
   "totalRutas": 26,
   "rutas": [
-    {
-      "identificador": "Rutas_visibles__7_MERCAT_CENTRAL-FTA._SANT_LLUIS__7_MERCAT_CENTRAL-FTA._SANT_LLUIS",
-      "nombre": "7 MERCAT CENTRAL-FTA. SANT LLUIS",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "7_MERCAT_CENTRAL-FTA._SANT_LLUIS"
-      ],
-      "archivoGpx": "Rutas_visibles/7_MERCAT_CENTRAL-FTA._SANT_LLUIS/7_MERCAT_CENTRAL-FTA._SANT_LLUIS.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/7_MERCAT_CENTRAL-FTA._SANT_LLUIS/7_MERCAT_CENTRAL-FTA._SANT_LLUIS.gpx",
-      "tamanoBytes": 22519,
-      "sha256": "553a74dc201f73f661a9013c205dcad6a5474453d6588e257d809a0f0db1a2b3"
-    },
     {
       "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
       "nombre": "C1 5  CENTRE HISTORIC",
@@ -67,19 +54,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/67_ESTACIO_DEL_NORD-NOU_CAMPANAR/67_ESTACIO_DEL_NORD-NOU_CAMPANAR.gpx",
       "tamanoBytes": 24800,
       "sha256": "7d7fe39f3f1bcaae6790926688a7ee394fe462279040fb49cf9799ff694435ad"
-    },
-    {
-      "identificador": "Rutas_visibles__4_PORT_NAZARET-POETA_QUEROL__4_PORT_NAZARET-POETA_QUEROL",
-      "nombre": "4 PORT NAZARET-POETA QUEROL",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "4_PORT_NAZARET-POETA QUEROL"
-      ],
-      "archivoGpx": "Rutas_visibles/4_PORT_NAZARET-POETA QUEROL/4_PORT_NAZARET-POETA QUEROL.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/4_PORT_NAZARET-POETA QUEROL/4_PORT_NAZARET-POETA QUEROL.gpx",
-      "tamanoBytes": 26855,
-      "sha256": "23f00c87a04606c5fe21c998c1d31ddbb0045289d0a8c276c6a95a63ec8f1950"
     },
     {
       "identificador": "Rutas_visibles__27_LA_TORRE-MERCAT_CENTRAL__27_LA_TORRE-MERCAT_CENTRAL",
@@ -212,19 +186,6 @@
       "sha256": "74b2a1eb3e155a166df6796d40d9ae820a30e66b2c82f3d5190b234ca830cb5a"
     },
     {
-      "identificador": "Rutas_visibles__14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD__14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD",
-      "nombre": "14 FORN D´ALCEDO PINEDO-ESTACIO DEL NORD",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD"
-      ],
-      "archivoGpx": "Rutas_visibles/14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD/14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD/14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD.gpx",
-      "tamanoBytes": 46528,
-      "sha256": "c3785e8131959c6baa89ad5cdb08981b0fe0363c14de9d2d175a06bc4ba891e9"
-    },
-    {
       "identificador": "Rutas_visibles__35_ESTACIO_DEL_NORD-CAC-AIORA__35_ESTACIO_DEL_NORD-CAC-AIORA",
       "nombre": "35 ESTACIO DEL NORD-CAC-AIORA",
       "visible": true,
@@ -340,6 +301,45 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/12 CIUTAT ART. FALLER -PL. AMERICA/12 MERCADO-CIUTAT ART. FALLER-PL. AMERICA.gpx",
       "tamanoBytes": 34426,
       "sha256": "5ec955340e2a13a984467be6af28662266bbe315cc442cd6a3c13f2f0182222a"
+    },
+    {
+      "identificador": "Rutas_visibles__4_PORT_NAZARET-POETA_QUEROL-NOCTURNO__4_PORT_NAZARET-POETA_QUEROL",
+      "nombre": "4 PORT NAZARET-POETA QUEROL",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "4_PORT_NAZARET-POETA QUEROL-NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/4_PORT_NAZARET-POETA QUEROL-NOCTURNO/4_PORT_NAZARET-POETA QUEROL.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/4_PORT_NAZARET-POETA QUEROL-NOCTURNO/4_PORT_NAZARET-POETA QUEROL.gpx",
+      "tamanoBytes": 26855,
+      "sha256": "23f00c87a04606c5fe21c998c1d31ddbb0045289d0a8c276c6a95a63ec8f1950"
+    },
+    {
+      "identificador": "Rutas_visibles__7_MERCAT_CENTRAL-FTA._SANT_LLUIS-NOCTURNO__7_MERCAT_CENTRAL-FTA._SANT_LLUIS",
+      "nombre": "7 MERCAT CENTRAL-FTA. SANT LLUIS",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "7_MERCAT_CENTRAL-FTA._SANT_LLUIS-NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/7_MERCAT_CENTRAL-FTA._SANT_LLUIS-NOCTURNO/7_MERCAT_CENTRAL-FTA._SANT_LLUIS.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/7_MERCAT_CENTRAL-FTA._SANT_LLUIS-NOCTURNO/7_MERCAT_CENTRAL-FTA._SANT_LLUIS.gpx",
+      "tamanoBytes": 22519,
+      "sha256": "553a74dc201f73f661a9013c205dcad6a5474453d6588e257d809a0f0db1a2b3"
+    },
+    {
+      "identificador": "Rutas_visibles__14_FORN_D´ALCEDO-PINEDO-ESTACIO_DEL_NORD-NOCTURNO__14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD",
+      "nombre": "14 FORN D´ALCEDO-PINEDO-ESTACIO DEL NORD",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "14_FORN_D´ALCEDO-PINEDO-ESTACIO_DEL_NORD-NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/14_FORN_D´ALCEDO-PINEDO-ESTACIO_DEL_NORD-NOCTURNO/14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/14_FORN_D´ALCEDO-PINEDO-ESTACIO_DEL_NORD-NOCTURNO/14_FORN_D´ALCEDO_PINEDO-ESTACIO_DEL_NORD.gpx",
+      "tamanoBytes": 46528,
+      "sha256": "c3785e8131959c6baa89ad5cdb08981b0fe0363c14de9d2d175a06bc4ba891e9"
     }
   ]
 }
