@@ -1,7 +1,7 @@
 {
-  "version": 52,
+  "version": 53,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 31,
+  "totalRutas": 33,
   "rutas": [
     {
       "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
@@ -405,6 +405,32 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/19 ESTACIO DEL NORD-LA MARINA-LA MALVAROSA-NOCTURNO/19 ESTACIO DEL NORD-LA MARINA-LA MALVAROSA.gpx",
       "tamanoBytes": 26577,
       "sha256": "d439ec2d90dfe96cbc1cc5afbb91331afb3318c5af607c320e1e3a148a376d41"
+    },
+    {
+      "identificador": "Rutas_visibles__23_PORTA_DE_LA_MAR-FORN_D´ALCEDO__23_PORTA_DE_LA_MAR-FORN_D´ALCEDO",
+      "nombre": "23 PORTA DE LA MAR-FORN D´ALCEDO",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "23 PORTA DE LA MAR-FORN D´ALCEDO"
+      ],
+      "archivoGpx": "Rutas_visibles/23 PORTA DE LA MAR-FORN D´ALCEDO/23 PORTA DE LA MAR-FORN D´ALCEDO.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/23 PORTA DE LA MAR-FORN D´ALCEDO/23 PORTA DE LA MAR-FORN D´ALCEDO.gpx",
+      "tamanoBytes": 120242,
+      "sha256": "462dc16aafc4f2b145bf3a312756383e1916ef74e0a2bddcb3aabd6296c22e74"
+    },
+    {
+      "identificador": "Rutas_visibles__26_MONTCADA-ALFARA-PORTA_DE_LA_MAR-NOCTURNO__26_MONTCADA-ALFARA-PORTA_DE_LA_MAR",
+      "nombre": "26 MONTCADA-ALFARA-PORTA DE LA MAR",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "26 MONTCADA-ALFARA-PORTA DE LA MAR-NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/26 MONTCADA-ALFARA-PORTA DE LA MAR-NOCTURNO/26 MONTCADA-ALFARA-PORTA DE LA MAR.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/26 MONTCADA-ALFARA-PORTA DE LA MAR-NOCTURNO/26 MONTCADA-ALFARA-PORTA DE LA MAR.gpx",
+      "tamanoBytes": 54488,
+      "sha256": "f8f7b3b20ee68f3a3254131c52a9127587f0fbd788c1b943efc2c734a83c6c4f"
     }
   ]
 }
