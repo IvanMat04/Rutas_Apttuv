@@ -1,7 +1,7 @@
 {
-  "version": 48,
+  "version": 49,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 26,
+  "totalRutas": 28,
   "rutas": [
     {
       "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
@@ -109,7 +109,7 @@
     },
     {
       "identificador": "Rutas_visibles__25_PORTA_DE_LA_MAR-EL_SALER_EL_PERELLÓ-NOCTURNO__25_PORTA_DE_LA_MAR-EL_SALER_EL_PERELLÓ",
-      "nombre": "25 PORTA DE LA MAR-EL SALER EL PERELLÓ-NOCTURNO",
+      "nombre": "25 PORTA DE LA MAR-EL SALER EL PERELLÓ",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
@@ -122,7 +122,7 @@
     },
     {
       "identificador": "Rutas_visibles__24_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR-NOCTURNO__24_PORTA_DE_LA_MAR___EL_SALER___EL_PALMAR",
-      "nombre": "24 PORTA DE LA MAR   EL SALER   EL PALMAR-NOCTURNO",
+      "nombre": "24 PORTA DE LA MAR   EL SALER   EL PALMAR",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
@@ -340,6 +340,32 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51 VARIAS RUTAS-SAN ISIDRO - BENIMACLET.gpx",
       "tamanoBytes": 43184,
       "sha256": "26db910a209a1c67633f5ba7625f99243eef65f179192eb46cf488cab5087ee4"
+    },
+    {
+      "identificador": "Rutas_visibles__16_VINALESA-PORTA_DE_LA_MAR-NOCTURNO__16_VINALESA-PORTA_DE_LA_MAR",
+      "nombre": "16 VINALESA-PORTA DE LA MAR",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "16 VINALESA-PORTA DE LA MAR-NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/16 VINALESA-PORTA DE LA MAR-NOCTURNO/16 VINALESA-PORTA DE LA MAR.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/16 VINALESA-PORTA DE LA MAR-NOCTURNO/16 VINALESA-PORTA DE LA MAR.gpx",
+      "tamanoBytes": 41323,
+      "sha256": "49c88c871aae8212d13c575fbe1dd58e742fd74159ac689029533531e348fa97"
+    },
+    {
+      "identificador": "Rutas_visibles__70_LA_FONTSANTA-ALBORAIA-NOCTURNO__70_LA_FONTSANTA-ALBORAIA",
+      "nombre": "70 LA FONTSANTA-ALBORAIA",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "70 LA FONTSANTA-ALBORAIA-NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/70 LA FONTSANTA-ALBORAIA-NOCTURNO/70 LA FONTSANTA-ALBORAIA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/70 LA FONTSANTA-ALBORAIA-NOCTURNO/70 LA FONTSANTA-ALBORAIA.gpx",
+      "tamanoBytes": 42315,
+      "sha256": "56484fa827dc3494407ade137a5100109f023d1ea344394633244fdfd08544e6"
     }
   ]
 }
