@@ -1,5 +1,5 @@
 {
-  "version": 50,
+  "version": 51,
   "actualizadoEn": "2026-12-14T08:47:40Z",
   "totalRutas": 31,
   "rutas": [
@@ -369,7 +369,7 @@
     },
     {
       "identificador": "Rutas_visibles__18_HOSPITAL_DR._PESET-TARONGERS__18_HOSPITAL_DR._PESET-TARONGERS",
-      "nombre": "18 HOSPITAL DR. PESET-TARONGERS (18 HOSPITAL DR. PESET-TARONGERS)",
+      "nombre": "18 HOSPITAL DR. PESET-TARONGERS",
       "visible": true,
       "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
@@ -381,15 +381,15 @@
       "sha256": "dbab263dcb858399fbfaef155399000fe1e493d2581dbba77e57156d24994e77"
     },
     {
-      "identificador": "Rutas_visibles__18_HOSPITAL_DR._PESET-TARONGERS__18_PLATGES-HOSPITAL_DR._PESET",
-      "nombre": "18 HOSPITAL DR. PESET-TARONGERS (18 PLATGES-HOSPITAL DR. PESET)",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
+      "identificador": "Rutas_No_visibles__18_HOSPITAL_DR._PESET-TARONGERS__18_PLATGES-HOSPITAL_DR._PESET",
+      "nombre": "18 PLATGES-HOSPITAL DR. PESET",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
       "subcarpetas": [
         "18 HOSPITAL DR. PESET-TARONGERS"
       ],
-      "archivoGpx": "Rutas_visibles/18 HOSPITAL DR. PESET-TARONGERS/18 PLATGES-HOSPITAL DR. PESET.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/18 HOSPITAL DR. PESET-TARONGERS/18 PLATGES-HOSPITAL DR. PESET.gpx",
+      "archivoGpx": "Rutas_No_visibles/18 HOSPITAL DR. PESET-TARONGERS/18 PLATGES-HOSPITAL DR. PESET.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_No_visibles/18 HOSPITAL DR. PESET-TARONGERS/18 PLATGES-HOSPITAL DR. PESET.gpx",
       "tamanoBytes": 42463,
       "sha256": "27d646586bdb6134f9a00a523a5227cd9ea5fe5e755b1db98198ab1d1a61792f"
     },
