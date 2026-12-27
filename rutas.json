@@ -1,7 +1,7 @@
 {
-  "version": 49,
+  "version": 50,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 28,
+  "totalRutas": 31,
   "rutas": [
     {
       "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
@@ -366,6 +366,45 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/70 LA FONTSANTA-ALBORAIA-NOCTURNO/70 LA FONTSANTA-ALBORAIA.gpx",
       "tamanoBytes": 42315,
       "sha256": "56484fa827dc3494407ade137a5100109f023d1ea344394633244fdfd08544e6"
+    },
+    {
+      "identificador": "Rutas_visibles__18_HOSPITAL_DR._PESET-TARONGERS__18_HOSPITAL_DR._PESET-TARONGERS",
+      "nombre": "18 HOSPITAL DR. PESET-TARONGERS (18 HOSPITAL DR. PESET-TARONGERS)",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "18 HOSPITAL DR. PESET-TARONGERS"
+      ],
+      "archivoGpx": "Rutas_visibles/18 HOSPITAL DR. PESET-TARONGERS/18 HOSPITAL DR. PESET-TARONGERS.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/18 HOSPITAL DR. PESET-TARONGERS/18 HOSPITAL DR. PESET-TARONGERS.gpx",
+      "tamanoBytes": 33632,
+      "sha256": "dbab263dcb858399fbfaef155399000fe1e493d2581dbba77e57156d24994e77"
+    },
+    {
+      "identificador": "Rutas_visibles__18_HOSPITAL_DR._PESET-TARONGERS__18_PLATGES-HOSPITAL_DR._PESET",
+      "nombre": "18 HOSPITAL DR. PESET-TARONGERS (18 PLATGES-HOSPITAL DR. PESET)",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "18 HOSPITAL DR. PESET-TARONGERS"
+      ],
+      "archivoGpx": "Rutas_visibles/18 HOSPITAL DR. PESET-TARONGERS/18 PLATGES-HOSPITAL DR. PESET.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/18 HOSPITAL DR. PESET-TARONGERS/18 PLATGES-HOSPITAL DR. PESET.gpx",
+      "tamanoBytes": 42463,
+      "sha256": "27d646586bdb6134f9a00a523a5227cd9ea5fe5e755b1db98198ab1d1a61792f"
+    },
+    {
+      "identificador": "Rutas_visibles__19_ESTACIO_DEL_NORD-LA_MARINA-LA_MALVAROSA-NOCTURNO__19_ESTACIO_DEL_NORD-LA_MARINA-LA_MALVAROSA",
+      "nombre": "19 ESTACIO DEL NORD-LA MARINA-LA MALVAROSA",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "19 ESTACIO DEL NORD-LA MARINA-LA MALVAROSA-NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/19 ESTACIO DEL NORD-LA MARINA-LA MALVAROSA-NOCTURNO/19 ESTACIO DEL NORD-LA MARINA-LA MALVAROSA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/19 ESTACIO DEL NORD-LA MARINA-LA MALVAROSA-NOCTURNO/19 ESTACIO DEL NORD-LA MARINA-LA MALVAROSA.gpx",
+      "tamanoBytes": 26577,
+      "sha256": "d439ec2d90dfe96cbc1cc5afbb91331afb3318c5af607c320e1e3a148a376d41"
     }
   ]
 }
