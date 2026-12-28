@@ -1,7 +1,7 @@
 {
-  "version": 56,
+  "version": 57,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 39,
+  "totalRutas": 41,
   "rutas": [
     {
       "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
@@ -509,6 +509,32 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/32 ESTACIO DEL NORD-PASSEIG MARITIM/32 MERCADO-PASSEIG MARITIM-ESTACIO DEL NORD.gpx",
       "tamanoBytes": 42892,
       "sha256": "216e9c63684ff68c984a711c0c3bb764955e9fc58d0fdbca92fcb795624194f5"
+    },
+    {
+      "identificador": "Rutas_visibles__50_BENIMACLET-SANT_MAECEL.LI-_NOCTURNO__50_BENIMACLET-SANT_MAECEL.LI",
+      "nombre": "50 BENIMACLET-SANT MAECEL.LI",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "50 BENIMACLET-SANT MAECEL.LI- NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/50 BENIMACLET-SANT MAECEL.LI- NOCTURNO/50 BENIMACLET-SANT MAECEL.LI.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/50 BENIMACLET-SANT MAECEL.LI- NOCTURNO/50 BENIMACLET-SANT MAECEL.LI.gpx",
+      "tamanoBytes": 38767,
+      "sha256": "7d8a72088a595478c0a39a852be2a988e0a33c77e389aadadb2344225d1af7af"
+    },
+    {
+      "identificador": "Rutas_visibles__58_ELS_ORRIOLS-MALILLA-TURIANOVA-_NOCTURNO__58_ELS_ORRIOLS-MALILLA-TURIANOVA",
+      "nombre": "58 ELS ORRIOLS-MALILLA-TURIANOVA",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "58 ELS ORRIOLS-MALILLA-TURIANOVA- NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/58 ELS ORRIOLS-MALILLA-TURIANOVA- NOCTURNO/58 ELS ORRIOLS-MALILLA-TURIANOVA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/58 ELS ORRIOLS-MALILLA-TURIANOVA- NOCTURNO/58 ELS ORRIOLS-MALILLA-TURIANOVA.gpx",
+      "tamanoBytes": 42380,
+      "sha256": "41ddfd2e7683df7a4d6582f8167aef62db59dbb61ba5981f2d9f5edd593c048a"
     }
   ]
 }
