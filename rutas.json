@@ -1,7 +1,7 @@
 {
-  "version": 55,
+  "version": 56,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 33,
+  "totalRutas": 39,
   "rutas": [
     {
       "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
@@ -431,6 +431,84 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/26 MONTCADA-ALFARA-PORTA DE LA MAR-NOCTURNO/26 MONTCADA-ALFARA-PORTA DE LA MAR.gpx",
       "tamanoBytes": 54488,
       "sha256": "f8f7b3b20ee68f3a3254131c52a9127587f0fbd788c1b943efc2c734a83c6c4f"
+    },
+    {
+      "identificador": "Rutas_visibles__28_CIUTAT_ART._FALLER-ESTACIO_DEL_NORD-NOCTURNO__28_CIUTAT_ART._FALLER-ESTACIO_DEL_NORD",
+      "nombre": "28 CIUTAT ART. FALLER-ESTACIO DEL NORD",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "28 CIUTAT ART. FALLER-ESTACIO DEL NORD-NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/28 CIUTAT ART. FALLER-ESTACIO DEL NORD-NOCTURNO/28 CIUTAT ART. FALLER-ESTACIO DEL NORD.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/28 CIUTAT ART. FALLER-ESTACIO DEL NORD-NOCTURNO/28 CIUTAT ART. FALLER-ESTACIO DEL NORD.gpx",
+      "tamanoBytes": 25134,
+      "sha256": "13f84dc8fa957970e3ef4bb3f98549ba2c79b71dc4127e9fb1f95c1a1354190d"
+    },
+    {
+      "identificador": "Rutas_visibles__30_NAZARET-HOSPITAL_CLINIC__30_NAZARET-HOSPITAL_CLINIC",
+      "nombre": "30 NAZARET-HOSPITAL CLINIC",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "30 NAZARET-HOSPITAL CLINIC"
+      ],
+      "archivoGpx": "Rutas_visibles/30 NAZARET-HOSPITAL CLINIC/30 NAZARET-HOSPITAL CLINIC.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/30 NAZARET-HOSPITAL CLINIC/30 NAZARET-HOSPITAL CLINIC.gpx",
+      "tamanoBytes": 29062,
+      "sha256": "2f2aeb4b9dffab1882ee12e92c77f4b174b2697c946204ca80c7646b17b9f294"
+    },
+    {
+      "identificador": "Rutas_visibles__31_LA_PATACONA-LA_MALVARROSA-POETA_QUEROL__31_LA_PATACONA-LA_MALVARROSA-POETA_QUEROL",
+      "nombre": "31 LA PATACONA-LA MALVARROSA-POETA QUEROL",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "31 LA PATACONA-LA MALVARROSA-POETA QUEROL"
+      ],
+      "archivoGpx": "Rutas_visibles/31 LA PATACONA-LA MALVARROSA-POETA QUEROL/31 LA PATACONA-LA MALVARROSA-POETA QUEROL.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/31 LA PATACONA-LA MALVARROSA-POETA QUEROL/31 LA PATACONA-LA MALVARROSA-POETA QUEROL.gpx",
+      "tamanoBytes": 51821,
+      "sha256": "825cc6b975676e11b71e6e567b3ff5c2b041e0b7aa9ba6249ad2055b14b73288"
+    },
+    {
+      "identificador": "Rutas_visibles__40_UNIVERSITATS-ESTACIO_DEL_NORD__40_UNIVERSITATS-ESTACIO_DEL_NORD",
+      "nombre": "40 UNIVERSITATS-ESTACIO DEL NORD",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "40 UNIVERSITATS-ESTACIO DEL NORD"
+      ],
+      "archivoGpx": "Rutas_visibles/40 UNIVERSITATS-ESTACIO DEL NORD/40 UNIVERSITATS-ESTACIO DEL NORD.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/40 UNIVERSITATS-ESTACIO DEL NORD/40 UNIVERSITATS-ESTACIO DEL NORD.gpx",
+      "tamanoBytes": 22487,
+      "sha256": "ff552a880de6c069f3dcf74236b2fc9cccba510d9c3646d789644e8e61324d32"
+    },
+    {
+      "identificador": "Rutas_visibles__32_ESTACIO_DEL_NORD-PASSEIG_MARITIM__32_ESTACIO_DEL_NORD-PASSEIG_MARITIM",
+      "nombre": "32 ESTACIO DEL NORD-PASSEIG MARITIM",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "32 ESTACIO DEL NORD-PASSEIG MARITIM"
+      ],
+      "archivoGpx": "Rutas_visibles/32 ESTACIO DEL NORD-PASSEIG MARITIM/32 ESTACIO DEL NORD-PASSEIG MARITIM.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/32 ESTACIO DEL NORD-PASSEIG MARITIM/32 ESTACIO DEL NORD-PASSEIG MARITIM.gpx",
+      "tamanoBytes": 38532,
+      "sha256": "fe3373a504c11f9872cf19f3af472e1c234d94ec26328ebe72798ae79af4a353"
+    },
+    {
+      "identificador": "Rutas_visibles__32_ESTACIO_DEL_NORD-PASSEIG_MARITIM__32_MERCADO-PASSEIG_MARITIM-ESTACIO_DEL_NORD",
+      "nombre": "32 MERCADO-PASSEIG MARITIM-ESTACIO DEL NORD",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "32 ESTACIO DEL NORD-PASSEIG MARITIM"
+      ],
+      "archivoGpx": "Rutas_visibles/32 ESTACIO DEL NORD-PASSEIG MARITIM/32 MERCADO-PASSEIG MARITIM-ESTACIO DEL NORD.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/32 ESTACIO DEL NORD-PASSEIG MARITIM/32 MERCADO-PASSEIG MARITIM-ESTACIO DEL NORD.gpx",
+      "tamanoBytes": 42892,
+      "sha256": "216e9c63684ff68c984a711c0c3bb764955e9fc58d0fdbca92fcb795624194f5"
     }
   ]
 }
