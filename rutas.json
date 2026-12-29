@@ -1,7 +1,7 @@
 {
-  "version": 65,
+  "version": 66,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 47,
+  "totalRutas": 48,
   "rutas": [
     {
       "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
@@ -613,6 +613,19 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/64 BENICALAP-EST. J. SOROLLA-HOSP. LA FE.- NOCTURNO/64 BENICALAP-EST. J. SOROLLA-HOSP. LA FE..gpx",
       "tamanoBytes": 34547,
       "sha256": "922f9b4c90229dd9a006c6445477a8fbe904dfad1a111a067863beb2358f0201"
+    },
+    {
+      "identificador": "Rutas_visibles__81_ESTACIO_DEL_NORD-BLASCO_IBAÑEZ_-_NOCTURNO__81_ESTACIO_DEL_NORD-BLASCO_IBAÑEZ",
+      "nombre": "81 ESTACIO DEL NORD-BLASCO IBAÑEZ",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "81 ESTACIO DEL NORD-BLASCO IBAÑEZ - NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/81 ESTACIO DEL NORD-BLASCO IBAÑEZ - NOCTURNO/81 ESTACIO DEL NORD-BLASCO IBAÑEZ.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/81 ESTACIO DEL NORD-BLASCO IBAÑEZ - NOCTURNO/81 ESTACIO DEL NORD-BLASCO IBAÑEZ.gpx",
+      "tamanoBytes": 24926,
+      "sha256": "e0f007ef7410decf4ce63a9ca18f092e7c784c6a050a3275e884bce8132c5fea"
     }
   ]
 }
