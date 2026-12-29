@@ -1,5 +1,5 @@
 {
-  "version": 62,
+  "version": 63,
   "actualizadoEn": "2026-12-14T08:47:40Z",
   "totalRutas": 45,
   "rutas": [
@@ -585,8 +585,8 @@
       ],
       "archivoGpx": "Rutas_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 Obras San Agustin - EST NORD - TORREFIEL.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 Obras San Agustin - EST NORD - TORREFIEL.gpx",
-      "tamanoBytes": 20216,
-      "sha256": "fb50a8baed75c0f0e4e9d06b77b804fded6ce0199c47e7091f3afef98b65c64b"
+      "tamanoBytes": 19412,
+      "sha256": "f74875355b3948b44f262b7a849414074aabac244d8af7ac2be886c86724c5d7"
     }
   ]
 }
