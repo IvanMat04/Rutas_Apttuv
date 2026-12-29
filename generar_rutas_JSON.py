@@ -4,6 +4,9 @@ import json
 from pathlib import Path
 from typing import Any, Dict, List
 
+CARPETAS_CATEGORIA = {"Lineas", "Formacion"}
+CARPETAS_VISIBILIDAD = {"Rutas_visibles", "Rutas_No_visibles"}
+
 
 def calcular_sha256_archivo(ruta_archivo: Path) -> str:
     """Calcula el hash SHA-256 en hexadecimal de un archivo."""
@@ -18,9 +21,9 @@ def generar_indice_rutas(
     carpeta_repositorio: Path,
     archivo_salida: Path,
     url_raw_base: str,
-    version: int = 1,
+    version: int = 2,
 ) -> Dict[str, Any]:
-    """Recorre recursivamente el repositorio y genera rutas.json con todas las rutas .gpx."""
+    """Recorre Lineas/ y Formacion/ y genera rutas.json con todas las rutas .gpx."""
     ruta_base = carpeta_repositorio.resolve()
     if not ruta_base.exists() or not ruta_base.is_dir():
         raise FileNotFoundError(f"No existe la carpeta del repositorio: {ruta_base}")
@@ -33,15 +36,21 @@ def generar_indice_rutas(
             continue
 
         partes_relativas = elemento.relative_to(ruta_base).parts
-        carpeta_raiz = partes_relativas[0] if len(partes_relativas) > 1 else ""
+        # Estructura mínima: <Lineas|Formacion>/<Rutas_visibles|Rutas_No_visibles>/archivo.gpx
+        if len(partes_relativas) < 3:
+            continue
 
-        # Ignora cualquier .gpx que no esté dentro de Rutas_visibles o Rutas_No_visibles
-        if carpeta_raiz not in {"Rutas_visibles", "Rutas_No_visibles"}:
+        carpeta_categoria = partes_relativas[0]
+        carpeta_visibilidad = partes_relativas[1]
+        if (
+            carpeta_categoria not in CARPETAS_CATEGORIA
+            or carpeta_visibilidad not in CARPETAS_VISIBILIDAD
+        ):
             continue
 
         ruta_relativa = elemento.relative_to(ruta_base).as_posix()
-        es_visible = carpeta_raiz == "Rutas_visibles"
-        subcarpetas = list(partes_relativas[1:-1])
+        es_visible = carpeta_visibilidad == "Rutas_visibles"
+        subcarpetas = list(partes_relativas[2:-1])
 
         identificador = (
             ruta_relativa.removesuffix(".gpx")
@@ -55,8 +64,9 @@ def generar_indice_rutas(
         rutas_detectadas.append({
             "identificador": identificador,
             "nombre": nombre_ruta,
+            "categoria": carpeta_categoria,
             "visible": es_visible,
-            "carpetaPrincipal": carpeta_raiz,
+            "carpetaPrincipal": carpeta_visibilidad,
             "subcarpetas": subcarpetas,
             "archivoGpx": ruta_relativa,
             "urlGpx": url_gpx,
@@ -64,10 +74,19 @@ def generar_indice_rutas(
             "sha256": sha256_archivo,
         })
 
+    total_lineas = sum(1 for r in rutas_detectadas if r["categoria"] == "Lineas")
+    total_formacion = sum(1 for r in rutas_detectadas if r["categoria"] == "Formacion")
+    tiene_formacion_visible = any(
+        r["categoria"] == "Formacion" and r["visible"] for r in rutas_detectadas
+    )
+
     indice_rutas: Dict[str, Any] = {
         "version": version,
         "actualizadoEn": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "totalRutas": len(rutas_detectadas),
+        "totalLineas": total_lineas,
+        "totalFormacion": total_formacion,
+        "tieneFormacionVisible": tiene_formacion_visible,
         "rutas": rutas_detectadas,
     }
 
@@ -89,6 +108,10 @@ if __name__ == "__main__":
         carpeta_repositorio=carpeta_repo,
         archivo_salida=salida_json,
         url_raw_base=url_raw_github,
-        version=1,
+        version=2,
     )
-    print(f"Generado {salida_json} con {resultado['totalRutas']} rutas.")
+    print(
+        f"Generado {salida_json} con {resultado['totalRutas']} rutas "
+        f"(Lineas: {resultado['totalLineas']}, Formacion: {resultado['totalFormacion']}, "
+        f"Formacion visible: {resultado['tieneFormacionVisible']})."
+    )
