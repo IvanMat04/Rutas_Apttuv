@@ -1,7 +1,7 @@
 {
-  "version": 63,
+  "version": 64,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 45,
+  "totalRutas": 46,
   "rutas": [
     {
       "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
@@ -587,6 +587,19 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 Obras San Agustin - EST NORD - TORREFIEL.gpx",
       "tamanoBytes": 19412,
       "sha256": "f74875355b3948b44f262b7a849414074aabac244d8af7ac2be886c86724c5d7"
+    },
+    {
+      "identificador": "Rutas_visibles__63_CAMPUS_DE_BURJASSOT-ESTACIO_DEL_NORD__63_CAMPUS_DE_BURJASSOT-ESTACIO_DEL_NORD",
+      "nombre": "63 CAMPUS DE BURJASSOT-ESTACIO DEL NORD",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "63 CAMPUS DE BURJASSOT-ESTACIO DEL NORD"
+      ],
+      "archivoGpx": "Rutas_visibles/63 CAMPUS DE BURJASSOT-ESTACIO DEL NORD/63 CAMPUS DE BURJASSOT-ESTACIO DEL NORD.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/63 CAMPUS DE BURJASSOT-ESTACIO DEL NORD/63 CAMPUS DE BURJASSOT-ESTACIO DEL NORD.gpx",
+      "tamanoBytes": 23034,
+      "sha256": "3edf57bdac22008fd763bc620782e40ed0cfa9b5b25889a615f0fe11074df3b1"
     }
   ]
 }
