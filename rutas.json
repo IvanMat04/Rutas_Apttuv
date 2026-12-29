@@ -1,10 +1,10 @@
 {
-  "version": 3,
-  "actualizadoEn": "2026-12-29T18:18:31Z",
-  "totalRutas": 55,
+  "version": 4,
+  "actualizadoEn": "2026-12-29T18:46:56Z",
+  "totalRutas": 54,
   "totalLineas": 54,
-  "totalFormacion": 1,
-  "tieneFormacionVisible": true,
+  "totalFormacion": 0,
+  "tieneFormacionVisible": false,
   "rutas": [
     {
       "identificador": "Lineas__Rutas_No_visibles__18_HOSPITAL_DR._PESET-TARONGERS__18_PLATGES-HOSPITAL_DR._PESET",
@@ -761,20 +761,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS-NOCTURNO/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
       "tamanoBytes": 20667,
       "sha256": "5f5c1498e12923438d1b32809720c66f3630a330052de29f1b1c11bf60359735"
-    },
-    {
-      "identificador": "Formacion__Rutas_visibles__4_PORT_NAZARET-POETA_QUEROL-NOCTURNO__4_PORT_NAZARET-POETA_QUEROL",
-      "nombre": "4 PORT NAZARET-POETA QUEROL-NOCTURNO",
-      "categoria": "Formacion",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "4_PORT_NAZARET-POETA QUEROL-NOCTURNO"
-      ],
-      "archivoGpx": "Formacion/Rutas_visibles/4_PORT_NAZARET-POETA QUEROL-NOCTURNO/4_PORT_NAZARET-POETA QUEROL.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Formacion/Rutas_visibles/4_PORT_NAZARET-POETA QUEROL-NOCTURNO/4_PORT_NAZARET-POETA QUEROL.gpx",
-      "tamanoBytes": 27702,
-      "sha256": "e908377b371d04beeb97dbb8a75b6ef67afea1ad0ceffd1024aa293f5b6f336d"
     }
   ]
 }
