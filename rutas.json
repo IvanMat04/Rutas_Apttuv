@@ -1,7 +1,7 @@
 {
-  "version": 66,
+  "version": 67,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 48,
+  "totalRutas": 50,
   "rutas": [
     {
       "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
@@ -626,6 +626,32 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/81 ESTACIO DEL NORD-BLASCO IBAÑEZ - NOCTURNO/81 ESTACIO DEL NORD-BLASCO IBAÑEZ.gpx",
       "tamanoBytes": 24926,
       "sha256": "e0f007ef7410decf4ce63a9ca18f092e7c784c6a050a3275e884bce8132c5fea"
+    },
+    {
+      "identificador": "Rutas_No_visibles__62_BENIMAMET-FIRA-ESTACIO_DEL_NORD-_NOCTURNO__62_BENIMAMET-FIRA-ESTACIO_DEL_NORD",
+      "nombre": "62 BENIMAMET-FIRA-ESTACIO DEL NORD",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
+      "subcarpetas": [
+        "62 BENIMAMET-FIRA-ESTACIO DEL NORD- NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_No_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD- NOCTURNO/62 BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_No_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD- NOCTURNO/62 BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
+      "tamanoBytes": 58015,
+      "sha256": "31b0adc06a716ff0a81b1408921226198876fd78252da6b6848bd9e4cdb009f5"
+    },
+    {
+      "identificador": "Rutas_visibles__62_BENIMAMET-FIRA-ESTACIO_DEL_NORD-_NOCTURNO__62_Obras_San_Agustin-BENIMAMET-FIRA-ESTACIO_DEL_NORD",
+      "nombre": "62 Obras San Agustin-BENIMAMET-FIRA-ESTACIO DEL NORD",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "62 BENIMAMET-FIRA-ESTACIO DEL NORD- NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD- NOCTURNO/62 Obras San Agustin-BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD- NOCTURNO/62 Obras San Agustin-BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
+      "tamanoBytes": 58054,
+      "sha256": "dd9ca72d885fadb01b23f06b49fbb15437c70837e715fa7f43e8c5cd70008ca3"
     }
   ]
 }
