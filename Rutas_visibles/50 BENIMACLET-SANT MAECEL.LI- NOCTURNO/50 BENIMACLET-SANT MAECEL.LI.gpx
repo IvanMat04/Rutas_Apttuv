@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.0" creator="GPSBabel - https://www.gpsbabel.org" xmlns="http://www.topografix.com/GPX/1/0">
-  <time>2026-12-28T09:05:26.690Z</time>
+  <time>2026-12-29T07:30:47.641Z</time>
   <bounds minlat="39.441620772" minlon="-0.398019199" maxlat="39.487078668" maxlon="-0.356861816"/>
   <wpt lat="39.471554038" lon="-0.369077171">
     <ele>8.329</ele>
@@ -289,6 +289,12 @@
     <name>SANT MARCEL.LI -REGULACION</name>
     <cmt>SANT MARCEL.LI -REGULACION</cmt>
     <desc>SANT MARCEL.LI -REGULACION</desc>
+  </wpt>
+  <wpt lat="39.472036657" lon="-0.369193969">
+    <ele>0.000</ele>
+    <name>PALAU DE JUSTICIA</name>
+    <cmt>PALAU DE JUSTICIA</cmt>
+    <desc>PALAU DE JUSTICIA</desc>
   </wpt>
   <wpt lat="39.467468209" lon="-0.380271855">
     <ele>0.000</ele>
