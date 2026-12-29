@@ -1,5 +1,5 @@
 {
-  "version": 61,
+  "version": 62,
   "actualizadoEn": "2026-12-14T08:47:40Z",
   "totalRutas": 45,
   "rutas": [
@@ -563,15 +563,15 @@
       "sha256": "cf55190bec38ed29c853f5b4eddfa3e832bad5b35ee2a67d8fa7766d34445d49"
     },
     {
-      "identificador": "Rutas_visibles__60_EST_NORD_-_TORREFIEL_-_NOCTURNO__60_EST_NORD_-_TORREFIEL",
+      "identificador": "Rutas_No_visibles__60_EST_NORD_-_TORREFIEL_-_NOCTURNO__60_EST_NORD_-_TORREFIEL",
       "nombre": "60 EST NORD - TORREFIEL",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
       "subcarpetas": [
         "60 EST NORD - TORREFIEL - NOCTURNO"
       ],
-      "archivoGpx": "Rutas_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 EST NORD - TORREFIEL.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 EST NORD - TORREFIEL.gpx",
+      "archivoGpx": "Rutas_No_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 EST NORD - TORREFIEL.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_No_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 EST NORD - TORREFIEL.gpx",
       "tamanoBytes": 20104,
       "sha256": "73fab388f9217a9743028a19e6fc5759e1de4cd865b3cd68e79951750e5df15e"
     },
@@ -585,8 +585,8 @@
       ],
       "archivoGpx": "Rutas_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 Obras San Agustin - EST NORD - TORREFIEL.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 Obras San Agustin - EST NORD - TORREFIEL.gpx",
-      "tamanoBytes": 20836,
-      "sha256": "aa1e21a02c97d431ccc051b7810965e5eace1da3b69b9ed4c4550095fee08a76"
+      "tamanoBytes": 20216,
+      "sha256": "fb50a8baed75c0f0e4e9d06b77b804fded6ce0199c47e7091f3afef98b65c64b"
     }
   ]
 }

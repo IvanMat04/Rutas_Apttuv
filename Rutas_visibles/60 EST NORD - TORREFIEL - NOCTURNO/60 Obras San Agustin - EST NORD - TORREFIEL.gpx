@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.0" creator="GPSBabel - https://www.gpsbabel.org" xmlns="http://www.topografix.com/GPX/1/0">
-  <time>2026-12-29T07:52:48.028Z</time>
+  <time>2026-12-29T08:04:26.057Z</time>
   <bounds minlat="39.467740010" minlon="-0.393152254" maxlat="39.498764017" maxlon="-0.373962106"/>
   <wpt lat="39.468467063" lon="-0.380386410">
     <ele>13.156</ele>
@@ -617,29 +617,6 @@
         <ele>0.000</ele>
       </trkpt>
       <trkpt lat="39.468313890" lon="-0.377015022">
-        <ele>0.000</ele>
-      </trkpt>
-    </trkseg>
-  </trk>
-  <trk>
-    <name>DESVIO</name>
-    <trkseg>
-      <trkpt lat="39.496518339" lon="-0.376966897">
-        <ele>0.000</ele>
-      </trkpt>
-      <trkpt lat="39.496635150" lon="-0.376977120">
-        <ele>0.000</ele>
-      </trkpt>
-      <trkpt lat="39.496751939" lon="-0.376372406">
-        <ele>0.000</ele>
-      </trkpt>
-      <trkpt lat="39.496781861" lon="-0.376207535">
-        <ele>0.000</ele>
-      </trkpt>
-      <trkpt lat="39.496886545" lon="-0.375776910">
-        <ele>0.000</ele>
-      </trkpt>
-      <trkpt lat="39.496806891" lon="-0.375745853">
         <ele>0.000</ele>
       </trkpt>
     </trkseg>
