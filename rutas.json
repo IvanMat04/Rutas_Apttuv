@@ -1,7 +1,7 @@
 {
-  "version": 68,
+  "version": 69,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 50,
+  "totalRutas": 53,
   "rutas": [
     {
       "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
@@ -652,6 +652,45 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD- NOCTURNO/62 Obras San Agustin-BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
       "tamanoBytes": 58048,
       "sha256": "513b8febc77ad03b7f077549ad8508869e8c632847eaad63e9732de2612e6cac"
+    },
+    {
+      "identificador": "Rutas_visibles__71_LA_LLUM-UNIVERSITATS__71_LA_LLUM-UNIVERSITATS",
+      "nombre": "71 LA LLUM-UNIVERSITATS",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "71 LA LLUM-UNIVERSITATS"
+      ],
+      "archivoGpx": "Rutas_visibles/71 LA LLUM-UNIVERSITATS/71 LA LLUM-UNIVERSITATS.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/71 LA LLUM-UNIVERSITATS/71 LA LLUM-UNIVERSITATS.gpx",
+      "tamanoBytes": 45993,
+      "sha256": "88fe69a2565e98430c7353e89de9bdfd756f9259d16f9a2c4d7197ddfee027a2"
+    },
+    {
+      "identificador": "Rutas_visibles__72_SANT_ISIDRE-ESTACIO_DEL_NORD_-_NOCTURNO__72_SANT_ISIDRE-ESTACIO_DEL_NORD",
+      "nombre": "72 SANT ISIDRE-ESTACIO DEL NORD",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "72 SANT ISIDRE-ESTACIO DEL NORD - NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/72 SANT ISIDRE-ESTACIO DEL NORD - NOCTURNO/72 SANT ISIDRE-ESTACIO DEL NORD.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/72 SANT ISIDRE-ESTACIO DEL NORD - NOCTURNO/72 SANT ISIDRE-ESTACIO DEL NORD.gpx",
+      "tamanoBytes": 16043,
+      "sha256": "c324af46a8eee36515bf9f89faabeebfc0ebab97d31df69633c6a262fc9b4627"
+    },
+    {
+      "identificador": "Rutas_visibles__73_TRES_CREUS-ESTACIO_DEL_NORD-_NOCTURNO__73_TRES_CREUS-ESTACIO_DEL_NORD",
+      "nombre": "73 TRES CREUS-ESTACIO DEL NORD",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "73 TRES CREUS-ESTACIO DEL NORD- NOCTURNO"
+      ],
+      "archivoGpx": "Rutas_visibles/73 TRES CREUS-ESTACIO DEL NORD- NOCTURNO/73 TRES CREUS-ESTACIO DEL NORD.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/73 TRES CREUS-ESTACIO DEL NORD- NOCTURNO/73 TRES CREUS-ESTACIO DEL NORD.gpx",
+      "tamanoBytes": 37009,
+      "sha256": "0a1dda8e40a92a6bae168698193c11a70487900241066e140c05b7b17ae165b5"
     }
   ]
 }
