@@ -1,7 +1,7 @@
 {
-  "version": 58,
+  "version": 59,
   "actualizadoEn": "2026-12-14T08:47:40Z",
-  "totalRutas": 41,
+  "totalRutas": 43,
   "rutas": [
     {
       "identificador": "Rutas_visibles__C1_5__CENTRE_HISTORIC__C1_CENTRE_HISTORIC",
@@ -535,6 +535,32 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/50 BENIMACLET-SANT MAECEL.LI- NOCTURNO/50 BENIMACLET-SANT MAECEL.LI.gpx",
       "tamanoBytes": 38946,
       "sha256": "d96efbfa3b4e44437fe2e0d680f579a8e13544e2073b80784856ef6b19c6c0a3"
+    },
+    {
+      "identificador": "Rutas_No_visibles__59_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO__59_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO",
+      "nombre": "59 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
+      "subcarpetas": [
+        "59 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO"
+      ],
+      "archivoGpx": "Rutas_No_visibles/59 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO/59 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_No_visibles/59 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO/59 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO.gpx",
+      "tamanoBytes": 29385,
+      "sha256": "4a7801606132631658d0e20dcc3e17434378202fb81270bbe34d2c6cc812ddf6"
+    },
+    {
+      "identificador": "Rutas_visibles__59_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO__59_Obras_San_Agustin-ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO",
+      "nombre": "59 Obras San Agustin-ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "59 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO"
+      ],
+      "archivoGpx": "Rutas_visibles/59 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO/59 Obras San Agustin-ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/59 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO/59 Obras San Agustin-ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO.gpx",
+      "tamanoBytes": 30513,
+      "sha256": "cf55190bec38ed29c853f5b4eddfa3e832bad5b35ee2a67d8fa7766d34445d49"
     }
   ]
 }
