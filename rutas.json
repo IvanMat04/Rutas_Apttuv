@@ -1,5 +1,5 @@
 {
-  "version": 67,
+  "version": 68,
   "actualizadoEn": "2026-12-14T08:47:40Z",
   "totalRutas": 50,
   "rutas": [
@@ -637,8 +637,8 @@
       ],
       "archivoGpx": "Rutas_No_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD- NOCTURNO/62 BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_No_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD- NOCTURNO/62 BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
-      "tamanoBytes": 58015,
-      "sha256": "31b0adc06a716ff0a81b1408921226198876fd78252da6b6848bd9e4cdb009f5"
+      "tamanoBytes": 57833,
+      "sha256": "dbb65e455ff674d96d47738f4578d1e047f5bd9d7c4de54e239df15a33ea967a"
     },
     {
       "identificador": "Rutas_visibles__62_BENIMAMET-FIRA-ESTACIO_DEL_NORD-_NOCTURNO__62_Obras_San_Agustin-BENIMAMET-FIRA-ESTACIO_DEL_NORD",
@@ -650,8 +650,8 @@
       ],
       "archivoGpx": "Rutas_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD- NOCTURNO/62 Obras San Agustin-BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Rutas_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD- NOCTURNO/62 Obras San Agustin-BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
-      "tamanoBytes": 58054,
-      "sha256": "dd9ca72d885fadb01b23f06b49fbb15437c70837e715fa7f43e8c5cd70008ca3"
+      "tamanoBytes": 58048,
+      "sha256": "513b8febc77ad03b7f077549ad8508869e8c632847eaad63e9732de2612e6cac"
     }
   ]
 }

@@ -1,13 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.0" creator="GPSBabel - https://www.gpsbabel.org" xmlns="http://www.topografix.com/GPX/1/0">
-  <time>2026-12-29T12:05:40.820Z</time>
+  <time>2026-12-29T12:13:49.194Z</time>
   <bounds minlat="39.467675405" minlon="-0.429752401" maxlat="39.508255374" maxlon="-0.376982293"/>
-  <wpt lat="39.469494044" lon="-0.382383322">
-    <ele>0.000</ele>
-    <name>SINDICATO APTTUV</name>
-    <cmt>SINDICATO APTTUV</cmt>
-    <desc>SINDICATO APTTUV</desc>
-  </wpt>
   <wpt lat="39.468496453" lon="-0.377795755">
     <ele>13.036</ele>
     <name>ESTACIO DEL NORD - SANT PAU</name>
@@ -328,15 +322,15 @@
   </wpt>
   <wpt lat="39.496719981" lon="-0.418418233">
     <ele>0.000</ele>
-    <name>WPT055</name>
-    <cmt>WPT055</cmt>
-    <desc>WPT055</desc>
+    <name>WPT054</name>
+    <cmt>WPT054</cmt>
+    <desc>WPT054</desc>
   </wpt>
   <wpt lat="39.496623499" lon="-0.418329549">
     <ele>0.000</ele>
-    <name>WPT056</name>
-    <cmt>WPT056</cmt>
-    <desc>WPT056</desc>
+    <name>WPT055</name>
+    <cmt>WPT055</cmt>
+    <desc>WPT055</desc>
   </wpt>
   <trk>
     <name>62 APTTUV</name>
@@ -1463,7 +1457,7 @@
     </trkseg>
   </trk>
   <trk>
-    <name>instituto</name>
+    <name>DESVIO</name>
     <trkseg>
       <trkpt lat="39.492573235" lon="-0.408136265">
         <ele>0.000</ele>
@@ -1627,7 +1621,7 @@
     </trkseg>
   </trk>
   <trk>
-    <name>instituto</name>
+    <name>VERANO</name>
     <trkseg>
       <trkpt lat="39.496875878" lon="-0.416093105">
         <ele>0.000</ele>
