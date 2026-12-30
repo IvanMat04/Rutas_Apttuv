@@ -1,7 +1,7 @@
 {
-  "version": 5,
-  "actualizadoEn": "2026-12-29T18:48:16Z",
-  "totalRutas": 55,
+  "version": 6,
+  "actualizadoEn": "2026-12-30T12:25:49Z",
+  "totalRutas": 56,
   "totalLineas": 54,
   "totalFormacion": 1,
   "tieneFormacionVisible": true,
@@ -775,6 +775,21 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Formacion/Rutas_visibles/4_PORT_NAZARET-POETA QUEROL-NOCTURNO/4_PORT_NAZARET-POETA QUEROL.gpx",
       "tamanoBytes": 27702,
       "sha256": "e908377b371d04beeb97dbb8a75b6ef67afea1ad0ceffd1024aa293f5b6f336d"
+    },
+    {
+      "identificador": "Incorporaciones-Retiros__Rutas_visibles__4_PORT_NAZARET-POETA_QUEROL-NOCTURNO__4_PORT_NAZARET-POETA_QUEROL",
+      "nombre": "4 PORT NAZARET-POETA QUEROL-NOCTURNO",
+      "categoria": "Incorporaciones-Retiros",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "4_PORT_NAZARET-POETA QUEROL-NOCTURNO"
+      ],
+      "archivoGpx": "Incorporaciones-Retiros/Rutas_visibles/4_PORT_NAZARET-POETA QUEROL-NOCTURNO/4_PORT_NAZARET-POETA QUEROL.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Incorporaciones-Retiros/Rutas_visibles/4_PORT_NAZARET-POETA QUEROL-NOCTURNO/4_PORT_NAZARET-POETA QUEROL.gpx",
+      "tamanoBytes": 27702,
+      "sha256": "e908377b371d04beeb97dbb8a75b6ef67afea1ad0ceffd1024aa293f5b6f336d"
     }
-  ]
+  ],
+  "totalIncorporacionesRetiros": 1
 }
