@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from typing import Any, Dict, List
 
-CARPETAS_CATEGORIA = {"Lineas", "Formacion"}
+CARPETAS_CATEGORIA = {"Lineas", "Formacion", "Incorporaciones-Retiros"}
 CARPETAS_VISIBILIDAD = {"Rutas_visibles", "Rutas_No_visibles"}
 
 
@@ -23,20 +23,24 @@ def generar_indice_rutas(
     url_raw_base: str,
     version: int = 2,
 ) -> Dict[str, Any]:
-    """Recorre Lineas/ y Formacion/ y genera rutas.json con todas las rutas .gpx."""
+    """Recorre Lineas/, Formacion/ e Incorporaciones-Retiros/ y genera rutas.json con todas las rutas .gpx."""
     ruta_base = carpeta_repositorio.resolve()
     if not ruta_base.exists() or not ruta_base.is_dir():
         raise FileNotFoundError(f"No existe la carpeta del repositorio: {ruta_base}")
 
     base_url = url_raw_base.strip().rstrip("/")
     rutas_detectadas: List[Dict[str, Any]] = []
+    anterior = {}
+    if archivo_salida.exists():
+        anterior = json.loads(archivo_salida.read_text(encoding="utf-8"))
+    nombres = {r["archivoGpx"]: r["nombre"] for r in anterior.get("rutas", [])}
 
     for elemento in sorted(ruta_base.rglob("*"), key=lambda ruta: ruta.as_posix().lower()):
         if not elemento.is_file() or elemento.suffix.lower() != ".gpx":
             continue
 
         partes_relativas = elemento.relative_to(ruta_base).parts
-        # Estructura mínima: <Lineas|Formacion>/<Rutas_visibles|Rutas_No_visibles>/archivo.gpx
+        # Estructura mínima: <Lineas|Formacion|Incorporaciones-Retiros>/<Rutas_visibles|Rutas_No_visibles>/archivo.gpx
         if len(partes_relativas) < 3:
             continue
 
@@ -57,7 +61,7 @@ def generar_indice_rutas(
             .replace("/", "__")
             .replace(" ", "_")
         )
-        nombre_ruta = elemento.stem.replace("_", " ").replace("-", " ").strip()
+        nombre_ruta = nombres.get(ruta_relativa) or elemento.stem.replace("_", " ").replace("-", " ").strip()
         url_gpx = f"{base_url}/{ruta_relativa}" if base_url else ruta_relativa
         sha256_archivo = calcular_sha256_archivo(elemento)
 
@@ -81,7 +85,7 @@ def generar_indice_rutas(
     )
 
     indice_rutas: Dict[str, Any] = {
-        "version": version,
+        "version": anterior.get("version", 1) + 1,
         "actualizadoEn": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "totalRutas": len(rutas_detectadas),
         "totalLineas": total_lineas,
