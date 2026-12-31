@@ -1,8 +1,8 @@
 {
-  "version": 17,
-  "actualizadoEn": "2026-12-31T09:48:06Z",
-  "totalRutas": 90,
-  "totalLineas": 54,
+  "version": 18,
+  "actualizadoEn": "2026-12-31T10:18:37Z",
+  "totalRutas": 92,
+  "totalLineas": 56,
   "totalFormacion": 35,
   "tieneFormacionVisible": true,
   "rutas": [
@@ -1265,6 +1265,34 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD-NOCTURNO/62 Obras San Agustin-BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
       "tamanoBytes": 58048,
       "sha256": "513b8febc77ad03b7f077549ad8508869e8c632847eaad63e9732de2612e6cac"
+    },
+    {
+      "identificador": "Lineas__Rutas_visibles__92_LA_MALVA_ROSA-CAMPANAR__92_LA_MALVA_ROSA-CAMPANAR",
+      "nombre": "92 LA MALVA ROSA-CAMPANAR",
+      "categoria": "Lineas",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "92 LA MALVA ROSA-CAMPANAR"
+      ],
+      "archivoGpx": "Lineas/Rutas_visibles/92 LA MALVA ROSA-CAMPANAR/92 LA MALVA ROSA-CAMPANAR.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/92 LA MALVA ROSA-CAMPANAR/92 LA MALVA ROSA-CAMPANAR.gpx",
+      "tamanoBytes": 43879,
+      "sha256": "f540f6f9ce9209c6f1f6e0148a4bef7f0564cbc7b7c776401508c19409cd9493"
+    },
+    {
+      "identificador": "Lineas__Rutas_No_visibles__92_LA_MALVA_ROSA-CAMPANAR__92_VERANO_-_LA_MALVA_ROSA-CAMPANAR",
+      "nombre": "92 VERANO - LA MALVA ROSA-CAMPANAR",
+      "categoria": "Lineas",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
+      "subcarpetas": [
+        "92 LA MALVA ROSA-CAMPANAR"
+      ],
+      "archivoGpx": "Lineas/Rutas_No_visibles/92 LA MALVA ROSA-CAMPANAR/92 VERANO - LA MALVA ROSA-CAMPANAR.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/92 LA MALVA ROSA-CAMPANAR/92 VERANO - LA MALVA ROSA-CAMPANAR.gpx",
+      "tamanoBytes": 46965,
+      "sha256": "bdcf94f60ea7130c140f50ccc371e4b5401ba05502473149c74f7913d61ad0d2"
     }
   ],
   "totalIncorporacionesRetiros": 1
