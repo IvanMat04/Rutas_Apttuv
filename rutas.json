@@ -1,8 +1,8 @@
 {
-  "version": 20,
-  "actualizadoEn": "2026-12-31T10:30:46Z",
-  "totalRutas": 94,
-  "totalLineas": 58,
+  "version": 21,
+  "actualizadoEn": "2026-12-31T10:56:13Z",
+  "totalRutas": 98,
+  "totalLineas": 62,
   "totalFormacion": 35,
   "tieneFormacionVisible": true,
   "rutas": [
@@ -1321,6 +1321,62 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/94 CAMPANAR-AVD. FRANCIA/94 CAMPANAR-AVD. FRANCIA.gpx",
       "tamanoBytes": 41424,
       "sha256": "449fc5a6a271467a6a30b7c299a156c739961f733feaff4c0a86be442c85fef9"
+    },
+    {
+      "identificador": "Lineas__Rutas_visibles__95_JARDÍ_DEL_TURIA__95_JARDÍ_DEL_TURIA",
+      "nombre": "95 JARDÍ DEL TURIA",
+      "categoria": "Lineas",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "95 JARDÍ DEL TURIA"
+      ],
+      "archivoGpx": "Lineas/Rutas_visibles/95 JARDÍ DEL TURIA/95 JARDÍ DEL TURIA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/95 JARDÍ DEL TURIA/95 JARDÍ DEL TURIA.gpx",
+      "tamanoBytes": 60280,
+      "sha256": "f205f6f50392fe98734b8c7e2b21cedc59a841089f932094a8aa00855688571c"
+    },
+    {
+      "identificador": "Lineas__Rutas_No_visibles__95_JARDÍ_DEL_TURIA__95_VERANO_-_JARDÍ_DEL_TURIA",
+      "nombre": "95 VERANO - JARDÍ DEL TURIA",
+      "categoria": "Lineas",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
+      "subcarpetas": [
+        "95 JARDÍ DEL TURIA"
+      ],
+      "archivoGpx": "Lineas/Rutas_No_visibles/95 JARDÍ DEL TURIA/95 VERANO - JARDÍ DEL TURIA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/95 JARDÍ DEL TURIA/95 VERANO - JARDÍ DEL TURIA.gpx",
+      "tamanoBytes": 63511,
+      "sha256": "e55724b4ee2b6bd74c04c369bb9eeaab7841029670a4add59af3a693f422fea0"
+    },
+    {
+      "identificador": "Lineas__Rutas_visibles__98_AV._DEL_CID-_EST._CABANYAL__98_AV._DEL_CID-_EST._CABANYAL",
+      "nombre": "98 AV. DEL CID- EST. CABANYAL",
+      "categoria": "Lineas",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "98 AV. DEL CID- EST. CABANYAL"
+      ],
+      "archivoGpx": "Lineas/Rutas_visibles/98 AV. DEL CID- EST. CABANYAL/98 AV. DEL CID- EST. CABANYAL.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/98 AV. DEL CID- EST. CABANYAL/98 AV. DEL CID- EST. CABANYAL.gpx",
+      "tamanoBytes": 40413,
+      "sha256": "8e84b2cecdc4103c09149e8670a6c4027d8476bdc4604c0a04f8b446103185c5"
+    },
+    {
+      "identificador": "Lineas__Rutas_No_visibles__98_AV._DEL_CID-_EST._CABANYAL__98_VERANO_-_AV._DEL_CID-EST._CABANYAL-PASSEIG_MARITIM",
+      "nombre": "98 VERANO - AV. DEL CID-EST. CABANYAL-PASSEIG MARITIM",
+      "categoria": "Lineas",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
+      "subcarpetas": [
+        "98 AV. DEL CID- EST. CABANYAL"
+      ],
+      "archivoGpx": "Lineas/Rutas_No_visibles/98 AV. DEL CID- EST. CABANYAL/98 VERANO - AV. DEL CID-EST. CABANYAL-PASSEIG MARITIM.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/98 AV. DEL CID- EST. CABANYAL/98 VERANO - AV. DEL CID-EST. CABANYAL-PASSEIG MARITIM.gpx",
+      "tamanoBytes": 35226,
+      "sha256": "f70e3734606e4ab7bd4ae970ab058b6e293977c3bb875c709cf50d30e20b29bc"
     }
   ],
   "totalIncorporacionesRetiros": 1
