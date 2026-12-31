@@ -1,8 +1,8 @@
 {
-  "version": 19,
-  "actualizadoEn": "2026-12-31T10:24:13Z",
-  "totalRutas": 93,
-  "totalLineas": 57,
+  "version": 20,
+  "actualizadoEn": "2026-12-31T10:30:46Z",
+  "totalRutas": 94,
+  "totalLineas": 58,
   "totalFormacion": 35,
   "tieneFormacionVisible": true,
   "rutas": [
@@ -1307,6 +1307,20 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/93 AV. CID-PASSEIG MARITIM-NOCTURNO/93 AV. CID-PASSEIG MARITIM.gpx",
       "tamanoBytes": 33137,
       "sha256": "e9b8e03703a0d317fa930cc688eb7e78cb048ac24e78b9e3501a01c182cf4b7e"
+    },
+    {
+      "identificador": "Lineas__Rutas_visibles__94_CAMPANAR-AVD._FRANCIA__94_CAMPANAR-AVD._FRANCIA",
+      "nombre": "94 CAMPANAR-AVD. FRANCIA",
+      "categoria": "Lineas",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "94 CAMPANAR-AVD. FRANCIA"
+      ],
+      "archivoGpx": "Lineas/Rutas_visibles/94 CAMPANAR-AVD. FRANCIA/94 CAMPANAR-AVD. FRANCIA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/94 CAMPANAR-AVD. FRANCIA/94 CAMPANAR-AVD. FRANCIA.gpx",
+      "tamanoBytes": 41424,
+      "sha256": "449fc5a6a271467a6a30b7c299a156c739961f733feaff4c0a86be442c85fef9"
     }
   ],
   "totalIncorporacionesRetiros": 1
