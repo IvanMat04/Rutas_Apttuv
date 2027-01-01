@@ -1,8 +1,8 @@
 {
-  "version": 22,
-  "actualizadoEn": "2027-01-01T08:44:38Z",
-  "totalRutas": 63,
-  "totalLineas": 62,
+  "version": 23,
+  "actualizadoEn": "2027-01-01T08:48:14Z",
+  "totalRutas": 62,
+  "totalLineas": 61,
   "totalFormacion": 0,
   "tieneFormacionVisible": false,
   "rutas": [
@@ -35,20 +35,6 @@
       "sha256": "4a7801606132631658d0e20dcc3e17434378202fb81270bbe34d2c6cc812ddf6"
     },
     {
-      "identificador": "Lineas__Rutas_No_visibles__60_EST_NORD_-_TORREFIEL_-_NOCTURNO__60_EST_NORD_-_TORREFIEL",
-      "nombre": "60 EST NORD   TORREFIEL",
-      "categoria": "Lineas",
-      "visible": false,
-      "carpetaPrincipal": "Rutas_No_visibles",
-      "subcarpetas": [
-        "60 EST NORD - TORREFIEL - NOCTURNO"
-      ],
-      "archivoGpx": "Lineas/Rutas_No_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 EST NORD - TORREFIEL.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 EST NORD - TORREFIEL.gpx",
-      "tamanoBytes": 20104,
-      "sha256": "73fab388f9217a9743028a19e6fc5759e1de4cd865b3cd68e79951750e5df15e"
-    },
-    {
       "identificador": "Lineas__Rutas_visibles__12_CIUTAT_ART._FALLER_-PL._AMERICA__12_CIUTAT_ART._FALLER_-PL._AMERICA",
       "nombre": "12 CIUTAT ART. FALLER  PL. AMERICA",
       "categoria": "Lineas",
@@ -63,16 +49,16 @@
       "sha256": "ec991d75c42fa31732a54d3da96fdb6f0b54ca66f2ad4c099fcdd7e266057e11"
     },
     {
-      "identificador": "Lineas__Rutas_visibles__12_CIUTAT_ART._FALLER_-PL._AMERICA__12_DOS_RUTAS-CIUTAT_ART._FALLER___PL._AMERICA",
+      "identificador": "Lineas__Rutas_No_visibles__12_CIUTAT_ART._FALLER_-PL._AMERICA__12_DOS_RUTAS-CIUTAT_ART._FALLER___PL._AMERICA",
       "nombre": "12 DOS RUTAS CIUTAT ART. FALLER   PL. AMERICA",
       "categoria": "Lineas",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
       "subcarpetas": [
         "12 CIUTAT ART. FALLER -PL. AMERICA"
       ],
-      "archivoGpx": "Lineas/Rutas_visibles/12 CIUTAT ART. FALLER -PL. AMERICA/12 DOS RUTAS-CIUTAT ART. FALLER _ PL. AMERICA.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/12 CIUTAT ART. FALLER -PL. AMERICA/12 DOS RUTAS-CIUTAT ART. FALLER _ PL. AMERICA.gpx",
+      "archivoGpx": "Lineas/Rutas_No_visibles/12 CIUTAT ART. FALLER -PL. AMERICA/12 DOS RUTAS-CIUTAT ART. FALLER _ PL. AMERICA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/12 CIUTAT ART. FALLER -PL. AMERICA/12 DOS RUTAS-CIUTAT ART. FALLER _ PL. AMERICA.gpx",
       "tamanoBytes": 35533,
       "sha256": "8e11addc801776dd3f5cbaca894536a8dff663abc8271a9659d098caa68cc379"
     },
@@ -343,16 +329,16 @@
       "sha256": "23f00c87a04606c5fe21c998c1d31ddbb0045289d0a8c276c6a95a63ec8f1950"
     },
     {
-      "identificador": "Lineas__Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51_VARIAS_RUTAS-SAN_ISIDRO_-_BENIMACLET",
+      "identificador": "Lineas__Rutas_No_visibles__51_SAN_ISIDRO-BENIMACLET__51_VARIAS_RUTAS-SAN_ISIDRO_-_BENIMACLET",
       "nombre": "51 VARIAS RUTAS SAN ISIDRO   BENIMACLET",
       "categoria": "Lineas",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
       "subcarpetas": [
         "51_SAN_ISIDRO-BENIMACLET"
       ],
-      "archivoGpx": "Lineas/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51 VARIAS RUTAS-SAN ISIDRO - BENIMACLET.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/51_SAN_ISIDRO-BENIMACLET/51 VARIAS RUTAS-SAN ISIDRO - BENIMACLET.gpx",
+      "archivoGpx": "Lineas/Rutas_No_visibles/51_SAN_ISIDRO-BENIMACLET/51 VARIAS RUTAS-SAN ISIDRO - BENIMACLET.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/51_SAN_ISIDRO-BENIMACLET/51 VARIAS RUTAS-SAN ISIDRO - BENIMACLET.gpx",
       "tamanoBytes": 43184,
       "sha256": "26db910a209a1c67633f5ba7625f99243eef65f179192eb46cf488cab5087ee4"
     },
@@ -399,16 +385,16 @@
       "sha256": "cf55190bec38ed29c853f5b4eddfa3e832bad5b35ee2a67d8fa7766d34445d49"
     },
     {
-      "identificador": "Lineas__Rutas_visibles__60_EST_NORD_-_TORREFIEL_-_NOCTURNO__60_EST_NORD_-_TORREFIEL",
+      "identificador": "Lineas__Rutas_No_visibles__60_EST_NORD_-_TORREFIEL_-_NOCTURNO__60_EST_NORD_-_TORREFIEL",
       "nombre": "60 EST NORD   TORREFIEL",
       "categoria": "Lineas",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
       "subcarpetas": [
         "60 EST NORD - TORREFIEL - NOCTURNO"
       ],
-      "archivoGpx": "Lineas/Rutas_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 EST NORD - TORREFIEL.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 EST NORD - TORREFIEL.gpx",
+      "archivoGpx": "Lineas/Rutas_No_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 EST NORD - TORREFIEL.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 EST NORD - TORREFIEL.gpx",
       "tamanoBytes": 20104,
       "sha256": "73fab388f9217a9743028a19e6fc5759e1de4cd865b3cd68e79951750e5df15e"
     },
@@ -483,16 +469,16 @@
       "sha256": "6a395092b03d8e484f79143667953917af45421c3d5350d01d0950862af3fe18"
     },
     {
-      "identificador": "Lineas__Rutas_visibles__6_TORREFIEL-HOSPITAL_LA_FE__6_VARIAS_RUTAS-TORREFIEL-HOSPITAL_LA_FE",
+      "identificador": "Lineas__Rutas_No_visibles__6_TORREFIEL-HOSPITAL_LA_FE__6_VARIAS_RUTAS-TORREFIEL-HOSPITAL_LA_FE",
       "nombre": "6 VARIAS RUTAS TORREFIEL HOSPITAL LA FE",
       "categoria": "Lineas",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
       "subcarpetas": [
         "6_TORREFIEL-HOSPITAL_LA_FE"
       ],
-      "archivoGpx": "Lineas/Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_VARIAS RUTAS-TORREFIEL-HOSPITAL_LA_FE.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_VARIAS RUTAS-TORREFIEL-HOSPITAL_LA_FE.gpx",
+      "archivoGpx": "Lineas/Rutas_No_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_VARIAS RUTAS-TORREFIEL-HOSPITAL_LA_FE.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_VARIAS RUTAS-TORREFIEL-HOSPITAL_LA_FE.gpx",
       "tamanoBytes": 50656,
       "sha256": "ba28d8c618718c468fe15d53d7343fc732f0aa0cbc75c0c8081fc1c2065cdd10"
     },
@@ -553,16 +539,16 @@
       "sha256": "e0f007ef7410decf4ce63a9ca18f092e7c784c6a050a3275e884bce8132c5fea"
     },
     {
-      "identificador": "Lineas__Rutas_visibles__9_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO-NOCTURNO__9_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO",
+      "identificador": "Lineas__Rutas_No_visibles__9_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO-NOCTURNO__9_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO",
       "nombre": "9 ESTACIO DEL NORD LA TORRE SEDAVI F. ALCEDO",
       "categoria": "Lineas",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
       "subcarpetas": [
         "9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO"
       ],
-      "archivoGpx": "Lineas/Rutas_visibles/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO.gpx",
+      "archivoGpx": "Lineas/Rutas_No_visibles/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO.gpx",
       "tamanoBytes": 32613,
       "sha256": "2ae3e03e1d7d349638bb1ba7a9a630bba72657b7e044fde13b16d803dd3b2721"
     },
