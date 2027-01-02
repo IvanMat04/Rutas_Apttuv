@@ -5,6 +5,7 @@ from pathlib import Path
 from typing import Any, Dict, List
 
 CARPETAS_CATEGORIA = {"Lineas", "Formacion", "Incorporaciones-Retiros"}
+CARPETAS_SUBCATEGORIA_INCORP = {"Incorporaciones", "Retiros"}
 CARPETAS_VISIBILIDAD = {"Rutas_visibles", "Rutas_No_visibles"}
 
 
@@ -33,39 +34,66 @@ def generar_indice_rutas(
     anterior = {}
     if archivo_salida.exists():
         anterior = json.loads(archivo_salida.read_text(encoding="utf-8"))
-    nombres = {r["archivoGpx"]: r["nombre"] for r in anterior.get("rutas", [])}
+
+    nombres_por_ruta = {r["archivoGpx"]: r["nombre"] for r in anterior.get("rutas", [])}
+    conteo_sha: Dict[str, int] = {}
+    nombre_por_sha: Dict[str, str] = {}
+    for r in anterior.get("rutas", []):
+        sha = r.get("sha256", "")
+        nombre_ant = r.get("nombre", "")
+        if sha and nombre_ant:
+            conteo_sha[sha] = conteo_sha.get(sha, 0) + 1
+            nombre_por_sha[sha] = nombre_ant
 
     for elemento in sorted(ruta_base.rglob("*"), key=lambda ruta: ruta.as_posix().lower()):
         if not elemento.is_file() or elemento.suffix.lower() != ".gpx":
             continue
 
         partes_relativas = elemento.relative_to(ruta_base).parts
-        # Estructura mínima: <Lineas|Formacion|Incorporaciones-Retiros>/<Rutas_visibles|Rutas_No_visibles>/archivo.gpx
         if len(partes_relativas) < 3:
             continue
 
         carpeta_categoria = partes_relativas[0]
-        carpeta_visibilidad = partes_relativas[1]
-        if (
-            carpeta_categoria not in CARPETAS_CATEGORIA
-            or carpeta_visibilidad not in CARPETAS_VISIBILIDAD
-        ):
+        if carpeta_categoria not in CARPETAS_CATEGORIA:
             continue
+
+        subcategoria = ""
+        if carpeta_categoria == "Incorporaciones-Retiros":
+            # Estructura mínima: Incorporaciones-Retiros/<Incorporaciones|Retiros>/<Rutas_visibles|Rutas_No_visibles>/archivo.gpx
+            if len(partes_relativas) < 4:
+                continue
+            subcategoria = partes_relativas[1]
+            carpeta_visibilidad = partes_relativas[2]
+            if (
+                subcategoria not in CARPETAS_SUBCATEGORIA_INCORP
+                or carpeta_visibilidad not in CARPETAS_VISIBILIDAD
+            ):
+                continue
+            subcarpetas = list(partes_relativas[3:-1])
+        else:
+            # Estructura mínima: <Lineas|Formacion>/<Rutas_visibles|Rutas_No_visibles>/archivo.gpx
+            carpeta_visibilidad = partes_relativas[1]
+            if carpeta_visibilidad not in CARPETAS_VISIBILIDAD:
+                continue
+            subcarpetas = list(partes_relativas[2:-1])
 
         ruta_relativa = elemento.relative_to(ruta_base).as_posix()
         es_visible = carpeta_visibilidad == "Rutas_visibles"
-        subcarpetas = list(partes_relativas[2:-1])
 
         identificador = (
             ruta_relativa.removesuffix(".gpx")
             .replace("/", "__")
             .replace(" ", "_")
         )
-        nombre_ruta = nombres.get(ruta_relativa) or elemento.stem.replace("_", " ").replace("-", " ").strip()
-        url_gpx = f"{base_url}/{ruta_relativa}" if base_url else ruta_relativa
         sha256_archivo = calcular_sha256_archivo(elemento)
+        nombre_ruta = (
+            nombres_por_ruta.get(ruta_relativa)
+            or (nombre_por_sha.get(sha256_archivo) if conteo_sha.get(sha256_archivo) == 1 else None)
+            or elemento.stem.replace("_", " ").replace("-", " ").strip()
+        )
+        url_gpx = f"{base_url}/{ruta_relativa}" if base_url else ruta_relativa
 
-        rutas_detectadas.append({
+        entrada_json: Dict[str, Any] = {
             "identificador": identificador,
             "nombre": nombre_ruta,
             "categoria": carpeta_categoria,
@@ -76,12 +104,40 @@ def generar_indice_rutas(
             "urlGpx": url_gpx,
             "tamanoBytes": elemento.stat().st_size,
             "sha256": sha256_archivo,
-        })
+        }
+        if subcategoria:
+            entrada_json["subcategoria"] = subcategoria
+
+        rutas_detectadas.append(entrada_json)
 
     total_lineas = sum(1 for r in rutas_detectadas if r["categoria"] == "Lineas")
     total_formacion = sum(1 for r in rutas_detectadas if r["categoria"] == "Formacion")
+    total_incorporaciones = sum(
+        1
+        for r in rutas_detectadas
+        if r["categoria"] == "Incorporaciones-Retiros"
+        and r.get("subcategoria") == "Incorporaciones"
+    )
+    total_retiros = sum(
+        1
+        for r in rutas_detectadas
+        if r["categoria"] == "Incorporaciones-Retiros"
+        and r.get("subcategoria") == "Retiros"
+    )
     tiene_formacion_visible = any(
         r["categoria"] == "Formacion" and r["visible"] for r in rutas_detectadas
+    )
+    tiene_incorporaciones_visible = any(
+        r["categoria"] == "Incorporaciones-Retiros"
+        and r.get("subcategoria") == "Incorporaciones"
+        and r["visible"]
+        for r in rutas_detectadas
+    )
+    tiene_retiros_visible = any(
+        r["categoria"] == "Incorporaciones-Retiros"
+        and r.get("subcategoria") == "Retiros"
+        and r["visible"]
+        for r in rutas_detectadas
     )
 
     indice_rutas: Dict[str, Any] = {
@@ -90,7 +146,11 @@ def generar_indice_rutas(
         "totalRutas": len(rutas_detectadas),
         "totalLineas": total_lineas,
         "totalFormacion": total_formacion,
+        "totalIncorporaciones": total_incorporaciones,
+        "totalRetiros": total_retiros,
         "tieneFormacionVisible": tiene_formacion_visible,
+        "tieneIncorporacionesVisible": tiene_incorporaciones_visible,
+        "tieneRetirosVisible": tiene_retiros_visible,
         "rutas": rutas_detectadas,
     }
 
@@ -117,5 +177,8 @@ if __name__ == "__main__":
     print(
         f"Generado {salida_json} con {resultado['totalRutas']} rutas "
         f"(Lineas: {resultado['totalLineas']}, Formacion: {resultado['totalFormacion']}, "
-        f"Formacion visible: {resultado['tieneFormacionVisible']})."
+        f"Incorporaciones: {resultado['totalIncorporaciones']} "
+        f"[visible: {resultado['tieneIncorporacionesVisible']}], "
+        f"Retiros: {resultado['totalRetiros']} "
+        f"[visible: {resultado['tieneRetirosVisible']}])."
     )

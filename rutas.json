@@ -1,11 +1,59 @@
 {
-  "version": 23,
-  "actualizadoEn": "2027-01-01T08:48:14Z",
-  "totalRutas": 62,
+  "version": 24,
+  "actualizadoEn": "2027-01-02T12:05:46Z",
+  "totalRutas": 63,
   "totalLineas": 61,
   "totalFormacion": 0,
+  "totalIncorporaciones": 1,
+  "totalRetiros": 1,
   "tieneFormacionVisible": false,
+  "tieneIncorporacionesVisible": true,
+  "tieneRetirosVisible": true,
   "rutas": [
+    {
+      "identificador": "Incorporaciones-Retiros__Incorporaciones__Rutas_visibles__72_INCORPORACIONES__INCORPORACION_72_SAN_ISIDRO-CAMPOS_CRESPO",
+      "nombre": "72 SAN ISIDRO - CAMPOS CRESPO",
+      "categoria": "Incorporaciones-Retiros",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "72 INCORPORACIONES"
+      ],
+      "archivoGpx": "Incorporaciones-Retiros/Incorporaciones/Rutas_visibles/72 INCORPORACIONES/INCORPORACION 72 SAN ISIDRO-CAMPOS CRESPO.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Incorporaciones-Retiros/Incorporaciones/Rutas_visibles/72 INCORPORACIONES/INCORPORACION 72 SAN ISIDRO-CAMPOS CRESPO.gpx",
+      "tamanoBytes": 1844,
+      "sha256": "a3616a88e1b2cfb056c5c648d8f1f1e1d8c6eac63de2abefca6f5d8df99f57d3",
+      "subcategoria": "Incorporaciones"
+    },
+    {
+      "identificador": "Incorporaciones-Retiros__Retiros__Rutas_visibles__72_INCORPORACIONES__INCORPORACION_72_SAN_ISIDRO-CAMPOS_CRESPO",
+      "nombre": "72 SAN ISIDRO - CAMPOS CRESPO",
+      "categoria": "Incorporaciones-Retiros",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "72 INCORPORACIONES"
+      ],
+      "archivoGpx": "Incorporaciones-Retiros/Retiros/Rutas_visibles/72 INCORPORACIONES/INCORPORACION 72 SAN ISIDRO-CAMPOS CRESPO.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Incorporaciones-Retiros/Retiros/Rutas_visibles/72 INCORPORACIONES/INCORPORACION 72 SAN ISIDRO-CAMPOS CRESPO.gpx",
+      "tamanoBytes": 1844,
+      "sha256": "a3616a88e1b2cfb056c5c648d8f1f1e1d8c6eac63de2abefca6f5d8df99f57d3",
+      "subcategoria": "Retiros"
+    },
+    {
+      "identificador": "Lineas__Rutas_No_visibles__12_CIUTAT_ART._FALLER_-PL._AMERICA__12_DOS_RUTAS-CIUTAT_ART._FALLER___PL._AMERICA",
+      "nombre": "12 DOS RUTAS CIUTAT ART. FALLER   PL. AMERICA",
+      "categoria": "Lineas",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
+      "subcarpetas": [
+        "12 CIUTAT ART. FALLER -PL. AMERICA"
+      ],
+      "archivoGpx": "Lineas/Rutas_No_visibles/12 CIUTAT ART. FALLER -PL. AMERICA/12 DOS RUTAS-CIUTAT ART. FALLER _ PL. AMERICA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/12 CIUTAT ART. FALLER -PL. AMERICA/12 DOS RUTAS-CIUTAT ART. FALLER _ PL. AMERICA.gpx",
+      "tamanoBytes": 35533,
+      "sha256": "8e11addc801776dd3f5cbaca894536a8dff663abc8271a9659d098caa68cc379"
+    },
     {
       "identificador": "Lineas__Rutas_No_visibles__18_HOSPITAL_DR._PESET-TARONGERS__18_PLATGES-HOSPITAL_DR._PESET",
       "nombre": "18 PLATGES HOSPITAL DR. PESET",
@@ -19,6 +67,20 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/18 HOSPITAL DR. PESET-TARONGERS/18 PLATGES-HOSPITAL DR. PESET.gpx",
       "tamanoBytes": 42463,
       "sha256": "27d646586bdb6134f9a00a523a5227cd9ea5fe5e755b1db98198ab1d1a61792f"
+    },
+    {
+      "identificador": "Lineas__Rutas_No_visibles__51_SAN_ISIDRO-BENIMACLET__51_VARIAS_RUTAS-SAN_ISIDRO_-_BENIMACLET",
+      "nombre": "51 VARIAS RUTAS SAN ISIDRO   BENIMACLET",
+      "categoria": "Lineas",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
+      "subcarpetas": [
+        "51_SAN_ISIDRO-BENIMACLET"
+      ],
+      "archivoGpx": "Lineas/Rutas_No_visibles/51_SAN_ISIDRO-BENIMACLET/51 VARIAS RUTAS-SAN ISIDRO - BENIMACLET.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/51_SAN_ISIDRO-BENIMACLET/51 VARIAS RUTAS-SAN ISIDRO - BENIMACLET.gpx",
+      "tamanoBytes": 43184,
+      "sha256": "26db910a209a1c67633f5ba7625f99243eef65f179192eb46cf488cab5087ee4"
     },
     {
       "identificador": "Lineas__Rutas_No_visibles__59_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO__59_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO",
@@ -35,6 +97,104 @@
       "sha256": "4a7801606132631658d0e20dcc3e17434378202fb81270bbe34d2c6cc812ddf6"
     },
     {
+      "identificador": "Lineas__Rutas_No_visibles__60_EST_NORD_-_TORREFIEL_-_NOCTURNO__60_EST_NORD_-_TORREFIEL",
+      "nombre": "60 EST NORD   TORREFIEL",
+      "categoria": "Lineas",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
+      "subcarpetas": [
+        "60 EST NORD - TORREFIEL - NOCTURNO"
+      ],
+      "archivoGpx": "Lineas/Rutas_No_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 EST NORD - TORREFIEL.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 EST NORD - TORREFIEL.gpx",
+      "tamanoBytes": 20104,
+      "sha256": "73fab388f9217a9743028a19e6fc5759e1de4cd865b3cd68e79951750e5df15e"
+    },
+    {
+      "identificador": "Lineas__Rutas_No_visibles__62_BENIMAMET-FIRA-ESTACIO_DEL_NORD-NOCTURNO__62_BENIMAMET-FIRA-ESTACIO_DEL_NORD",
+      "nombre": "62 BENIMAMET-FIRA-ESTACIO DEL NORD-NOCTURNO",
+      "categoria": "Lineas",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
+      "subcarpetas": [
+        "62 BENIMAMET-FIRA-ESTACIO DEL NORD-NOCTURNO"
+      ],
+      "archivoGpx": "Lineas/Rutas_No_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD-NOCTURNO/62 BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD-NOCTURNO/62 BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
+      "tamanoBytes": 57833,
+      "sha256": "dbb65e455ff674d96d47738f4578d1e047f5bd9d7c4de54e239df15a33ea967a"
+    },
+    {
+      "identificador": "Lineas__Rutas_No_visibles__6_TORREFIEL-HOSPITAL_LA_FE__6_VARIAS_RUTAS-TORREFIEL-HOSPITAL_LA_FE",
+      "nombre": "6 VARIAS RUTAS TORREFIEL HOSPITAL LA FE",
+      "categoria": "Lineas",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
+      "subcarpetas": [
+        "6_TORREFIEL-HOSPITAL_LA_FE"
+      ],
+      "archivoGpx": "Lineas/Rutas_No_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_VARIAS RUTAS-TORREFIEL-HOSPITAL_LA_FE.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_VARIAS RUTAS-TORREFIEL-HOSPITAL_LA_FE.gpx",
+      "tamanoBytes": 50656,
+      "sha256": "ba28d8c618718c468fe15d53d7343fc732f0aa0cbc75c0c8081fc1c2065cdd10"
+    },
+    {
+      "identificador": "Lineas__Rutas_No_visibles__9_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO-NOCTURNO__9_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO",
+      "nombre": "9 ESTACIO DEL NORD LA TORRE SEDAVI F. ALCEDO",
+      "categoria": "Lineas",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
+      "subcarpetas": [
+        "9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO"
+      ],
+      "archivoGpx": "Lineas/Rutas_No_visibles/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO.gpx",
+      "tamanoBytes": 32613,
+      "sha256": "2ae3e03e1d7d349638bb1ba7a9a630bba72657b7e044fde13b16d803dd3b2721"
+    },
+    {
+      "identificador": "Lineas__Rutas_No_visibles__92_LA_MALVA_ROSA-CAMPANAR__92_VERANO_-_LA_MALVA_ROSA-CAMPANAR",
+      "nombre": "92 VERANO - LA MALVA ROSA-CAMPANAR",
+      "categoria": "Lineas",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
+      "subcarpetas": [
+        "92 LA MALVA ROSA-CAMPANAR"
+      ],
+      "archivoGpx": "Lineas/Rutas_No_visibles/92 LA MALVA ROSA-CAMPANAR/92 VERANO - LA MALVA ROSA-CAMPANAR.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/92 LA MALVA ROSA-CAMPANAR/92 VERANO - LA MALVA ROSA-CAMPANAR.gpx",
+      "tamanoBytes": 46965,
+      "sha256": "bdcf94f60ea7130c140f50ccc371e4b5401ba05502473149c74f7913d61ad0d2"
+    },
+    {
+      "identificador": "Lineas__Rutas_No_visibles__95_JARDÍ_DEL_TURIA__95_VERANO_-_JARDÍ_DEL_TURIA",
+      "nombre": "95 VERANO - JARDÍ DEL TURIA",
+      "categoria": "Lineas",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
+      "subcarpetas": [
+        "95 JARDÍ DEL TURIA"
+      ],
+      "archivoGpx": "Lineas/Rutas_No_visibles/95 JARDÍ DEL TURIA/95 VERANO - JARDÍ DEL TURIA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/95 JARDÍ DEL TURIA/95 VERANO - JARDÍ DEL TURIA.gpx",
+      "tamanoBytes": 63511,
+      "sha256": "e55724b4ee2b6bd74c04c369bb9eeaab7841029670a4add59af3a693f422fea0"
+    },
+    {
+      "identificador": "Lineas__Rutas_No_visibles__98_AV._DEL_CID-_EST._CABANYAL__98_VERANO_-_AV._DEL_CID-EST._CABANYAL-PASSEIG_MARITIM",
+      "nombre": "98 VERANO - AV. DEL CID-EST. CABANYAL-PASSEIG MARITIM",
+      "categoria": "Lineas",
+      "visible": false,
+      "carpetaPrincipal": "Rutas_No_visibles",
+      "subcarpetas": [
+        "98 AV. DEL CID- EST. CABANYAL"
+      ],
+      "archivoGpx": "Lineas/Rutas_No_visibles/98 AV. DEL CID- EST. CABANYAL/98 VERANO - AV. DEL CID-EST. CABANYAL-PASSEIG MARITIM.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/98 AV. DEL CID- EST. CABANYAL/98 VERANO - AV. DEL CID-EST. CABANYAL-PASSEIG MARITIM.gpx",
+      "tamanoBytes": 35226,
+      "sha256": "f70e3734606e4ab7bd4ae970ab058b6e293977c3bb875c709cf50d30e20b29bc"
+    },
+    {
       "identificador": "Lineas__Rutas_visibles__12_CIUTAT_ART._FALLER_-PL._AMERICA__12_CIUTAT_ART._FALLER_-PL._AMERICA",
       "nombre": "12 CIUTAT ART. FALLER  PL. AMERICA",
       "categoria": "Lineas",
@@ -47,20 +207,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/12 CIUTAT ART. FALLER -PL. AMERICA/12 CIUTAT ART. FALLER -PL. AMERICA.gpx",
       "tamanoBytes": 33401,
       "sha256": "ec991d75c42fa31732a54d3da96fdb6f0b54ca66f2ad4c099fcdd7e266057e11"
-    },
-    {
-      "identificador": "Lineas__Rutas_No_visibles__12_CIUTAT_ART._FALLER_-PL._AMERICA__12_DOS_RUTAS-CIUTAT_ART._FALLER___PL._AMERICA",
-      "nombre": "12 DOS RUTAS CIUTAT ART. FALLER   PL. AMERICA",
-      "categoria": "Lineas",
-      "visible": false,
-      "carpetaPrincipal": "Rutas_No_visibles",
-      "subcarpetas": [
-        "12 CIUTAT ART. FALLER -PL. AMERICA"
-      ],
-      "archivoGpx": "Lineas/Rutas_No_visibles/12 CIUTAT ART. FALLER -PL. AMERICA/12 DOS RUTAS-CIUTAT ART. FALLER _ PL. AMERICA.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/12 CIUTAT ART. FALLER -PL. AMERICA/12 DOS RUTAS-CIUTAT ART. FALLER _ PL. AMERICA.gpx",
-      "tamanoBytes": 35533,
-      "sha256": "8e11addc801776dd3f5cbaca894536a8dff663abc8271a9659d098caa68cc379"
     },
     {
       "identificador": "Lineas__Rutas_visibles__12_CIUTAT_ART._FALLER_-PL._AMERICA__12_MERCADO-CIUTAT_ART._FALLER-PL._AMERICA",
@@ -329,18 +475,18 @@
       "sha256": "23f00c87a04606c5fe21c998c1d31ddbb0045289d0a8c276c6a95a63ec8f1950"
     },
     {
-      "identificador": "Lineas__Rutas_No_visibles__51_SAN_ISIDRO-BENIMACLET__51_VARIAS_RUTAS-SAN_ISIDRO_-_BENIMACLET",
-      "nombre": "51 VARIAS RUTAS SAN ISIDRO   BENIMACLET",
+      "identificador": "Lineas__Rutas_visibles__50_BENIMACLET-SANT_MAECEL.LI-NOCTURNO__50_BENIMACLET-SANT_MAECEL.LI",
+      "nombre": "50 BENIMACLET-SANT MAECEL.LI",
       "categoria": "Lineas",
-      "visible": false,
-      "carpetaPrincipal": "Rutas_No_visibles",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
       "subcarpetas": [
-        "51_SAN_ISIDRO-BENIMACLET"
+        "50 BENIMACLET-SANT MAECEL.LI-NOCTURNO"
       ],
-      "archivoGpx": "Lineas/Rutas_No_visibles/51_SAN_ISIDRO-BENIMACLET/51 VARIAS RUTAS-SAN ISIDRO - BENIMACLET.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/51_SAN_ISIDRO-BENIMACLET/51 VARIAS RUTAS-SAN ISIDRO - BENIMACLET.gpx",
-      "tamanoBytes": 43184,
-      "sha256": "26db910a209a1c67633f5ba7625f99243eef65f179192eb46cf488cab5087ee4"
+      "archivoGpx": "Lineas/Rutas_visibles/50 BENIMACLET-SANT MAECEL.LI-NOCTURNO/50 BENIMACLET-SANT MAECEL.LI.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/50 BENIMACLET-SANT MAECEL.LI-NOCTURNO/50 BENIMACLET-SANT MAECEL.LI.gpx",
+      "tamanoBytes": 38946,
+      "sha256": "d96efbfa3b4e44437fe2e0d680f579a8e13544e2073b80784856ef6b19c6c0a3"
     },
     {
       "identificador": "Lineas__Rutas_visibles__51_SAN_ISIDRO-BENIMACLET__51__SAN_ISIDRO_-_BENIMACLET",
@@ -371,6 +517,20 @@
       "sha256": "d6becd94a47f3edeff9ed702c00d0dd3205b95d7e514acf02fe961f91e831a07"
     },
     {
+      "identificador": "Lineas__Rutas_visibles__58_ELS_ORRIOLS-MALILLA-TURIANOVA-NOCTURNO__58_ELS_ORRIOLS-MALILLA-TURIANOVA",
+      "nombre": "58 ELS ORRIOLS-MALILLA-TURIANOVA",
+      "categoria": "Lineas",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "58 ELS ORRIOLS-MALILLA-TURIANOVA-NOCTURNO"
+      ],
+      "archivoGpx": "Lineas/Rutas_visibles/58 ELS ORRIOLS-MALILLA-TURIANOVA-NOCTURNO/58 ELS ORRIOLS-MALILLA-TURIANOVA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/58 ELS ORRIOLS-MALILLA-TURIANOVA-NOCTURNO/58 ELS ORRIOLS-MALILLA-TURIANOVA.gpx",
+      "tamanoBytes": 42380,
+      "sha256": "41ddfd2e7683df7a4d6582f8167aef62db59dbb61ba5981f2d9f5edd593c048a"
+    },
+    {
       "identificador": "Lineas__Rutas_visibles__59_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO__59_Obras_San_Agustin-ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO",
       "nombre": "59 Obras San Agustin ESTACIO DEL NORD LA TORRE SEDAVI F. ALCEDO",
       "categoria": "Lineas",
@@ -383,20 +543,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/59 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO/59 Obras San Agustin-ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO.gpx",
       "tamanoBytes": 30513,
       "sha256": "cf55190bec38ed29c853f5b4eddfa3e832bad5b35ee2a67d8fa7766d34445d49"
-    },
-    {
-      "identificador": "Lineas__Rutas_No_visibles__60_EST_NORD_-_TORREFIEL_-_NOCTURNO__60_EST_NORD_-_TORREFIEL",
-      "nombre": "60 EST NORD   TORREFIEL",
-      "categoria": "Lineas",
-      "visible": false,
-      "carpetaPrincipal": "Rutas_No_visibles",
-      "subcarpetas": [
-        "60 EST NORD - TORREFIEL - NOCTURNO"
-      ],
-      "archivoGpx": "Lineas/Rutas_No_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 EST NORD - TORREFIEL.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/60 EST NORD - TORREFIEL - NOCTURNO/60 EST NORD - TORREFIEL.gpx",
-      "tamanoBytes": 20104,
-      "sha256": "73fab388f9217a9743028a19e6fc5759e1de4cd865b3cd68e79951750e5df15e"
     },
     {
       "identificador": "Lineas__Rutas_visibles__60_EST_NORD_-_TORREFIEL_-_NOCTURNO__60_Obras_San_Agustin_-_EST_NORD_-_TORREFIEL",
@@ -413,6 +559,20 @@
       "sha256": "f74875355b3948b44f262b7a849414074aabac244d8af7ac2be886c86724c5d7"
     },
     {
+      "identificador": "Lineas__Rutas_visibles__62_BENIMAMET-FIRA-ESTACIO_DEL_NORD-NOCTURNO__62_Obras_San_Agustin-BENIMAMET-FIRA-ESTACIO_DEL_NORD",
+      "nombre": "62 Obras San Agustin-BENIMAMET-FIRA-ESTACIO DEL NORD",
+      "categoria": "Lineas",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "62 BENIMAMET-FIRA-ESTACIO DEL NORD-NOCTURNO"
+      ],
+      "archivoGpx": "Lineas/Rutas_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD-NOCTURNO/62 Obras San Agustin-BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD-NOCTURNO/62 Obras San Agustin-BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
+      "tamanoBytes": 58048,
+      "sha256": "513b8febc77ad03b7f077549ad8508869e8c632847eaad63e9732de2612e6cac"
+    },
+    {
       "identificador": "Lineas__Rutas_visibles__63_CAMPUS_DE_BURJASSOT-ESTACIO_DEL_NORD__63_CAMPUS_DE_BURJASSOT-ESTACIO_DEL_NORD",
       "nombre": "63 CAMPUS DE BURJASSOT ESTACIO DEL NORD",
       "categoria": "Lineas",
@@ -425,6 +585,20 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/63 CAMPUS DE BURJASSOT-ESTACIO DEL NORD/63 CAMPUS DE BURJASSOT-ESTACIO DEL NORD.gpx",
       "tamanoBytes": 23034,
       "sha256": "3edf57bdac22008fd763bc620782e40ed0cfa9b5b25889a615f0fe11074df3b1"
+    },
+    {
+      "identificador": "Lineas__Rutas_visibles__64_BENICALAP-EST._J._SOROLLA-HOSP._LA_FE.-NOCTURNO__64_BENICALAP-EST._J._SOROLLA-HOSP._LA_FE.",
+      "nombre": "64 BENICALAP-EST. J. SOROLLA-HOSP. LA FE.",
+      "categoria": "Lineas",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "64 BENICALAP-EST. J. SOROLLA-HOSP. LA FE.-NOCTURNO"
+      ],
+      "archivoGpx": "Lineas/Rutas_visibles/64 BENICALAP-EST. J. SOROLLA-HOSP. LA FE.-NOCTURNO/64 BENICALAP-EST. J. SOROLLA-HOSP. LA FE..gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/64 BENICALAP-EST. J. SOROLLA-HOSP. LA FE.-NOCTURNO/64 BENICALAP-EST. J. SOROLLA-HOSP. LA FE..gpx",
+      "tamanoBytes": 34547,
+      "sha256": "922f9b4c90229dd9a006c6445477a8fbe904dfad1a111a067863beb2358f0201"
     },
     {
       "identificador": "Lineas__Rutas_visibles__67_ESTACIO_DEL_NORD-NOU_CAMPANAR-NOCTURNO__67_ESTACIO_DEL_NORD-NOU_CAMPANAR",
@@ -469,20 +643,6 @@
       "sha256": "6a395092b03d8e484f79143667953917af45421c3d5350d01d0950862af3fe18"
     },
     {
-      "identificador": "Lineas__Rutas_No_visibles__6_TORREFIEL-HOSPITAL_LA_FE__6_VARIAS_RUTAS-TORREFIEL-HOSPITAL_LA_FE",
-      "nombre": "6 VARIAS RUTAS TORREFIEL HOSPITAL LA FE",
-      "categoria": "Lineas",
-      "visible": false,
-      "carpetaPrincipal": "Rutas_No_visibles",
-      "subcarpetas": [
-        "6_TORREFIEL-HOSPITAL_LA_FE"
-      ],
-      "archivoGpx": "Lineas/Rutas_No_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_VARIAS RUTAS-TORREFIEL-HOSPITAL_LA_FE.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/6_TORREFIEL-HOSPITAL_LA_FE/6_VARIAS RUTAS-TORREFIEL-HOSPITAL_LA_FE.gpx",
-      "tamanoBytes": 50656,
-      "sha256": "ba28d8c618718c468fe15d53d7343fc732f0aa0cbc75c0c8081fc1c2065cdd10"
-    },
-    {
       "identificador": "Lineas__Rutas_visibles__70_LA_FONTSANTA-ALBORAIA-NOCTURNO__70_LA_FONTSANTA-ALBORAIA",
       "nombre": "70 LA FONTSANTA ALBORAIA",
       "categoria": "Lineas",
@@ -509,6 +669,34 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/71 LA LLUM-UNIVERSITATS/71 LA LLUM-UNIVERSITATS.gpx",
       "tamanoBytes": 45993,
       "sha256": "88fe69a2565e98430c7353e89de9bdfd756f9259d16f9a2c4d7197ddfee027a2"
+    },
+    {
+      "identificador": "Lineas__Rutas_visibles__72_SANT_ISIDRE-ESTACIO_DEL_NORD_-NOCTURNO__72_SANT_ISIDRE-ESTACIO_DEL_NORD",
+      "nombre": "72 SANT ISIDRE-ESTACIO DEL NORD",
+      "categoria": "Lineas",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "72 SANT ISIDRE-ESTACIO DEL NORD -NOCTURNO"
+      ],
+      "archivoGpx": "Lineas/Rutas_visibles/72 SANT ISIDRE-ESTACIO DEL NORD -NOCTURNO/72 SANT ISIDRE-ESTACIO DEL NORD.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/72 SANT ISIDRE-ESTACIO DEL NORD -NOCTURNO/72 SANT ISIDRE-ESTACIO DEL NORD.gpx",
+      "tamanoBytes": 16043,
+      "sha256": "c324af46a8eee36515bf9f89faabeebfc0ebab97d31df69633c6a262fc9b4627"
+    },
+    {
+      "identificador": "Lineas__Rutas_visibles__73_TRES_CREUS-ESTACIO_DEL_NORD-NOCTURNO__73_TRES_CREUS-ESTACIO_DEL_NORD",
+      "nombre": "73 TRES CREUS-ESTACIO DEL NORD",
+      "categoria": "Lineas",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "73 TRES CREUS-ESTACIO DEL NORD-NOCTURNO"
+      ],
+      "archivoGpx": "Lineas/Rutas_visibles/73 TRES CREUS-ESTACIO DEL NORD-NOCTURNO/73 TRES CREUS-ESTACIO DEL NORD.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/73 TRES CREUS-ESTACIO DEL NORD-NOCTURNO/73 TRES CREUS-ESTACIO DEL NORD.gpx",
+      "tamanoBytes": 37009,
+      "sha256": "0a1dda8e40a92a6bae168698193c11a70487900241066e140c05b7b17ae165b5"
     },
     {
       "identificador": "Lineas__Rutas_visibles__7_MERCAT_CENTRAL-FTA._SANT_LLUIS-NOCTURNO__7_MERCAT_CENTRAL-FTA._SANT_LLUIS",
@@ -539,20 +727,6 @@
       "sha256": "e0f007ef7410decf4ce63a9ca18f092e7c784c6a050a3275e884bce8132c5fea"
     },
     {
-      "identificador": "Lineas__Rutas_No_visibles__9_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO-NOCTURNO__9_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO",
-      "nombre": "9 ESTACIO DEL NORD LA TORRE SEDAVI F. ALCEDO",
-      "categoria": "Lineas",
-      "visible": false,
-      "carpetaPrincipal": "Rutas_No_visibles",
-      "subcarpetas": [
-        "9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO"
-      ],
-      "archivoGpx": "Lineas/Rutas_No_visibles/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO.gpx",
-      "tamanoBytes": 32613,
-      "sha256": "2ae3e03e1d7d349638bb1ba7a9a630bba72657b7e044fde13b16d803dd3b2721"
-    },
-    {
       "identificador": "Lineas__Rutas_visibles__9_ESTACIO_DEL_NORD-LA_TORRE-SEDAVI-F._ALCEDO-NOCTURNO__9_OBRAS_SAN_AGUSTIN_-_ESTACIO_DEL_NORD___LA_TORRE___SEDAVI___F._ALCEDO",
       "nombre": "9 OBRAS SAN AGUSTIN   ESTACIO DEL NORD   LA TORRE   SEDAVI   F. ALCEDO",
       "categoria": "Lineas",
@@ -565,6 +739,76 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/9 ESTACIO DEL NORD-LA TORRE-SEDAVI-F. ALCEDO-NOCTURNO/9 OBRAS SAN AGUSTIN - ESTACIO DEL NORD _ LA TORRE _ SEDAVI _ F. ALCEDO.gpx",
       "tamanoBytes": 34082,
       "sha256": "4ac42f11e4d88ecb4b2c9fcc054811eaa29b53eeebd7a63f71ba0567e640bd47"
+    },
+    {
+      "identificador": "Lineas__Rutas_visibles__92_LA_MALVA_ROSA-CAMPANAR__92_LA_MALVA_ROSA-CAMPANAR",
+      "nombre": "92 LA MALVA ROSA-CAMPANAR",
+      "categoria": "Lineas",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "92 LA MALVA ROSA-CAMPANAR"
+      ],
+      "archivoGpx": "Lineas/Rutas_visibles/92 LA MALVA ROSA-CAMPANAR/92 LA MALVA ROSA-CAMPANAR.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/92 LA MALVA ROSA-CAMPANAR/92 LA MALVA ROSA-CAMPANAR.gpx",
+      "tamanoBytes": 43879,
+      "sha256": "f540f6f9ce9209c6f1f6e0148a4bef7f0564cbc7b7c776401508c19409cd9493"
+    },
+    {
+      "identificador": "Lineas__Rutas_visibles__93_AV._CID-PASSEIG_MARITIM-NOCTURNO__93_AV._CID-PASSEIG_MARITIM",
+      "nombre": "93 AV. CID-PASSEIG MARITIM",
+      "categoria": "Lineas",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "93 AV. CID-PASSEIG MARITIM-NOCTURNO"
+      ],
+      "archivoGpx": "Lineas/Rutas_visibles/93 AV. CID-PASSEIG MARITIM-NOCTURNO/93 AV. CID-PASSEIG MARITIM.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/93 AV. CID-PASSEIG MARITIM-NOCTURNO/93 AV. CID-PASSEIG MARITIM.gpx",
+      "tamanoBytes": 33137,
+      "sha256": "e9b8e03703a0d317fa930cc688eb7e78cb048ac24e78b9e3501a01c182cf4b7e"
+    },
+    {
+      "identificador": "Lineas__Rutas_visibles__94_CAMPANAR-AVD._FRANCIA__94_CAMPANAR-AVD._FRANCIA",
+      "nombre": "94 CAMPANAR-AVD. FRANCIA",
+      "categoria": "Lineas",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "94 CAMPANAR-AVD. FRANCIA"
+      ],
+      "archivoGpx": "Lineas/Rutas_visibles/94 CAMPANAR-AVD. FRANCIA/94 CAMPANAR-AVD. FRANCIA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/94 CAMPANAR-AVD. FRANCIA/94 CAMPANAR-AVD. FRANCIA.gpx",
+      "tamanoBytes": 41424,
+      "sha256": "449fc5a6a271467a6a30b7c299a156c739961f733feaff4c0a86be442c85fef9"
+    },
+    {
+      "identificador": "Lineas__Rutas_visibles__95_JARDÍ_DEL_TURIA__95_JARDÍ_DEL_TURIA",
+      "nombre": "95 JARDÍ DEL TURIA",
+      "categoria": "Lineas",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "95 JARDÍ DEL TURIA"
+      ],
+      "archivoGpx": "Lineas/Rutas_visibles/95 JARDÍ DEL TURIA/95 JARDÍ DEL TURIA.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/95 JARDÍ DEL TURIA/95 JARDÍ DEL TURIA.gpx",
+      "tamanoBytes": 60280,
+      "sha256": "f205f6f50392fe98734b8c7e2b21cedc59a841089f932094a8aa00855688571c"
+    },
+    {
+      "identificador": "Lineas__Rutas_visibles__98_AV._DEL_CID-_EST._CABANYAL__98_AV._DEL_CID-_EST._CABANYAL",
+      "nombre": "98 AV. DEL CID- EST. CABANYAL",
+      "categoria": "Lineas",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "98 AV. DEL CID- EST. CABANYAL"
+      ],
+      "archivoGpx": "Lineas/Rutas_visibles/98 AV. DEL CID- EST. CABANYAL/98 AV. DEL CID- EST. CABANYAL.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/98 AV. DEL CID- EST. CABANYAL/98 AV. DEL CID- EST. CABANYAL.gpx",
+      "tamanoBytes": 40413,
+      "sha256": "8e84b2cecdc4103c09149e8670a6c4027d8476bdc4604c0a04f8b446103185c5"
     },
     {
       "identificador": "Lineas__Rutas_visibles__99_PALAU_DE_CONGRESOS-LA_MALVAROSA-NOCTURNO__99_PALAU_DE_CONGRESOS-LA_MALVAROSA",
@@ -649,231 +893,6 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS-NOCTURNO/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
       "tamanoBytes": 20051,
       "sha256": "71464736f803d7a7e50b0ce5a1018a2a4c7059c875cb7ed6d281d3f6a0e33e36"
-    },
-    {
-      "identificador": "Lineas__Rutas_visibles__50_BENIMACLET-SANT_MAECEL.LI-NOCTURNO__50_BENIMACLET-SANT_MAECEL.LI",
-      "nombre": "50 BENIMACLET-SANT MAECEL.LI",
-      "categoria": "Lineas",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "50 BENIMACLET-SANT MAECEL.LI-NOCTURNO"
-      ],
-      "archivoGpx": "Lineas/Rutas_visibles/50 BENIMACLET-SANT MAECEL.LI-NOCTURNO/50 BENIMACLET-SANT MAECEL.LI.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/50 BENIMACLET-SANT MAECEL.LI-NOCTURNO/50 BENIMACLET-SANT MAECEL.LI.gpx",
-      "tamanoBytes": 38946,
-      "sha256": "d96efbfa3b4e44437fe2e0d680f579a8e13544e2073b80784856ef6b19c6c0a3"
-    },
-    {
-      "identificador": "Lineas__Rutas_visibles__58_ELS_ORRIOLS-MALILLA-TURIANOVA-NOCTURNO__58_ELS_ORRIOLS-MALILLA-TURIANOVA",
-      "nombre": "58 ELS ORRIOLS-MALILLA-TURIANOVA",
-      "categoria": "Lineas",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "58 ELS ORRIOLS-MALILLA-TURIANOVA-NOCTURNO"
-      ],
-      "archivoGpx": "Lineas/Rutas_visibles/58 ELS ORRIOLS-MALILLA-TURIANOVA-NOCTURNO/58 ELS ORRIOLS-MALILLA-TURIANOVA.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/58 ELS ORRIOLS-MALILLA-TURIANOVA-NOCTURNO/58 ELS ORRIOLS-MALILLA-TURIANOVA.gpx",
-      "tamanoBytes": 42380,
-      "sha256": "41ddfd2e7683df7a4d6582f8167aef62db59dbb61ba5981f2d9f5edd593c048a"
-    },
-    {
-      "identificador": "Incorporaciones-Retiros__Rutas_visibles__72_INCORPORACIONES__INCORPORACION_72_SAN_ISIDRO-CAMPOS_CRESPO",
-      "nombre": "72 SAN ISIDRO - CAMPOS CRESPO",
-      "categoria": "Incorporaciones-Retiros",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "72 INCORPORACIONES"
-      ],
-      "archivoGpx": "Incorporaciones-Retiros/Rutas_visibles/72 INCORPORACIONES/INCORPORACION 72 SAN ISIDRO-CAMPOS CRESPO.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Incorporaciones-Retiros/Rutas_visibles/72 INCORPORACIONES/INCORPORACION 72 SAN ISIDRO-CAMPOS CRESPO.gpx",
-      "tamanoBytes": 1844,
-      "sha256": "a3616a88e1b2cfb056c5c648d8f1f1e1d8c6eac63de2abefca6f5d8df99f57d3"
-    },
-    {
-      "identificador": "Lineas__Rutas_visibles__73_TRES_CREUS-ESTACIO_DEL_NORD-NOCTURNO__73_TRES_CREUS-ESTACIO_DEL_NORD",
-      "nombre": "73 TRES CREUS-ESTACIO DEL NORD",
-      "categoria": "Lineas",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "73 TRES CREUS-ESTACIO DEL NORD-NOCTURNO"
-      ],
-      "archivoGpx": "Lineas/Rutas_visibles/73 TRES CREUS-ESTACIO DEL NORD-NOCTURNO/73 TRES CREUS-ESTACIO DEL NORD.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/73 TRES CREUS-ESTACIO DEL NORD-NOCTURNO/73 TRES CREUS-ESTACIO DEL NORD.gpx",
-      "tamanoBytes": 37009,
-      "sha256": "0a1dda8e40a92a6bae168698193c11a70487900241066e140c05b7b17ae165b5"
-    },
-    {
-      "identificador": "Lineas__Rutas_visibles__72_SANT_ISIDRE-ESTACIO_DEL_NORD_-NOCTURNO__72_SANT_ISIDRE-ESTACIO_DEL_NORD",
-      "nombre": "72 SANT ISIDRE-ESTACIO DEL NORD",
-      "categoria": "Lineas",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "72 SANT ISIDRE-ESTACIO DEL NORD -NOCTURNO"
-      ],
-      "archivoGpx": "Lineas/Rutas_visibles/72 SANT ISIDRE-ESTACIO DEL NORD -NOCTURNO/72 SANT ISIDRE-ESTACIO DEL NORD.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/72 SANT ISIDRE-ESTACIO DEL NORD -NOCTURNO/72 SANT ISIDRE-ESTACIO DEL NORD.gpx",
-      "tamanoBytes": 16043,
-      "sha256": "c324af46a8eee36515bf9f89faabeebfc0ebab97d31df69633c6a262fc9b4627"
-    },
-    {
-      "identificador": "Lineas__Rutas_visibles__64_BENICALAP-EST._J._SOROLLA-HOSP._LA_FE.-NOCTURNO__64_BENICALAP-EST._J._SOROLLA-HOSP._LA_FE.",
-      "nombre": "64 BENICALAP-EST. J. SOROLLA-HOSP. LA FE.",
-      "categoria": "Lineas",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "64 BENICALAP-EST. J. SOROLLA-HOSP. LA FE.-NOCTURNO"
-      ],
-      "archivoGpx": "Lineas/Rutas_visibles/64 BENICALAP-EST. J. SOROLLA-HOSP. LA FE.-NOCTURNO/64 BENICALAP-EST. J. SOROLLA-HOSP. LA FE..gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/64 BENICALAP-EST. J. SOROLLA-HOSP. LA FE.-NOCTURNO/64 BENICALAP-EST. J. SOROLLA-HOSP. LA FE..gpx",
-      "tamanoBytes": 34547,
-      "sha256": "922f9b4c90229dd9a006c6445477a8fbe904dfad1a111a067863beb2358f0201"
-    },
-    {
-      "identificador": "Lineas__Rutas_No_visibles__62_BENIMAMET-FIRA-ESTACIO_DEL_NORD-NOCTURNO__62_BENIMAMET-FIRA-ESTACIO_DEL_NORD",
-      "nombre": "62 BENIMAMET-FIRA-ESTACIO DEL NORD-NOCTURNO",
-      "categoria": "Lineas",
-      "visible": false,
-      "carpetaPrincipal": "Rutas_No_visibles",
-      "subcarpetas": [
-        "62 BENIMAMET-FIRA-ESTACIO DEL NORD-NOCTURNO"
-      ],
-      "archivoGpx": "Lineas/Rutas_No_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD-NOCTURNO/62 BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD-NOCTURNO/62 BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
-      "tamanoBytes": 57833,
-      "sha256": "dbb65e455ff674d96d47738f4578d1e047f5bd9d7c4de54e239df15a33ea967a"
-    },
-    {
-      "identificador": "Lineas__Rutas_visibles__62_BENIMAMET-FIRA-ESTACIO_DEL_NORD-NOCTURNO__62_Obras_San_Agustin-BENIMAMET-FIRA-ESTACIO_DEL_NORD",
-      "nombre": "62 Obras San Agustin-BENIMAMET-FIRA-ESTACIO DEL NORD",
-      "categoria": "Lineas",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "62 BENIMAMET-FIRA-ESTACIO DEL NORD-NOCTURNO"
-      ],
-      "archivoGpx": "Lineas/Rutas_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD-NOCTURNO/62 Obras San Agustin-BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/62 BENIMAMET-FIRA-ESTACIO DEL NORD-NOCTURNO/62 Obras San Agustin-BENIMAMET-FIRA-ESTACIO DEL NORD.gpx",
-      "tamanoBytes": 58048,
-      "sha256": "513b8febc77ad03b7f077549ad8508869e8c632847eaad63e9732de2612e6cac"
-    },
-    {
-      "identificador": "Lineas__Rutas_visibles__92_LA_MALVA_ROSA-CAMPANAR__92_LA_MALVA_ROSA-CAMPANAR",
-      "nombre": "92 LA MALVA ROSA-CAMPANAR",
-      "categoria": "Lineas",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "92 LA MALVA ROSA-CAMPANAR"
-      ],
-      "archivoGpx": "Lineas/Rutas_visibles/92 LA MALVA ROSA-CAMPANAR/92 LA MALVA ROSA-CAMPANAR.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/92 LA MALVA ROSA-CAMPANAR/92 LA MALVA ROSA-CAMPANAR.gpx",
-      "tamanoBytes": 43879,
-      "sha256": "f540f6f9ce9209c6f1f6e0148a4bef7f0564cbc7b7c776401508c19409cd9493"
-    },
-    {
-      "identificador": "Lineas__Rutas_No_visibles__92_LA_MALVA_ROSA-CAMPANAR__92_VERANO_-_LA_MALVA_ROSA-CAMPANAR",
-      "nombre": "92 VERANO - LA MALVA ROSA-CAMPANAR",
-      "categoria": "Lineas",
-      "visible": false,
-      "carpetaPrincipal": "Rutas_No_visibles",
-      "subcarpetas": [
-        "92 LA MALVA ROSA-CAMPANAR"
-      ],
-      "archivoGpx": "Lineas/Rutas_No_visibles/92 LA MALVA ROSA-CAMPANAR/92 VERANO - LA MALVA ROSA-CAMPANAR.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/92 LA MALVA ROSA-CAMPANAR/92 VERANO - LA MALVA ROSA-CAMPANAR.gpx",
-      "tamanoBytes": 46965,
-      "sha256": "bdcf94f60ea7130c140f50ccc371e4b5401ba05502473149c74f7913d61ad0d2"
-    },
-    {
-      "identificador": "Lineas__Rutas_visibles__93_AV._CID-PASSEIG_MARITIM-NOCTURNO__93_AV._CID-PASSEIG_MARITIM",
-      "nombre": "93 AV. CID-PASSEIG MARITIM",
-      "categoria": "Lineas",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "93 AV. CID-PASSEIG MARITIM-NOCTURNO"
-      ],
-      "archivoGpx": "Lineas/Rutas_visibles/93 AV. CID-PASSEIG MARITIM-NOCTURNO/93 AV. CID-PASSEIG MARITIM.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/93 AV. CID-PASSEIG MARITIM-NOCTURNO/93 AV. CID-PASSEIG MARITIM.gpx",
-      "tamanoBytes": 33137,
-      "sha256": "e9b8e03703a0d317fa930cc688eb7e78cb048ac24e78b9e3501a01c182cf4b7e"
-    },
-    {
-      "identificador": "Lineas__Rutas_visibles__94_CAMPANAR-AVD._FRANCIA__94_CAMPANAR-AVD._FRANCIA",
-      "nombre": "94 CAMPANAR-AVD. FRANCIA",
-      "categoria": "Lineas",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "94 CAMPANAR-AVD. FRANCIA"
-      ],
-      "archivoGpx": "Lineas/Rutas_visibles/94 CAMPANAR-AVD. FRANCIA/94 CAMPANAR-AVD. FRANCIA.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/94 CAMPANAR-AVD. FRANCIA/94 CAMPANAR-AVD. FRANCIA.gpx",
-      "tamanoBytes": 41424,
-      "sha256": "449fc5a6a271467a6a30b7c299a156c739961f733feaff4c0a86be442c85fef9"
-    },
-    {
-      "identificador": "Lineas__Rutas_visibles__95_JARDÍ_DEL_TURIA__95_JARDÍ_DEL_TURIA",
-      "nombre": "95 JARDÍ DEL TURIA",
-      "categoria": "Lineas",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "95 JARDÍ DEL TURIA"
-      ],
-      "archivoGpx": "Lineas/Rutas_visibles/95 JARDÍ DEL TURIA/95 JARDÍ DEL TURIA.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/95 JARDÍ DEL TURIA/95 JARDÍ DEL TURIA.gpx",
-      "tamanoBytes": 60280,
-      "sha256": "f205f6f50392fe98734b8c7e2b21cedc59a841089f932094a8aa00855688571c"
-    },
-    {
-      "identificador": "Lineas__Rutas_No_visibles__95_JARDÍ_DEL_TURIA__95_VERANO_-_JARDÍ_DEL_TURIA",
-      "nombre": "95 VERANO - JARDÍ DEL TURIA",
-      "categoria": "Lineas",
-      "visible": false,
-      "carpetaPrincipal": "Rutas_No_visibles",
-      "subcarpetas": [
-        "95 JARDÍ DEL TURIA"
-      ],
-      "archivoGpx": "Lineas/Rutas_No_visibles/95 JARDÍ DEL TURIA/95 VERANO - JARDÍ DEL TURIA.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/95 JARDÍ DEL TURIA/95 VERANO - JARDÍ DEL TURIA.gpx",
-      "tamanoBytes": 63511,
-      "sha256": "e55724b4ee2b6bd74c04c369bb9eeaab7841029670a4add59af3a693f422fea0"
-    },
-    {
-      "identificador": "Lineas__Rutas_visibles__98_AV._DEL_CID-_EST._CABANYAL__98_AV._DEL_CID-_EST._CABANYAL",
-      "nombre": "98 AV. DEL CID- EST. CABANYAL",
-      "categoria": "Lineas",
-      "visible": true,
-      "carpetaPrincipal": "Rutas_visibles",
-      "subcarpetas": [
-        "98 AV. DEL CID- EST. CABANYAL"
-      ],
-      "archivoGpx": "Lineas/Rutas_visibles/98 AV. DEL CID- EST. CABANYAL/98 AV. DEL CID- EST. CABANYAL.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/98 AV. DEL CID- EST. CABANYAL/98 AV. DEL CID- EST. CABANYAL.gpx",
-      "tamanoBytes": 40413,
-      "sha256": "8e84b2cecdc4103c09149e8670a6c4027d8476bdc4604c0a04f8b446103185c5"
-    },
-    {
-      "identificador": "Lineas__Rutas_No_visibles__98_AV._DEL_CID-_EST._CABANYAL__98_VERANO_-_AV._DEL_CID-EST._CABANYAL-PASSEIG_MARITIM",
-      "nombre": "98 VERANO - AV. DEL CID-EST. CABANYAL-PASSEIG MARITIM",
-      "categoria": "Lineas",
-      "visible": false,
-      "carpetaPrincipal": "Rutas_No_visibles",
-      "subcarpetas": [
-        "98 AV. DEL CID- EST. CABANYAL"
-      ],
-      "archivoGpx": "Lineas/Rutas_No_visibles/98 AV. DEL CID- EST. CABANYAL/98 VERANO - AV. DEL CID-EST. CABANYAL-PASSEIG MARITIM.gpx",
-      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_No_visibles/98 AV. DEL CID- EST. CABANYAL/98 VERANO - AV. DEL CID-EST. CABANYAL-PASSEIG MARITIM.gpx",
-      "tamanoBytes": 35226,
-      "sha256": "f70e3734606e4ab7bd4ae970ab058b6e293977c3bb875c709cf50d30e20b29bc"
     }
-  ],
-  "totalIncorporacionesRetiros": 1
+  ]
 }
