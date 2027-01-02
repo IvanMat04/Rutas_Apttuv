@@ -1,10 +1,10 @@
 {
-  "version": 24,
-  "actualizadoEn": "2027-01-02T12:05:46Z",
-  "totalRutas": 63,
+  "version": 25,
+  "actualizadoEn": "2027-01-02T12:26:45Z",
+  "totalRutas": 64,
   "totalLineas": 61,
   "totalFormacion": 0,
-  "totalIncorporaciones": 1,
+  "totalIncorporaciones": 2,
   "totalRetiros": 1,
   "tieneFormacionVisible": false,
   "tieneIncorporacionesVisible": true,
@@ -893,6 +893,22 @@
       "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Lineas/Rutas_visibles/C3_CIRCULAR_RONDA_TRANSITS-NOCTURNO/C3_90_CIRCULAR_RONDA_TRANSITS.gpx",
       "tamanoBytes": 20051,
       "sha256": "71464736f803d7a7e50b0ce5a1018a2a4c7059c875cb7ed6d281d3f6a0e33e36"
+    },
+    {
+      "identificador": "Incorporaciones-Retiros__Incorporaciones__Rutas_visibles__7_MERCAT_CENTRAL-FTA._SANT_LLUIS-NOCTURNO__7_MERCAT_CENTRAL-FTA._SANT_LLUIS",
+      "nombre": "7 MERCAT CENTRAL-FTA. SANT LLUIS-NOCTURNO",
+      "categoria": "Incorporaciones-Retiros",
+      "visible": true,
+      "carpetaPrincipal": "Rutas_visibles",
+      "subcarpetas": [
+        "7_MERCAT_CENTRAL-FTA._SANT_LLUIS-NOCTURNO"
+      ],
+      "archivoGpx": "Incorporaciones-Retiros/Incorporaciones/Rutas_visibles/7_MERCAT_CENTRAL-FTA._SANT_LLUIS-NOCTURNO/7_MERCAT_CENTRAL-FTA._SANT_LLUIS.gpx",
+      "urlGpx": "https://raw.githubusercontent.com/IvanMat04/Rutas_Apttuv/main/Incorporaciones-Retiros/Incorporaciones/Rutas_visibles/7_MERCAT_CENTRAL-FTA._SANT_LLUIS-NOCTURNO/7_MERCAT_CENTRAL-FTA._SANT_LLUIS.gpx",
+      "tamanoBytes": 22519,
+      "sha256": "553a74dc201f73f661a9013c205dcad6a5474453d6588e257d809a0f0db1a2b3",
+      "subcategoria": "Incorporaciones"
     }
-  ]
+  ],
+  "totalIncorporacionesRetiros": 3
 }
